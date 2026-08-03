@@ -15,7 +15,7 @@
           "subtitle": "scope · branches · definitions",
           "aka": ["what is pharmacology", "branches of pharmacology"],
           "status": { "label": "CONCEPT", "tone": "violet" },
-          "summary": "Two halves — what the drug does to the body, and the body to the drug.",
+          "summary": "Two halves — what the drug does to the body, and the reverse.",
           "facts": [
             { "label": "Pharmacodynamics", "value": "What the **drug does to the body** — mechanism, receptors, therapeutic and adverse effects. Salbutamol causing bronchodilation." },
             { "label": "Pharmacokinetics", "value": "What the **body does to the drug** — absorption, distribution, metabolism, excretion (ADME). Paracetamol being metabolised by the liver." },

@@ -44,7 +44,14 @@ Every entry carries exactly one `disc:` tag and zero or more `sys:` tags.
 
 Multiple `sys:` tags are correct and expected. Adrenaline is tagged
 `sys:autonomic` *and* `sys:cardiovascular`, so it appears under both — from one
-stored copy. Seven entries currently do this.
+stored copy. Eleven entries currently do this.
+
+**Tag order matters when an entry has several `sys:` tags.** A system view shows
+the entry if *any* `sys:` tag matches, but the grouped Pharmacology view files it
+under the **first** `sys:` tag in the array. So put the entry's primary home first.
+`histamine` is tagged `sys:respiratory` then `sys:inflammation`: it appears in both
+system views, but sits under Respiratory in the Pharmacology list. Reorder the tags
+to move it.
 
 Adding anatomy or physiology later needs no structural work at all: create
 `anat-cvs.json`, tag entries `disc:anatomy` + `sys:cardiovascular`, and the
@@ -110,10 +117,28 @@ MBBS/NEET-PG revision account. **No source images are stored** — facts are not
 copyrightable, illustrations are, and per spec section 7 only images you own belong
 in `img/`.
 
-The source is written for Indian and US practice. Six substantive errors were found
-and corrected in batch 1; each correction carries the `source-corrected` tag and
-explains the discrepancy in its `warning` panel, so nothing is silently overridden.
-Search `source-corrected` to review them.
+The source is written for Indian and US practice, at Indian postgraduate entrance
+level. It is reliable on mechanism and classification and unreliable on current
+management. **Eleven substantive errors** have been found so far; each correction
+carries the `source-corrected` tag and states the discrepancy in its `warning`
+panel, so nothing is silently overridden. Search `source-corrected` to review them.
+
+| Batch | Entry | Problem with the source |
+|---|---|---|
+| 1 | `ph-partition` | pH partition rule stated inverted, contradicting its own diagram |
+| 1 | `hofmann-elimination` | spelled "Hoffmann" |
+| 1 | `mushroom-poisoning` | thioctic acid for *Amanita phalloides* — obsolete |
+| 1 | `dopamine` | low-dose "renal" dopamine — disproven, ANZICS 2000 |
+| 1 | `methyldopa` | spurious first step in the metabolic pathway |
+| 1 | `hypertensive-emergency` | labetalol "preferred" in phaeochromocytoma |
+| 2 | `asthma-management` | SABA-only relief, LABA without ICS — pre-2019 practice |
+| 2 | `peptic-ulcer-drugs` | ranitidine listed; withdrawn worldwide 2020 (NDMA) |
+| 2 | `laxatives` | liquid paraffin for the elderly; oral sodium phosphate prep |
+| 2 | `antitussives` | pholcodine listed; TGA-cancelled 2023, NMBA anaphylaxis risk |
+| 2 | `vomiting-physiology` | retching defined as respiratory muscles only |
+
+The MCQ/PYQ posters are deliberately skipped — they drill Indian entrance-exam
+recall and add nothing for GSSE or FRACS.
 
 ## Conventions
 

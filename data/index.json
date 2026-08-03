@@ -7,7 +7,9 @@
     "preop-au.json",
     "pharm-general.json",
     "pharm-ans.json",
-    "pharm-cvs.json"
+    "pharm-cvs.json",
+    "pharm-resp.json",
+    "pharm-git.json"
   ],
 
   "views": [
@@ -37,6 +39,24 @@
       "blurb": "Anatomy through to pharmacology, in learning order.",
       "tone": "red",
       "match": "sys:cardiovascular",
+      "groupBy": "disc",
+      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+    },
+    {
+      "id": "sys-respiratory",
+      "title": "Respiratory",
+      "blurb": "Airway disease from mechanism to management.",
+      "tone": "blue",
+      "match": "sys:respiratory",
+      "groupBy": "disc",
+      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+    },
+    {
+      "id": "sys-gastrointestinal",
+      "title": "Gastrointestinal",
+      "blurb": "Gut, acid and bowel — anatomy through to pharmacology.",
+      "tone": "green",
+      "match": "sys:gastrointestinal",
       "groupBy": "disc",
       "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
     },
