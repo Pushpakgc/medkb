@@ -1,0 +1,538 @@
+{
+  "id": "pharm-cns",
+  "title": "Pharmacology · Central nervous system",
+  "blurb": "Sedatives, anaesthetics, antiepileptics and antidepressants.",
+  "tone": "violet",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Sedatives and anaesthesia",
+      "entries": [
+        {
+          "id": "benzodiazepines",
+          "title": "Benzodiazepines",
+          "subtitle": "−zepam · −zolam",
+          "aka": [
+            "benzodiazepine",
+            "BZD",
+            "diazepam",
+            "midazolam",
+            "lorazepam",
+            "temazepam",
+            "clonazepam",
+            "oxazepam"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
+          "summary": "Increase the frequency of GABA-A chloride channel opening.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "Bind an allosteric site on the **GABA-A receptor** and increase the **frequency** of chloride channel opening — more Cl⁻ influx, hyperpolarisation, reduced neuronal excitability."
+            },
+            {
+              "label": "The distinction from barbiturates",
+              "value": "Benzodiazepines increase the **frequency** of channel opening; barbiturates increase its **duration**. Barbiturates can also open the channel without GABA present, which is why they have no ceiling effect and are far more lethal in overdose."
+            },
+            {
+              "label": "Requirement for GABA",
+              "value": "They only modulate — GABA must be present. This is the basis of their ceiling effect on respiratory depression when used alone."
+            },
+            {
+              "label": "Five pharmacological actions",
+              "value": "Sedative-hypnotic, anxiolytic, muscle relaxant, anticonvulsant, and **anterograde amnesia**."
+            },
+            {
+              "label": "Uses",
+              "value": "Anxiety, short-term insomnia, premedication and procedural sedation, status epilepticus, alcohol withdrawal, muscle spasm and spasticity."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Drowsiness, ataxia, confusion (especially in the elderly), anterograde amnesia, tolerance and dependence, and **paradoxical agitation** — most common in children and the elderly."
+            },
+            {
+              "label": "Interactions",
+              "value": "Additive CNS depression with alcohol, opioids, antihistamines and barbiturates. Most are **CYP3A4** substrates, so azoles and macrolides raise levels."
+            },
+            {
+              "label": "Which agents avoid hepatic phase I metabolism",
+              "value": "**Lorazepam, oxazepam and temazepam** undergo glucuronidation only, so they are preferred in liver disease and the elderly."
+            }
+          ],
+          "warning": "The ceiling effect on respiratory depression applies only to benzodiazepines given alone. Combined with an opioid the ceiling disappears, and this combination is the commonest cause of preventable respiratory arrest on a surgical ward — more so in undiagnosed obstructive sleep apnoea.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "high-yield"
+          ],
+          "links": [
+            "flumazenil",
+            "general-anaesthetics",
+            "cyp450",
+            "receptor-families"
+          ]
+        },
+        {
+          "id": "flumazenil",
+          "title": "Flumazenil",
+          "subtitle": "benzodiazepine antagonist",
+          "aka": [
+            "flumazenil",
+            "anexate",
+            "benzodiazepine reversal",
+            "benzodiazepine antidote"
+          ],
+          "status": {
+            "label": "ANTIDOTE",
+            "tone": "amber"
+          },
+          "summary": "Competitive antagonist at the benzodiazepine site. Shorter-acting than what it reverses.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "**Competitive antagonist** at the benzodiazepine binding site on the GABA-A receptor."
+            },
+            {
+              "label": "Half-life",
+              "value": "About 40–60 minutes — **shorter than diazepam, midazolam or lorazepam**. Resedation is expected and the patient must be observed."
+            },
+            {
+              "label": "Legitimate use",
+              "value": "Reversal of procedural sedation, and diagnostic use in undifferentiated coma where benzodiazepine overdose is strongly suspected."
+            },
+            {
+              "label": "Why it is rarely used in overdose",
+              "value": "Most benzodiazepine overdoses do well with airway support alone. The risk of precipitating a seizure usually outweighs the benefit of waking the patient."
+            }
+          ],
+          "warning": "Flumazenil precipitates seizures in patients on long-term benzodiazepines and in mixed overdose with a tricyclic antidepressant — it removes the only thing suppressing the seizure threshold. In a co-ingestion the seizure is then benzodiazepine-refractory. Do not give it to a patient with unknown ingestion history or a seizure disorder.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "toxicology",
+            "high-yield"
+          ],
+          "links": [
+            "benzodiazepines",
+            "agonists-antagonists"
+          ]
+        },
+        {
+          "id": "general-anaesthetics",
+          "title": "General anaesthetics",
+          "subtitle": "mechanism",
+          "aka": [
+            "general anaesthesia",
+            "GA",
+            "propofol",
+            "thiopentone",
+            "ketamine",
+            "sevoflurane",
+            "anaesthetic"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
+          "summary": "Enhance GABA-A inhibition — except ketamine, which blocks NMDA.",
+          "facts": [
+            {
+              "label": "Definition",
+              "value": "Drugs producing reversible loss of consciousness, sensation, reflexes and pain perception, by dose-dependent CNS depression."
+            },
+            {
+              "label": "The dominant mechanism",
+              "value": "Potentiation of **GABA-A** — increased Cl⁻ influx, hyperpolarisation, reduced excitability. True of propofol, thiopentone, etomidate and the volatile agents."
+            },
+            {
+              "label": "The exception",
+              "value": "**Ketamine** blocks **NMDA** receptors, reducing excitatory transmission instead of enhancing inhibition. Hence dissociative anaesthesia rather than simple CNS depression."
+            },
+            {
+              "label": "The triad of anaesthesia",
+              "value": "**Hypnosis, analgesia and muscle relaxation.** No single agent provides all three well, which is why modern practice is balanced anaesthesia with several drugs."
+            },
+            {
+              "label": "Why ketamine is useful in shock",
+              "value": "It preserves airway reflexes and respiratory drive, and its sympathomimetic effect maintains blood pressure — unlike propofol, which causes marked vasodilation and myocardial depression."
+            },
+            {
+              "label": "Etomidate's problem",
+              "value": "Excellent haemodynamic stability, but it causes **adrenal suppression** through 11β-hydroxylase inhibition even after a single dose."
+            }
+          ],
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "anaesthesia",
+            "high-yield"
+          ],
+          "links": [
+            "stages-of-anaesthesia",
+            "benzodiazepines",
+            "drug-distribution",
+            "hofmann-elimination"
+          ]
+        },
+        {
+          "id": "stages-of-anaesthesia",
+          "title": "Guedel's stages of anaesthesia",
+          "subtitle": "analgesia · excitement · surgical · medullary",
+          "aka": [
+            "guedel",
+            "stages of anaesthesia",
+            "planes of anaesthesia",
+            "AESM"
+          ],
+          "status": {
+            "label": "HISTORICAL",
+            "tone": "amber"
+          },
+          "summary": "Four stages described for ether. Rarely observable in modern practice.",
+          "flowLabel": "Tap a stage",
+          "flow": [
+            {
+              "step": "I",
+              "title": "Analgesia",
+              "tone": "green",
+              "detail": "Conscious, pain perception reduced, mild euphoria, respiration normal. **Lowest dose.**"
+            },
+            {
+              "step": "II",
+              "title": "Excitement",
+              "tone": "amber",
+              "detail": "Excitation, delirium, irregular respiration, **increased blood pressure and heart rate, dilated pupils**. Risk of laryngospasm, vomiting and aspiration — the stage you want to pass through fast."
+            },
+            {
+              "step": "III",
+              "title": "Surgical anaesthesia",
+              "tone": "blue",
+              "detail": "Unconscious, skeletal muscle relaxation, regular respiration, stable blood pressure and heart rate, corneal and other reflexes absent, pupils normal. **The target.**"
+            },
+            {
+              "step": "IV",
+              "title": "Medullary paralysis",
+              "tone": "red",
+              "detail": "Overdose. Depression of the medulla — respiration stops, severe hypotension, cardiovascular collapse and death."
+            }
+          ],
+          "facts": [
+            {
+              "label": "Mnemonic",
+              "value": "**A-E-S-M** — Analgesia, Excitement, Surgical, Medullary."
+            },
+            {
+              "label": "Why stage II matters",
+              "value": "It is the dangerous stage. Rapid intravenous induction exists largely to move through it in seconds rather than minutes."
+            },
+            {
+              "label": "Depth depends on",
+              "value": "Dose, potency of the agent, and individual sensitivity."
+            }
+          ],
+          "warning": "Guedel described these stages in 1937 using **ether alone, without premedication or muscle relaxants**. With modern intravenous induction and balanced anaesthesia the stages are compressed to the point of being unobservable, and depth is judged by clinical signs and processed EEG instead. Learn it as exam material and as the reason rapid induction is safer — not as something you will see.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "anaesthesia",
+            "high-yield"
+          ],
+          "links": [
+            "general-anaesthetics",
+            "benzodiazepines"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Epilepsy",
+      "entries": [
+        {
+          "id": "antiepileptics",
+          "title": "Antiepileptic drugs",
+          "subtitle": "by mechanism",
+          "aka": [
+            "antiepileptic",
+            "anticonvulsant",
+            "AED",
+            "phenytoin",
+            "valproate",
+            "carbamazepine",
+            "levetiracetam",
+            "lamotrigine"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
+          "summary": "Block sodium channels, enhance GABA, or block T-type calcium channels.",
+          "table": {
+            "cols": [
+              "Mechanism",
+              "Agents",
+              "Best for"
+            ],
+            "rows": [
+              [
+                "Na⁺ channel blockade",
+                "Phenytoin, carbamazepine, oxcarbazepine, lamotrigine, lacosamide",
+                "Focal seizures, generalised tonic-clonic"
+              ],
+              [
+                "↑ GABA activity",
+                "Benzodiazepines, phenobarbitone, vigabatrin, tiagabine",
+                "Status epilepticus, adjunct"
+              ],
+              [
+                "T-type Ca²⁺ blockade",
+                "**Ethosuximide**, valproate",
+                "**Absence** seizures"
+              ],
+              [
+                "SV2A binding",
+                "Levetiracetam, brivaracetam",
+                "Broad spectrum, few interactions"
+              ],
+              [
+                "Multiple mechanisms",
+                "Valproate, topiramate, zonisamide",
+                "Broad spectrum"
+              ]
+            ]
+          },
+          "facts": [
+            {
+              "label": "Phenytoin's kinetics",
+              "value": "**Zero-order (saturation) kinetics** in the therapeutic range — a small dose increase produces a disproportionately large rise in level. This is why it needs monitoring and why toxicity appears abruptly."
+            },
+            {
+              "label": "Phenytoin toxicity",
+              "value": "Nystagmus first, then ataxia, then slurred speech and confusion. Chronic use causes **gingival hyperplasia**, hirsutism, coarse facies, folate deficiency and cerebellar atrophy."
+            },
+            {
+              "label": "Carbamazepine",
+              "value": "A potent **enzyme inducer** that induces its own metabolism (autoinduction). Causes hyponatraemia via SIADH. Screen for **HLA-B*15:02** in patients of Han Chinese, Thai or Malaysian ancestry — a strong predictor of Stevens–Johnson syndrome."
+            },
+            {
+              "label": "Valproate",
+              "value": "Broad spectrum but an enzyme **inhibitor**. Causes weight gain, tremor, hair loss, hepatotoxicity, pancreatitis and hyperammonaemia."
+            },
+            {
+              "label": "Lamotrigine",
+              "value": "Well tolerated but causes a **serious rash** including Stevens–Johnson syndrome if titrated too fast. Valproate doubles lamotrigine levels, so the starting dose is halved."
+            },
+            {
+              "label": "Which agent has fewest interactions",
+              "value": "**Levetiracetam** — renally cleared, no significant hepatic metabolism, which is why it dominates acute use."
+            }
+          ],
+          "warning": "Sodium valproate is teratogenic in a dose-dependent way, causing neural tube defects, congenital malformation in roughly 10% and neurodevelopmental disorder in up to 30–40% of exposed children. It must not be prescribed to a woman of childbearing potential unless there is no alternative and a pregnancy prevention programme is in place.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "high-yield"
+          ],
+          "links": [
+            "status-epilepticus",
+            "benzodiazepines",
+            "cyp450"
+          ]
+        },
+        {
+          "id": "status-epilepticus",
+          "title": "Status epilepticus",
+          "subtitle": "escalating pharmacological management",
+          "aka": [
+            "status epilepticus",
+            "seizure emergency",
+            "convulsive status"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Benzodiazepine first, then a second-line agent, then anaesthesia.",
+          "flowLabel": "Tap a step",
+          "flow": [
+            {
+              "step": "0",
+              "title": "Definition and resuscitation",
+              "tone": "red",
+              "detail": "A seizure lasting **5 minutes or more**, or repeated seizures without recovery of consciousness. Airway, oxygen, IV access, **check glucose**, take bloods including antiepileptic levels."
+            },
+            {
+              "step": "1",
+              "title": "First line — benzodiazepine",
+              "tone": "amber",
+              "detail": "IV **lorazepam**, or midazolam intramuscular or buccal if no IV access. Repeat once after 5–10 minutes.",
+              "children": [
+                {
+                  "step": "1a",
+                  "title": "Why lorazepam over diazepam",
+                  "detail": "Diazepam is more lipophilic and redistributes rapidly out of the brain, so its anticonvulsant effect is shorter despite a longer plasma half-life."
+                },
+                {
+                  "step": "1b",
+                  "title": "Give thiamine if alcohol is possible",
+                  "detail": "Glucose without thiamine in a thiamine-deficient patient can precipitate Wernicke encephalopathy."
+                }
+              ]
+            },
+            {
+              "step": "2",
+              "title": "Second line",
+              "tone": "blue",
+              "detail": "**Levetiracetam, sodium valproate or phenytoin** by infusion. Levetiracetam is increasingly first choice — the ESETT trial found all three equally effective, and levetiracetam has the fewest interactions and least cardiovascular toxicity."
+            },
+            {
+              "step": "3",
+              "title": "Third line — refractory status",
+              "tone": "violet",
+              "detail": "**General anaesthesia** with propofol, midazolam or thiopentone infusion, with intubation, ventilation and continuous EEG. Involve intensive care."
+            },
+            {
+              "step": "4",
+              "title": "Find the cause",
+              "tone": "green",
+              "detail": "Hypoglycaemia, electrolyte disturbance, sepsis, eclampsia, drug withdrawal (alcohol, benzodiazepines), toxicity, intracranial haemorrhage, tumour, non-adherence to antiepileptics."
+            }
+          ],
+          "warning": "Phenytoin must be given through a large vein with cardiac monitoring, at no more than 50 mg/min — faster infusion causes hypotension and arrhythmia. Extravasation causes purple glove syndrome and tissue necrosis. Never mix it with glucose-containing fluid; it precipitates.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "antiepileptics",
+            "benzodiazepines",
+            "general-anaesthetics"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mood",
+      "entries": [
+        {
+          "id": "ssris",
+          "title": "SSRIs",
+          "subtitle": "selective serotonin reuptake inhibitors",
+          "aka": [
+            "SSRI",
+            "fluoxetine",
+            "sertraline",
+            "escitalopram",
+            "citalopram",
+            "paroxetine",
+            "antidepressant"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
+          "summary": "Block presynaptic serotonin reuptake. Four to six weeks to full effect.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "Block the presynaptic **serotonin transporter (SERT)**, increasing 5-HT in the synaptic cleft."
+            },
+            {
+              "label": "Why the delay",
+              "value": "The transporter is blocked within hours, but clinical benefit takes **4–6 weeks** — the effect depends on downstream receptor downregulation and neuroplastic change, not on synaptic serotonin alone."
+            },
+            {
+              "label": "Uses",
+              "value": "Major depression (first line), generalised anxiety, OCD, panic disorder, PTSD, bulimia, premenstrual dysphoric disorder."
+            },
+            {
+              "label": "Why they replaced tricyclics",
+              "value": "Far safer in **overdose**. Tricyclics cause sodium channel blockade, arrhythmia and seizures, which matters in a population at elevated risk of self-harm."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Nausea and diarrhoea, headache, insomnia or agitation early, **sexual dysfunction** (common and a frequent reason for stopping), **hyponatraemia via SIADH** (especially in the elderly), and increased bleeding risk."
+            },
+            {
+              "label": "Discontinuation syndrome",
+              "value": "Dizziness, electric-shock sensations, irritability and flu-like symptoms on abrupt cessation. Worst with **paroxetine** (short half-life), negligible with **fluoxetine** (long half-life active metabolite)."
+            },
+            {
+              "label": "Interactions",
+              "value": "Fluoxetine and paroxetine are potent **CYP2D6** inhibitors — they reduce conversion of codeine and tamoxifen to their active forms. Sertraline and escitalopram have the cleanest interaction profiles."
+            }
+          ],
+          "warning": "SSRIs deplete platelet serotonin and impair aggregation, because platelets cannot synthesise it and depend entirely on reuptake. Combined with an NSAID or an anticoagulant this measurably increases gastrointestinal bleeding risk. Consider gastroprotection when an SSRI and an NSAID are prescribed together.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "high-yield"
+          ],
+          "links": [
+            "serotonin-syndrome",
+            "cyp450",
+            "ppis"
+          ]
+        },
+        {
+          "id": "serotonin-syndrome",
+          "title": "Serotonin syndrome",
+          "subtitle": "the triad, and the drugs that cause it",
+          "aka": [
+            "serotonin syndrome",
+            "serotonin toxicity",
+            "cyproheptadine",
+            "pethidine interaction"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Autonomic instability, altered mental state and neuromuscular excitability.",
+          "facts": [
+            {
+              "label": "The triad",
+              "value": "**Altered mental state** (agitation, confusion), **autonomic instability** (fever, tachycardia, sweating, diarrhoea, mydriasis) and **neuromuscular excitability** (clonus, hyperreflexia, tremor, rigidity)."
+            },
+            {
+              "label": "The single most useful sign",
+              "value": "**Inducible or spontaneous clonus, worse in the lower limbs.** It is what separates serotonin syndrome from neuroleptic malignant syndrome."
+            },
+            {
+              "label": "Time course",
+              "value": "Onset within **hours** of the precipitating dose. Neuroleptic malignant syndrome develops over days and produces lead-pipe rigidity with **hyporeflexia**."
+            },
+            {
+              "label": "Serotonergic drugs to know",
+              "value": "SSRIs and SNRIs, MAOIs, tricyclics, **tramadol, pethidine, fentanyl**, ondansetron, metoclopramide, linezolid, methylene blue, St John's wort, lithium, triptans."
+            },
+            {
+              "label": "Treatment",
+              "value": "Stop the serotonergic drugs. Supportive care, benzodiazepines for agitation and rigidity, active cooling. **Cyproheptadine** (a 5-HT₂A antagonist) in severe cases."
+            },
+            {
+              "label": "Why dantrolene is wrong",
+              "value": "The rigidity is centrally driven, not a muscle membrane problem. Dantrolene treats malignant hyperthermia, not this."
+            }
+          ],
+          "warning": "Two combinations catch surgical teams out. **Pethidine or tramadol in a patient on an SSRI or MAOI** — both are serotonin reuptake inhibitors as well as opioids. And **methylene blue**, used in parathyroid and sentinel node localisation, is a potent MAO-A inhibitor and has precipitated serotonin syndrome intraoperatively in patients on antidepressants. Check the drug chart before either.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:neuro",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "ssris",
+            "ondansetron",
+            "metoclopramide"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -95,7 +95,7 @@ for (const { file, en } of entries) {
 
 for (const v of manifest.views || []) {
   const n = entries.filter(({ en }) => (en.tags || []).includes(v.match)).length;
-  if (n === 0) warn(`view "${v.id}" matches no entries (looking for tag "${v.match}")`);
+  if (n === 0) console.log(`  reserved view "${v.id}" — no entries tagged "${v.match}" yet, card hidden`);
   const groups = new Set();
   const prefix = (v.groupBy || 'disc') + ':';
   entries.forEach(({ en }) => {

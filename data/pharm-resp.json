@@ -13,136 +13,402 @@
           "id": "asthma-pathophysiology",
           "title": "Asthma — pathophysiology",
           "subtitle": "variable obstruction · hyperresponsiveness",
-          "aka": ["bronchial asthma", "asthma pathogenesis", "airway hyperresponsiveness"],
-          "status": { "label": "PATHOLOGY", "tone": "teal" },
+          "aka": [
+            "bronchial asthma",
+            "asthma pathogenesis",
+            "airway hyperresponsiveness"
+          ],
+          "status": {
+            "label": "PATHOLOGY",
+            "tone": "teal"
+          },
           "summary": "Chronic airway inflammation producing reversible obstruction and hyperresponsiveness.",
           "flowLabel": "Tap a stage",
           "flow": [
-            { "step": "1", "title": "Trigger", "tone": "blue", "detail": "Allergen, viral infection, cold air, exercise, aspirin, beta-blocker, emotional stress, occupational exposure." },
-            { "step": "2", "title": "Mediator release", "tone": "violet", "detail": "Mast cell degranulation releases **histamine, leukotrienes (LTC₄, LTD₄), prostaglandins and platelet-activating factor**. IgE-mediated in atopic asthma." },
-            { "step": "3", "title": "Early phase — minutes", "tone": "amber", "detail": "Bronchoconstriction. Reversed by a **β₂ agonist**, and this is the phase a reliever treats." },
-            { "step": "4", "title": "Late phase — 4–8 hours", "tone": "red", "detail": "Eosinophil and lymphocyte infiltration, mucosal oedema, mucus plugging. **Not** reversed by a β₂ agonist — this is what corticosteroids prevent." },
-            { "step": "5", "title": "Airway remodelling", "tone": "red", "detail": "Chronic inflammation causes basement membrane thickening, smooth muscle hypertrophy and goblet cell hyperplasia, producing fixed obstruction." }
+            {
+              "step": "1",
+              "title": "Trigger",
+              "tone": "blue",
+              "detail": "Allergen, viral infection, cold air, exercise, aspirin, beta-blocker, emotional stress, occupational exposure."
+            },
+            {
+              "step": "2",
+              "title": "Mediator release",
+              "tone": "violet",
+              "detail": "Mast cell degranulation releases **histamine, leukotrienes (LTC₄, LTD₄), prostaglandins and platelet-activating factor**. IgE-mediated in atopic asthma."
+            },
+            {
+              "step": "3",
+              "title": "Early phase — minutes",
+              "tone": "amber",
+              "detail": "Bronchoconstriction. Reversed by a **β₂ agonist**, and this is the phase a reliever treats."
+            },
+            {
+              "step": "4",
+              "title": "Late phase — 4–8 hours",
+              "tone": "red",
+              "detail": "Eosinophil and lymphocyte infiltration, mucosal oedema, mucus plugging. **Not** reversed by a β₂ agonist — this is what corticosteroids prevent."
+            },
+            {
+              "step": "5",
+              "title": "Airway remodelling",
+              "tone": "red",
+              "detail": "Chronic inflammation causes basement membrane thickening, smooth muscle hypertrophy and goblet cell hyperplasia, producing fixed obstruction."
+            }
           ],
           "facts": [
-            { "label": "The three components of obstruction", "value": "**Bronchospasm, mucosal oedema and excess mucus.** A bronchodilator addresses only the first." },
-            { "label": "Why asthma is described as variable", "value": "Obstruction varies over time and with treatment — this is what distinguishes it from COPD, where obstruction is largely fixed." },
-            { "label": "Symptoms", "value": "Wheeze, breathlessness, chest tightness, cough — classically worse at night and in the early morning." }
+            {
+              "label": "The three components of obstruction",
+              "value": "**Bronchospasm, mucosal oedema and excess mucus.** A bronchodilator addresses only the first."
+            },
+            {
+              "label": "Why asthma is described as variable",
+              "value": "Obstruction varies over time and with treatment — this is what distinguishes it from COPD, where obstruction is largely fixed."
+            },
+            {
+              "label": "Symptoms",
+              "value": "Wheeze, breathlessness, chest tightness, cough — classically worse at night and in the early morning."
+            }
           ],
-          "tags": ["disc:pharmacology", "sys:respiratory", "high-yield"],
-          "links": ["beta2-agonists", "inhaled-corticosteroids", "asthma-management", "leukotriene-antagonists"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "high-yield"
+          ],
+          "links": [
+            "beta2-agonists",
+            "inhaled-corticosteroids",
+            "asthma-management",
+            "leukotriene-antagonists"
+          ]
         },
         {
           "id": "beta2-agonists",
           "title": "β₂ agonists",
           "subtitle": "SABA and LABA",
-          "aka": ["salbutamol", "albuterol", "terbutaline", "salmeterol", "formoterol", "ventolin", "SABA", "LABA", "reliever"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "salbutamol",
+            "albuterol",
+            "terbutaline",
+            "salmeterol",
+            "formoterol",
+            "ventolin",
+            "SABA",
+            "LABA",
+            "reliever"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Relax bronchial smooth muscle via cAMP. Never used alone in asthma.",
           "facts": [
-            { "label": "Mechanism", "value": "β₂ stimulation → adenylyl cyclase → **↑ cAMP** → bronchial smooth muscle relaxation." },
-            { "label": "Short-acting (SABA)", "value": "Salbutamol, terbutaline. Onset within minutes, lasting 4–6 hours." },
-            { "label": "Long-acting (LABA)", "value": "Salmeterol (slow onset), formoterol (**rapid onset**, which is why it can be used in a combination reliever)." },
-            { "label": "Adverse effects", "value": "Tremor, tachycardia, palpitations, **hypokalaemia**, hyperglycaemia, lactic acidosis at high dose." },
-            { "label": "Why they lower potassium", "value": "β₂ stimulation drives K⁺ into cells via Na⁺/K⁺-ATPase — the same mechanism used deliberately in hyperkalaemia." },
-            { "label": "Other uses of β₂ agonists", "value": "Hyperkalaemia (nebulised salbutamol), and tocolysis in preterm labour (terbutaline)." }
+            {
+              "label": "Mechanism",
+              "value": "β₂ stimulation → adenylyl cyclase → **↑ cAMP** → bronchial smooth muscle relaxation."
+            },
+            {
+              "label": "Short-acting (SABA)",
+              "value": "Salbutamol, terbutaline. Onset within minutes, lasting 4–6 hours."
+            },
+            {
+              "label": "Long-acting (LABA)",
+              "value": "Salmeterol (slow onset), formoterol (**rapid onset**, which is why it can be used in a combination reliever)."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Tremor, tachycardia, palpitations, **hypokalaemia**, hyperglycaemia, lactic acidosis at high dose."
+            },
+            {
+              "label": "Why they lower potassium",
+              "value": "β₂ stimulation drives K⁺ into cells via Na⁺/K⁺-ATPase — the same mechanism used deliberately in hyperkalaemia."
+            },
+            {
+              "label": "Other uses of β₂ agonists",
+              "value": "Hyperkalaemia (nebulised salbutamol), and tocolysis in preterm labour (terbutaline)."
+            }
           ],
           "warning": "**LABA monotherapy in asthma increases the risk of death.** A long-acting β₂ agonist must never be prescribed for asthma without an inhaled corticosteroid — combination inhalers exist precisely to make this impossible to get wrong. This does not apply to COPD, where LABA monotherapy is appropriate.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "high-yield"],
-          "links": ["asthma-management", "inhaled-corticosteroids", "adrenergic-receptors", "asthma-pathophysiology"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "high-yield"
+          ],
+          "links": [
+            "asthma-management",
+            "inhaled-corticosteroids",
+            "adrenergic-receptors",
+            "asthma-pathophysiology"
+          ]
         },
         {
           "id": "inhaled-corticosteroids",
           "title": "Inhaled corticosteroids",
           "subtitle": "the controller, not the reliever",
-          "aka": ["ICS", "budesonide", "fluticasone", "beclomethasone", "ciclesonide", "preventer", "inhaled steroid"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "ICS",
+            "budesonide",
+            "fluticasone",
+            "beclomethasone",
+            "ciclesonide",
+            "preventer",
+            "inhaled steroid"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Treat the inflammation, not the bronchospasm. No immediate relief.",
           "facts": [
-            { "label": "Mechanism", "value": "Bind intracellular glucocorticoid receptors → induce **annexin A1 (lipocortin)** → inhibit phospholipase A₂ → reduced prostaglandins and leukotrienes." },
-            { "label": "What they do", "value": "Reduce mucosal oedema, mucus secretion and airway hyperreactivity; prevent the **late phase reaction**." },
-            { "label": "What they do not do", "value": "**They do not bronchodilate.** No role in relieving an acute attack on their own." },
-            { "label": "Onset", "value": "Hours to first effect; maximum benefit over days to weeks. They act on gene transcription, which takes time." },
-            { "label": "Agents", "value": "Beclomethasone, budesonide, fluticasone, ciclesonide." },
-            { "label": "Local adverse effects", "value": "**Oral candidiasis** and dysphonia — reduced by rinsing and spitting after each dose, and by using a spacer." },
-            { "label": "Systemic adverse effects", "value": "Uncommon at standard dose. At high dose: adrenal suppression, reduced bone density, growth velocity reduction in children, skin thinning, cataract and glaucoma." }
+            {
+              "label": "Mechanism",
+              "value": "Bind intracellular glucocorticoid receptors → induce **annexin A1 (lipocortin)** → inhibit phospholipase A₂ → reduced prostaglandins and leukotrienes."
+            },
+            {
+              "label": "What they do",
+              "value": "Reduce mucosal oedema, mucus secretion and airway hyperreactivity; prevent the **late phase reaction**."
+            },
+            {
+              "label": "What they do not do",
+              "value": "**They do not bronchodilate.** No role in relieving an acute attack on their own."
+            },
+            {
+              "label": "Onset",
+              "value": "Hours to first effect; maximum benefit over days to weeks. They act on gene transcription, which takes time."
+            },
+            {
+              "label": "Agents",
+              "value": "Beclomethasone, budesonide, fluticasone, ciclesonide."
+            },
+            {
+              "label": "Local adverse effects",
+              "value": "**Oral candidiasis** and dysphonia — reduced by rinsing and spitting after each dose, and by using a spacer."
+            },
+            {
+              "label": "Systemic adverse effects",
+              "value": "Uncommon at standard dose. At high dose: adrenal suppression, reduced bone density, growth velocity reduction in children, skin thinning, cataract and glaucoma."
+            }
           ],
-          "warning": "A patient on long-term high-dose inhaled or any oral corticosteroid may have a suppressed hypothalamic–pituitary–adrenal axis and cannot mount a stress response to surgery. Ask about steroid use preoperatively and consider perioperative cover.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "high-yield", "perioperative"],
-          "links": ["asthma-management", "beta2-agonists", "preop-continue-other", "asthma-pathophysiology"]
+          "warning": "Long-term high-dose inhaled or any oral corticosteroid suppresses the hypothalamic–pituitary–adrenal axis, so the patient cannot mount a cortisol response to physiological stress. Suppression can persist for months after the drug is stopped, and presents as hypotension refractory to fluid and vasopressors.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "high-yield"
+          ],
+          "links": [
+            "asthma-management",
+            "beta2-agonists",
+            "asthma-pathophysiology"
+          ]
         },
         {
           "id": "methylxanthines",
           "title": "Methylxanthines",
           "subtitle": "theophylline · aminophylline",
-          "aka": ["theophylline", "aminophylline", "methylxanthine"],
-          "status": { "label": "NARROW INDEX", "tone": "red" },
+          "aka": [
+            "theophylline",
+            "aminophylline",
+            "methylxanthine"
+          ],
+          "status": {
+            "label": "NARROW INDEX",
+            "tone": "red"
+          },
           "summary": "Weak bronchodilator with a narrow therapeutic index and many interactions.",
           "facts": [
-            { "label": "Mechanism", "value": "**Phosphodiesterase inhibition** → ↑ cAMP → bronchodilation, plus **adenosine receptor antagonism** and a mild anti-inflammatory effect at low dose." },
-            { "label": "Aminophylline", "value": "Theophylline complexed with ethylenediamine to improve water solubility, allowing intravenous use." },
-            { "label": "Adverse effects", "value": "Nausea and vomiting, headache, insomnia, tremor. At toxic levels: **arrhythmia and seizures**, which may be the first manifestation." },
-            { "label": "Why the interactions matter so much", "value": "Metabolised by **CYP1A2**. Levels rise with erythromycin, ciprofloxacin, cimetidine and in heart failure or liver disease; they fall with smoking, phenytoin and rifampicin." },
-            { "label": "The smoking trap", "value": "Smoking induces CYP1A2. A smoker admitted to hospital and stopped from smoking will have **rising theophylline levels** over the following days." },
-            { "label": "Current role", "value": "Largely superseded. Reserved as add-on therapy where inhaled treatment is insufficient." }
+            {
+              "label": "Mechanism",
+              "value": "**Phosphodiesterase inhibition** → ↑ cAMP → bronchodilation, plus **adenosine receptor antagonism** and a mild anti-inflammatory effect at low dose."
+            },
+            {
+              "label": "Aminophylline",
+              "value": "Theophylline complexed with ethylenediamine to improve water solubility, allowing intravenous use."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Nausea and vomiting, headache, insomnia, tremor. At toxic levels: **arrhythmia and seizures**, which may be the first manifestation."
+            },
+            {
+              "label": "Why the interactions matter so much",
+              "value": "Metabolised by **CYP1A2**. Levels rise with erythromycin, ciprofloxacin, cimetidine and in heart failure or liver disease; they fall with smoking, phenytoin and rifampicin."
+            },
+            {
+              "label": "The smoking trap",
+              "value": "Smoking induces CYP1A2. A smoker admitted to hospital and stopped from smoking will have **rising theophylline levels** over the following days."
+            },
+            {
+              "label": "Current role",
+              "value": "Largely superseded. Reserved as add-on therapy where inhaled treatment is insufficient."
+            }
           ],
           "warning": "Theophylline toxicity can present with seizures or ventricular arrhythmia without preceding nausea, particularly in chronic overdose. Do not use the absence of gastrointestinal symptoms as reassurance.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "toxicology", "high-yield"],
-          "links": ["cyp450", "asthma-management", "drug-interactions"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "toxicology",
+            "high-yield"
+          ],
+          "links": [
+            "cyp450",
+            "asthma-management",
+            "drug-interactions"
+          ]
         },
         {
           "id": "inhaled-anticholinergics",
           "title": "Inhaled anticholinergics",
           "subtitle": "ipratropium · tiotropium",
-          "aka": ["ipratropium", "tiotropium", "atrovent", "SAMA", "LAMA", "antimuscarinic inhaler"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "ipratropium",
+            "tiotropium",
+            "atrovent",
+            "SAMA",
+            "LAMA",
+            "antimuscarinic inhaler"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Block M₃ receptors — more useful in COPD than in asthma.",
           "facts": [
-            { "label": "Mechanism", "value": "Block **M₃ muscarinic receptors** on airway smooth muscle and glands — bronchodilation and reduced secretions." },
-            { "label": "Agents", "value": "Ipratropium (short-acting, SAMA); tiotropium, glycopyrronium, umeclidinium (long-acting, LAMA)." },
-            { "label": "Why they are quaternary compounds", "value": "The permanent positive charge means almost no absorption from the airway and no central effects — the systemic antimuscarinic burden is minimal." },
-            { "label": "Role in COPD versus asthma", "value": "More effective in **COPD**, where vagal tone is a larger component of the obstruction. In asthma they are second-line, though ipratropium is added to salbutamol in acute severe attacks." },
-            { "label": "Adverse effects", "value": "Dry mouth, bitter taste. Urinary retention and glaucoma exacerbation are uncommon but occur, particularly with nebulised drug reaching the eyes." }
+            {
+              "label": "Mechanism",
+              "value": "Block **M₃ muscarinic receptors** on airway smooth muscle and glands — bronchodilation and reduced secretions."
+            },
+            {
+              "label": "Agents",
+              "value": "Ipratropium (short-acting, SAMA); tiotropium, glycopyrronium, umeclidinium (long-acting, LAMA)."
+            },
+            {
+              "label": "Why they are quaternary compounds",
+              "value": "The permanent positive charge means almost no absorption from the airway and no central effects — the systemic antimuscarinic burden is minimal."
+            },
+            {
+              "label": "Role in COPD versus asthma",
+              "value": "More effective in **COPD**, where vagal tone is a larger component of the obstruction. In asthma they are second-line, though ipratropium is added to salbutamol in acute severe attacks."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Dry mouth, bitter taste. Urinary retention and glaucoma exacerbation are uncommon but occur, particularly with nebulised drug reaching the eyes."
+            }
           ],
           "warning": "Nebulised ipratropium delivered through a loose-fitting mask can precipitate acute angle-closure glaucoma by reaching the eye directly. Use a mouthpiece, or ensure the mask fits, in patients with a shallow anterior chamber.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "sys:autonomic"],
-          "links": ["muscarinic-actions", "asthma-management", "beta2-agonists"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "sys:autonomic"
+          ],
+          "links": [
+            "muscarinic-actions",
+            "asthma-management",
+            "beta2-agonists"
+          ]
         },
         {
           "id": "leukotriene-antagonists",
           "title": "Leukotriene receptor antagonists",
           "subtitle": "montelukast",
-          "aka": ["montelukast", "singulair", "zafirlukast", "leukotriene", "LTRA"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "montelukast",
+            "singulair",
+            "zafirlukast",
+            "leukotriene",
+            "LTRA"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Oral controller; useful in exercise-induced and aspirin-sensitive asthma.",
           "facts": [
-            { "label": "Mechanism", "value": "Block the **CysLT₁ receptor**, preventing the bronchoconstriction, oedema and eosinophil recruitment caused by LTC₄, LTD₄ and LTE₄." },
-            { "label": "Best niches", "value": "**Exercise-induced** bronchoconstriction, **aspirin-exacerbated respiratory disease**, and asthma with coexisting allergic rhinitis." },
-            { "label": "Advantage", "value": "Oral and once daily, which suits patients with poor inhaler technique or adherence." },
-            { "label": "Aspirin-exacerbated respiratory disease", "value": "The triad of asthma, nasal polyps and aspirin sensitivity. COX inhibition shunts arachidonic acid down the lipoxygenase pathway, so leukotriene blockade is mechanistically apt." }
+            {
+              "label": "Mechanism",
+              "value": "Block the **CysLT₁ receptor**, preventing the bronchoconstriction, oedema and eosinophil recruitment caused by LTC₄, LTD₄ and LTE₄."
+            },
+            {
+              "label": "Best niches",
+              "value": "**Exercise-induced** bronchoconstriction, **aspirin-exacerbated respiratory disease**, and asthma with coexisting allergic rhinitis."
+            },
+            {
+              "label": "Advantage",
+              "value": "Oral and once daily, which suits patients with poor inhaler technique or adherence."
+            },
+            {
+              "label": "Aspirin-exacerbated respiratory disease",
+              "value": "The triad of asthma, nasal polyps and aspirin sensitivity. COX inhibition shunts arachidonic acid down the lipoxygenase pathway, so leukotriene blockade is mechanistically apt."
+            }
           ],
           "warning": "Montelukast carries a boxed warning for serious neuropsychiatric events — agitation, depression, sleep disturbance, nightmares and suicidal ideation. Ask about mood and sleep at every review, particularly in children and adolescents.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "sys:inflammation"],
-          "links": ["asthma-management", "asthma-pathophysiology", "inhaled-corticosteroids"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "sys:inflammation"
+          ],
+          "links": [
+            "asthma-management",
+            "asthma-pathophysiology",
+            "inhaled-corticosteroids"
+          ]
         },
         {
           "id": "asthma-management",
           "title": "Asthma — pharmacological management",
           "subtitle": "controller and reliever",
-          "aka": ["asthma treatment", "asthma stepwise", "asthma ladder", "GINA", "preventer reliever"],
-          "status": { "label": "HIGH YIELD", "tone": "amber" },
+          "aka": [
+            "asthma treatment",
+            "asthma stepwise",
+            "asthma ladder",
+            "GINA",
+            "preventer reliever"
+          ],
+          "status": {
+            "label": "HIGH YIELD",
+            "tone": "amber"
+          },
           "summary": "Every asthmatic needs an inhaled corticosteroid. Reliever-only treatment is obsolete.",
           "facts": [
-            { "label": "The organising idea", "value": "**Controllers** treat inflammation and prevent attacks. **Relievers** treat bronchospasm and relieve symptoms. Asthma is an inflammatory disease, so controller therapy is the foundation." },
-            { "label": "Why SABA-only treatment was abandoned", "value": "Reliever-only therapy treats the symptom while the inflammation progresses. It is associated with **increased exacerbations and asthma death**, and heavy SABA use is itself a marker of risk." },
-            { "label": "What replaced it", "value": "An **ICS-containing reliever** — most commonly budesonide–formoterol — so that every reliever dose also delivers an anti-inflammatory dose." },
-            { "label": "Maintenance and reliever therapy (MART)", "value": "A single budesonide–formoterol inhaler used both regularly and as needed. Formoterol's rapid onset is what makes this possible; salmeterol cannot be used this way." },
-            { "label": "Add-on options", "value": "LAMA (tiotropium), leukotriene receptor antagonist, and biologics — anti-IgE (omalizumab), anti-IL-5 (mepolizumab, benralizumab), anti-IL-4Rα (dupilumab) — for severe eosinophilic or allergic phenotypes." },
-            { "label": "Drugs that can precipitate asthma", "value": "Non-selective **beta-blockers**, aspirin and other NSAIDs, adenosine, and cholinergic drugs." }
+            {
+              "label": "The organising idea",
+              "value": "**Controllers** treat inflammation and prevent attacks. **Relievers** treat bronchospasm and relieve symptoms. Asthma is an inflammatory disease, so controller therapy is the foundation."
+            },
+            {
+              "label": "Why SABA-only treatment was abandoned",
+              "value": "Reliever-only therapy treats the symptom while the inflammation progresses. It is associated with **increased exacerbations and asthma death**, and heavy SABA use is itself a marker of risk."
+            },
+            {
+              "label": "What replaced it",
+              "value": "An **ICS-containing reliever** — most commonly budesonide–formoterol — so that every reliever dose also delivers an anti-inflammatory dose."
+            },
+            {
+              "label": "Maintenance and reliever therapy (MART)",
+              "value": "A single budesonide–formoterol inhaler used both regularly and as needed. Formoterol's rapid onset is what makes this possible; salmeterol cannot be used this way."
+            },
+            {
+              "label": "Add-on options",
+              "value": "LAMA (tiotropium), leukotriene receptor antagonist, and biologics — anti-IgE (omalizumab), anti-IL-5 (mepolizumab, benralizumab), anti-IL-4Rα (dupilumab) — for severe eosinophilic or allergic phenotypes."
+            },
+            {
+              "label": "Drugs that can precipitate asthma",
+              "value": "Non-selective **beta-blockers**, aspirin and other NSAIDs, adenosine, and cholinergic drugs."
+            }
           ],
           "warning": "The source poster teaches that β₂ agonists are the drug of choice for acute relief and lists LABAs as maintenance therapy, without mentioning inhaled corticosteroids as a mandatory partner. That reflects pre-2019 practice. Current Australian and international guidance is that **no adult or adolescent with asthma should be treated with a SABA alone**, and that a LABA is never used without an ICS.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "high-yield", "guideline-derived", "source-corrected"],
-          "links": ["beta2-agonists", "inhaled-corticosteroids", "leukotriene-antagonists", "methylxanthines", "inhaled-anticholinergics", "beta-blockers"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "high-yield",
+            "guideline-derived",
+            "source-corrected"
+          ],
+          "links": [
+            "beta2-agonists",
+            "inhaled-corticosteroids",
+            "leukotriene-antagonists",
+            "methylxanthines",
+            "inhaled-anticholinergics",
+            "beta-blockers"
+          ]
         }
       ]
     },
@@ -153,79 +419,243 @@
           "id": "histamine",
           "title": "Histamine",
           "subtitle": "H₁ H₂ H₃ H₄",
-          "aka": ["histamine", "mast cell", "H1 receptor", "H2 receptor"],
-          "status": { "label": "MEDIATOR", "tone": "teal" },
+          "aka": [
+            "histamine",
+            "mast cell",
+            "H1 receptor",
+            "H2 receptor"
+          ],
+          "status": {
+            "label": "MEDIATOR",
+            "tone": "teal"
+          },
           "summary": "Stored in mast cells and basophils; four receptors with different jobs.",
           "table": {
-            "cols": ["Receptor", "Location", "Effect", "Blocked by"],
+            "cols": [
+              "Receptor",
+              "Location",
+              "Effect",
+              "Blocked by"
+            ],
             "rows": [
-              ["H₁", "Bronchi, vessels, nerve endings, gut", "Bronchoconstriction, vasodilation, ↑ capillary permeability, itch, pain", "Antihistamines"],
-              ["H₂", "Gastric parietal cell, heart", "**↑ gastric acid secretion**, ↑ heart rate", "Famotidine, cimetidine"],
-              ["H₃", "CNS presynaptic", "Inhibits neurotransmitter release", "Pitolisant"],
-              ["H₄", "Eosinophils, mast cells, bone marrow", "Chemotaxis of immune cells", "Investigational"]
+              [
+                "H₁",
+                "Bronchi, vessels, nerve endings, gut",
+                "Bronchoconstriction, vasodilation, ↑ capillary permeability, itch, pain",
+                "Antihistamines"
+              ],
+              [
+                "H₂",
+                "Gastric parietal cell, heart",
+                "**↑ gastric acid secretion**, ↑ heart rate",
+                "Famotidine, cimetidine"
+              ],
+              [
+                "H₃",
+                "CNS presynaptic",
+                "Inhibits neurotransmitter release",
+                "Pitolisant"
+              ],
+              [
+                "H₄",
+                "Eosinophils, mast cells, bone marrow",
+                "Chemotaxis of immune cells",
+                "Investigational"
+              ]
             ]
           },
           "facts": [
-            { "label": "Origin", "value": "A **biogenic amine** formed from histidine by histidine decarboxylase, stored in mast cell and basophil granules." },
-            { "label": "Triggers for release", "value": "Type I (IgE-mediated) hypersensitivity, physical agents (heat, trauma), complement C3a and C5a, and drugs — morphine, vancomycin, atracurium." },
-            { "label": "The triple response of Lewis", "value": "Intradermal histamine produces a **red spot** (capillary dilation), a **flare** (axon reflex arteriolar dilation) and a **wheal** (increased permeability)." },
-            { "label": "Why H₁ blockade alone fails in anaphylaxis", "value": "The hypotension and bronchospasm are driven by many mediators, not histamine alone, and antihistamines act far too slowly. Adrenaline is the only first-line treatment." }
+            {
+              "label": "Origin",
+              "value": "A **biogenic amine** formed from histidine by histidine decarboxylase, stored in mast cell and basophil granules."
+            },
+            {
+              "label": "Triggers for release",
+              "value": "Type I (IgE-mediated) hypersensitivity, physical agents (heat, trauma), complement C3a and C5a, and drugs — morphine, vancomycin, atracurium."
+            },
+            {
+              "label": "The triple response of Lewis",
+              "value": "Intradermal histamine produces a **red spot** (capillary dilation), a **flare** (axon reflex arteriolar dilation) and a **wheal** (increased permeability)."
+            },
+            {
+              "label": "Why H₁ blockade alone fails in anaphylaxis",
+              "value": "The hypotension and bronchospasm are driven by many mediators, not histamine alone, and antihistamines act far too slowly. Adrenaline is the only first-line treatment."
+            }
           ],
           "warning": "Rapid intravenous vancomycin causes direct, non-immune mast cell degranulation — flushing of the face and torso, sometimes with hypotension. It is a rate-related infusion reaction, not an allergy, and is managed by slowing the infusion rather than by avoiding the drug.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "sys:inflammation", "high-yield"],
-          "links": ["antihistamines", "h2-antagonists", "adrenaline"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "sys:inflammation",
+            "high-yield"
+          ],
+          "links": [
+            "antihistamines",
+            "h2-antagonists",
+            "adrenaline"
+          ]
         },
         {
           "id": "antihistamines",
           "title": "H₁ antihistamines",
           "subtitle": "first and second generation",
-          "aka": ["antihistamine", "promethazine", "cetirizine", "loratadine", "fexofenadine", "diphenhydramine", "chlorpheniramine"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "antihistamine",
+            "promethazine",
+            "cetirizine",
+            "loratadine",
+            "fexofenadine",
+            "diphenhydramine",
+            "chlorpheniramine"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Inverse agonists at H₁. The generations differ by whether they cross into the brain.",
           "table": {
-            "cols": ["Feature", "First generation", "Second generation"],
+            "cols": [
+              "Feature",
+              "First generation",
+              "Second generation"
+            ],
             "rows": [
-              ["Examples", "Promethazine, diphenhydramine, chlorpheniramine, cyclizine", "Cetirizine, loratadine, fexofenadine, desloratadine"],
-              ["Crosses BBB", "**Yes** — lipophilic", "Poorly — more polar, and substrates of P-glycoprotein efflux"],
-              ["Sedation", "Marked", "Minimal"],
-              ["Antimuscarinic effects", "Prominent — dry mouth, blurred vision, urinary retention", "Negligible"],
-              ["Antiemetic and antivertigo", "**Yes** — a useful property", "No"],
-              ["Duration", "4–6 h", "12–24 h"]
+              [
+                "Examples",
+                "Promethazine, diphenhydramine, chlorpheniramine, cyclizine",
+                "Cetirizine, loratadine, fexofenadine, desloratadine"
+              ],
+              [
+                "Crosses BBB",
+                "**Yes** — lipophilic",
+                "Poorly — more polar, and substrates of P-glycoprotein efflux"
+              ],
+              [
+                "Sedation",
+                "Marked",
+                "Minimal"
+              ],
+              [
+                "Antimuscarinic effects",
+                "Prominent — dry mouth, blurred vision, urinary retention",
+                "Negligible"
+              ],
+              [
+                "Antiemetic and antivertigo",
+                "**Yes** — a useful property",
+                "No"
+              ],
+              [
+                "Duration",
+                "4–6 h",
+                "12–24 h"
+              ]
             ]
           },
           "facts": [
-            { "label": "Mechanism", "value": "Technically **inverse agonists**, stabilising the inactive conformation of the H₁ receptor rather than simply blocking it." },
-            { "label": "Uses", "value": "Allergic rhinitis, urticaria, pruritus; first-generation agents additionally for motion sickness, vertigo, nausea and as sedatives." },
-            { "label": "Why promethazine is useful perioperatively", "value": "Its antimuscarinic and antidopaminergic activity gives it antiemetic and sedative properties the second-generation agents lack." },
-            { "label": "The anticholinergic burden", "value": "First-generation antihistamines are a common and overlooked contributor to delirium, falls and urinary retention in the elderly." }
+            {
+              "label": "Mechanism",
+              "value": "Technically **inverse agonists**, stabilising the inactive conformation of the H₁ receptor rather than simply blocking it."
+            },
+            {
+              "label": "Uses",
+              "value": "Allergic rhinitis, urticaria, pruritus; first-generation agents additionally for motion sickness, vertigo, nausea and as sedatives."
+            },
+            {
+              "label": "Why promethazine is more than an antihistamine",
+              "value": "Its antimuscarinic and antidopaminergic activity gives it antiemetic and sedative properties the second-generation agents lack."
+            },
+            {
+              "label": "The anticholinergic burden",
+              "value": "First-generation antihistamines are a common and overlooked contributor to delirium, falls and urinary retention in the elderly."
+            }
           ],
           "warning": "First-generation antihistamines cause dose-related sedation and impair driving comparably to alcohol, and patients frequently do not perceive the impairment. Promethazine should not be given to children under two years — it is associated with fatal respiratory depression.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "sys:inflammation", "high-yield"],
-          "links": ["histamine", "blood-brain-barrier", "antiemetics", "h2-antagonists"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "sys:inflammation",
+            "high-yield"
+          ],
+          "links": [
+            "histamine",
+            "blood-brain-barrier",
+            "antiemetics",
+            "h2-antagonists"
+          ]
         },
         {
           "id": "antitussives",
           "title": "Antitussives",
           "subtitle": "central and peripheral cough suppressants",
-          "aka": ["cough suppressant", "antitussive", "dextromethorphan", "codeine cough", "pholcodine", "noscapine"],
-          "status": { "label": "CLASS", "tone": "amber" },
+          "aka": [
+            "cough suppressant",
+            "antitussive",
+            "dextromethorphan",
+            "codeine cough",
+            "pholcodine",
+            "noscapine"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "amber"
+          },
           "summary": "Suppress the medullary cough centre. Evidence of benefit is weak.",
           "itemsLabel": "Agents",
           "items": [
-            { "name": "Codeine", "detail": "Opioid; suppresses the medullary cough centre. Constipation, sedation, dependence", "noIndex": true },
-            { "name": "Dextromethorphan", "detail": "Centrally acting, no analgesia and low addiction liability. Abused at high dose for dissociative effects", "noIndex": true },
-            { "name": "Noscapine", "detail": "Opium alkaloid with antitussive but no analgesic or addictive action", "noIndex": true },
-            { "name": "Benzonatate", "detail": "Peripheral — anaesthetises stretch receptors in the airway", "noIndex": true },
-            { "name": "Pholcodine", "detail": "Opioid antitussive. **Withdrawn in Australia and Europe** — see warning", "noIndex": true }
+            {
+              "name": "Codeine",
+              "detail": "Opioid; suppresses the medullary cough centre. Constipation, sedation, dependence",
+              "noIndex": true
+            },
+            {
+              "name": "Dextromethorphan",
+              "detail": "Centrally acting, no analgesia and low addiction liability. Abused at high dose for dissociative effects",
+              "noIndex": true
+            },
+            {
+              "name": "Noscapine",
+              "detail": "Opium alkaloid with antitussive but no analgesic or addictive action",
+              "noIndex": true
+            },
+            {
+              "name": "Benzonatate",
+              "detail": "Peripheral — anaesthetises stretch receptors in the airway",
+              "noIndex": true
+            },
+            {
+              "name": "Pholcodine",
+              "detail": "Opioid antitussive. **Withdrawn in Australia and Europe** — see warning",
+              "noIndex": true
+            }
           ],
           "facts": [
-            { "label": "Mechanism", "value": "Most act centrally on the **cough centre in the medulla**, raising the threshold for the cough reflex." },
-            { "label": "When suppression is wrong", "value": "A productive cough clears secretions. Suppressing it in pneumonia, bronchiectasis or cystic fibrosis causes sputum retention." },
-            { "label": "Codeine's variability", "value": "A prodrug requiring **CYP2D6** to become morphine. Poor metabolisers get no effect; ultra-rapid metabolisers get toxic morphine levels." }
+            {
+              "label": "Mechanism",
+              "value": "Most act centrally on the **cough centre in the medulla**, raising the threshold for the cough reflex."
+            },
+            {
+              "label": "When suppression is wrong",
+              "value": "A productive cough clears secretions. Suppressing it in pneumonia, bronchiectasis or cystic fibrosis causes sputum retention."
+            },
+            {
+              "label": "Codeine's variability",
+              "value": "A prodrug requiring **CYP2D6** to become morphine. Poor metabolisers get no effect; ultra-rapid metabolisers get toxic morphine levels."
+            }
           ],
           "warning": "**Pholcodine was withdrawn in Australia in 2023.** The ALPHO study showed that pholcodine exposure in the preceding 12 months substantially increases the risk of anaphylaxis to neuromuscular blocking agents during anaesthesia, through IgE cross-reactivity with the quaternary ammonium group. The TGA cancelled registration of all pholcodine products. This matters directly to surgical practice: ask about pholcodine exposure in any patient with unexplained intraoperative anaphylaxis. The source poster still presents it as a current drug.",
-          "tags": ["disc:pharmacology", "sys:respiratory", "anaesthesia", "source-corrected", "high-yield"],
-          "links": ["cyp450", "adrenaline", "histamine"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:respiratory",
+            "anaesthesia",
+            "source-corrected",
+            "high-yield"
+          ],
+          "links": [
+            "cyp450",
+            "adrenaline",
+            "histamine"
+          ]
         }
       ]
     }

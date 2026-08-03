@@ -43,7 +43,7 @@ for (const v of S.views) {
   const total = v.sections.reduce((a, s) => a + s.entries.length, 0);
   console.log(`  ${v.title}  (#/subject/${v.id})  — ${v.sections.length} sections, ${total} entries`);
   for (const s of v.sections) console.log(`      ${s.title.padEnd(28)} ${s.entries.length}`);
-  if (!total) { console.log('      ✗ view is empty'); fail++; }
+  if (!total) console.log('      (reserved slot — hidden from the home grid until it has content)');
   console.log('');
 }
 

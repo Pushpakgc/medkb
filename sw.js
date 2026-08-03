@@ -1,4 +1,4 @@
-const VERSION = 'medkb-v3';
+const VERSION = 'medkb-v6';
 const SHELL = VERSION + '-shell';
 const FONTS = VERSION + '-fonts';
 const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest',

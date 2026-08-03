@@ -13,154 +13,459 @@
           "id": "gastric-acid-secretion",
           "title": "Gastric acid secretion",
           "subtitle": "the parietal cell and its three inputs",
-          "aka": ["parietal cell", "acid secretion", "proton pump", "gastrin", "ECL cell"],
-          "status": { "label": "PHYSIOLOGY", "tone": "teal" },
+          "aka": [
+            "parietal cell",
+            "acid secretion",
+            "proton pump",
+            "gastrin",
+            "ECL cell"
+          ],
+          "status": {
+            "label": "PHYSIOLOGY",
+            "tone": "teal"
+          },
           "summary": "Three stimuli converge on one pump — which is why PPIs beat everything else.",
           "flowLabel": "Tap a pathway",
           "flow": [
-            { "step": "1", "title": "Acetylcholine — vagal", "tone": "blue", "detail": "Vagal stimulation acts on **M₃ receptors** on the parietal cell, and also drives gastrin release. This is the basis of the historical vagotomy operation." },
-            { "step": "2", "title": "Gastrin — endocrine", "tone": "violet", "detail": "Released by antral **G cells** in response to peptides and distension. Acts partly directly on the parietal cell and largely by stimulating histamine release from ECL cells." },
-            { "step": "3", "title": "Histamine — paracrine", "tone": "amber", "detail": "Released from **enterochromaffin-like (ECL) cells**, acting on parietal cell **H₂ receptors** → ↑ cAMP. The dominant and final common amplifier of the other two." },
-            { "step": "4", "title": "H⁺/K⁺-ATPase — the final step", "tone": "red", "detail": "All three pathways converge on the **proton pump** on the apical membrane. Blocking the pump blocks acid production regardless of what stimulated it, which is why PPIs are more effective than H₂ blockers." },
-            { "step": "5", "title": "Somatostatin — the brake", "tone": "green", "detail": "Released from antral **D cells** when luminal pH falls, inhibiting gastrin and histamine release. The negative feedback loop that PPIs interrupt, causing hypergastrinaemia." }
+            {
+              "step": "1",
+              "title": "Acetylcholine — vagal",
+              "tone": "blue",
+              "detail": "Vagal stimulation acts on **M₃ receptors** on the parietal cell, and also drives gastrin release. This is the basis of the historical vagotomy operation."
+            },
+            {
+              "step": "2",
+              "title": "Gastrin — endocrine",
+              "tone": "violet",
+              "detail": "Released by antral **G cells** in response to peptides and distension. Acts partly directly on the parietal cell and largely by stimulating histamine release from ECL cells."
+            },
+            {
+              "step": "3",
+              "title": "Histamine — paracrine",
+              "tone": "amber",
+              "detail": "Released from **enterochromaffin-like (ECL) cells**, acting on parietal cell **H₂ receptors** → ↑ cAMP. The dominant and final common amplifier of the other two."
+            },
+            {
+              "step": "4",
+              "title": "H⁺/K⁺-ATPase — the final step",
+              "tone": "red",
+              "detail": "All three pathways converge on the **proton pump** on the apical membrane. Blocking the pump blocks acid production regardless of what stimulated it, which is why PPIs are more effective than H₂ blockers."
+            },
+            {
+              "step": "5",
+              "title": "Somatostatin — the brake",
+              "tone": "green",
+              "detail": "Released from antral **D cells** when luminal pH falls, inhibiting gastrin and histamine release. The negative feedback loop that PPIs interrupt, causing hypergastrinaemia."
+            }
           ],
           "facts": [
-            { "label": "Why PPIs work better than H₂ blockers", "value": "They block the **final common pathway**. An H₂ blocker leaves the acetylcholine and gastrin routes intact." },
-            { "label": "Why PPIs need an acidic environment", "value": "They are prodrugs that must be protonated and activated within the acid secretory canaliculus, so they only inhibit **actively secreting** pumps. Hence dosing 30–60 minutes before a meal." },
-            { "label": "Zollinger–Ellison syndrome", "value": "A gastrin-secreting tumour producing unrestrained acid output, refractory ulceration and diarrhoea. Requires much higher PPI doses." }
+            {
+              "label": "Why PPIs work better than H₂ blockers",
+              "value": "They block the **final common pathway**. An H₂ blocker leaves the acetylcholine and gastrin routes intact."
+            },
+            {
+              "label": "Why PPIs need an acidic environment",
+              "value": "They are prodrugs that must be protonated and activated within the acid secretory canaliculus, so they only inhibit **actively secreting** pumps. Hence dosing 30–60 minutes before a meal."
+            },
+            {
+              "label": "Zollinger–Ellison syndrome",
+              "value": "A gastrin-secreting tumour producing unrestrained acid output, refractory ulceration and diarrhoea. Requires much higher PPI doses."
+            }
           ],
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "physiology", "high-yield"],
-          "links": ["ppis", "h2-antagonists", "antacids", "histamine", "muscarinic-actions"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "physiology",
+            "high-yield"
+          ],
+          "links": [
+            "ppis",
+            "h2-antagonists",
+            "antacids",
+            "histamine",
+            "muscarinic-actions"
+          ]
         },
         {
           "id": "peptic-ulcer-drugs",
           "title": "Peptic ulcer drugs — classification",
           "subtitle": "five groups",
-          "aka": ["peptic ulcer", "ulcer drugs", "antiulcer"],
-          "status": { "label": "OVERVIEW", "tone": "blue" },
+          "aka": [
+            "peptic ulcer",
+            "ulcer drugs",
+            "antiulcer"
+          ],
+          "status": {
+            "label": "OVERVIEW",
+            "tone": "blue"
+          },
           "summary": "Reduce acid, protect mucosa, eradicate H. pylori.",
           "table": {
-            "cols": ["Group", "Agents", "Role"],
+            "cols": [
+              "Group",
+              "Agents",
+              "Role"
+            ],
             "rows": [
-              ["Antacids", "Aluminium hydroxide, magnesium hydroxide, calcium carbonate, sodium bicarbonate", "Neutralise existing acid — symptomatic only"],
-              ["H₂ receptor antagonists", "Famotidine, nizatidine, cimetidine", "Reduce secretion; **−tidine**"],
-              ["Proton pump inhibitors", "Omeprazole, esomeprazole, pantoprazole, lansoprazole, rabeprazole", "Most potent acid suppressants; **−prazole**"],
-              ["Mucosal protectives", "Sucralfate, bismuth compounds, misoprostol", "Coat or defend the ulcer base"],
-              ["H. pylori eradication", "PPI + amoxicillin + clarithromycin or metronidazole, ± bismuth", "Cure the cause and prevent recurrence"]
+              [
+                "Antacids",
+                "Aluminium hydroxide, magnesium hydroxide, calcium carbonate, sodium bicarbonate",
+                "Neutralise existing acid — symptomatic only"
+              ],
+              [
+                "H₂ receptor antagonists",
+                "Famotidine, nizatidine, cimetidine",
+                "Reduce secretion; **−tidine**"
+              ],
+              [
+                "Proton pump inhibitors",
+                "Omeprazole, esomeprazole, pantoprazole, lansoprazole, rabeprazole",
+                "Most potent acid suppressants; **−prazole**"
+              ],
+              [
+                "Mucosal protectives",
+                "Sucralfate, bismuth compounds, misoprostol",
+                "Coat or defend the ulcer base"
+              ],
+              [
+                "H. pylori eradication",
+                "PPI + amoxicillin + clarithromycin or metronidazole, ± bismuth",
+                "Cure the cause and prevent recurrence"
+              ]
             ]
           },
           "facts": [
-            { "label": "The three-part goal", "value": "**Reduce acid, protect mucosa, eradicate H. pylori** — which together heal the ulcer and prevent recurrence." },
-            { "label": "The two causes that matter", "value": "**Helicobacter pylori** and **NSAIDs**. Between them they account for the overwhelming majority of peptic ulcers." },
-            { "label": "Surgical relevance", "value": "A patient presenting with perforation or bleeding needs the cause addressed, not just the ulcer closed — test and treat H. pylori, and stop the NSAID." }
+            {
+              "label": "The three-part goal",
+              "value": "**Reduce acid, protect mucosa, eradicate H. pylori** — which together heal the ulcer and prevent recurrence."
+            },
+            {
+              "label": "The two causes that matter",
+              "value": "**Helicobacter pylori** and **NSAIDs**. Between them they account for the overwhelming majority of peptic ulcers."
+            },
+            {
+              "label": "Surgical relevance",
+              "value": "A patient presenting with perforation or bleeding needs the cause addressed, not just the ulcer closed — test and treat H. pylori, and stop the NSAID."
+            }
           ],
           "warning": "The source poster lists **ranitidine** among the H₂ antagonists. Ranitidine was withdrawn worldwide from 2020 after N-nitrosodimethylamine (NDMA), a probable human carcinogen, was found to form in the product on storage. It is not available in Australia. Famotidine is the H₂ antagonist in current use.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield", "source-corrected"],
-          "links": ["antacids", "h2-antagonists", "ppis", "mucosal-protectives", "h-pylori-eradication"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "antacids",
+            "h2-antagonists",
+            "ppis",
+            "mucosal-protectives",
+            "h-pylori-eradication"
+          ]
         },
         {
           "id": "antacids",
           "title": "Antacids",
           "subtitle": "weak bases that neutralise acid",
-          "aka": ["antacid", "aluminium hydroxide", "magnesium hydroxide", "gaviscon", "mylanta", "sodium bicarbonate"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "antacid",
+            "aluminium hydroxide",
+            "magnesium hydroxide",
+            "gaviscon",
+            "mylanta",
+            "sodium bicarbonate"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Neutralise acid already secreted. Fast onset, short duration.",
           "table": {
-            "cols": ["Agent", "Type", "Bowel effect", "Caution"],
+            "cols": [
+              "Agent",
+              "Type",
+              "Bowel effect",
+              "Caution"
+            ],
             "rows": [
-              ["Aluminium hydroxide", "Non-systemic", "**Constipation**", "Phosphate depletion; accumulates in renal failure"],
-              ["Magnesium hydroxide", "Non-systemic", "**Diarrhoea**", "Hypermagnesaemia in renal failure"],
-              ["Calcium carbonate", "Non-systemic", "Constipation", "Acid rebound, hypercalcaemia, milk-alkali syndrome"],
-              ["Sodium bicarbonate", "**Systemic** — absorbed", "—", "CO₂ and belching, sodium load, metabolic alkalosis"]
+              [
+                "Aluminium hydroxide",
+                "Non-systemic",
+                "**Constipation**",
+                "Phosphate depletion; accumulates in renal failure"
+              ],
+              [
+                "Magnesium hydroxide",
+                "Non-systemic",
+                "**Diarrhoea**",
+                "Hypermagnesaemia in renal failure"
+              ],
+              [
+                "Calcium carbonate",
+                "Non-systemic",
+                "Constipation",
+                "Acid rebound, hypercalcaemia, milk-alkali syndrome"
+              ],
+              [
+                "Sodium bicarbonate",
+                "**Systemic** — absorbed",
+                "—",
+                "CO₂ and belching, sodium load, metabolic alkalosis"
+              ]
             ]
           },
           "facts": [
-            { "label": "Mechanism", "value": "Weak bases that chemically neutralise gastric HCl, raising luminal pH and reducing pepsin activity." },
-            { "label": "Why aluminium and magnesium are combined", "value": "Their opposing bowel effects cancel out — constipation against diarrhoea." },
-            { "label": "Onset and duration", "value": "Minutes to act, but only **1–2 hours** of effect, so they suit intermittent dyspepsia rather than ulcer healing." },
-            { "label": "Interactions", "value": "By raising gastric pH and by chelation they reduce absorption of **tetracyclines, fluoroquinolones, iron, azole antifungals and levothyroxine**. Separate doses by two hours." }
+            {
+              "label": "Mechanism",
+              "value": "Weak bases that chemically neutralise gastric HCl, raising luminal pH and reducing pepsin activity."
+            },
+            {
+              "label": "Why aluminium and magnesium are combined",
+              "value": "Their opposing bowel effects cancel out — constipation against diarrhoea."
+            },
+            {
+              "label": "Onset and duration",
+              "value": "Minutes to act, but only **1–2 hours** of effect, so they suit intermittent dyspepsia rather than ulcer healing."
+            },
+            {
+              "label": "Interactions",
+              "value": "By raising gastric pH and by chelation they reduce absorption of **tetracyclines, fluoroquinolones, iron, azole antifungals and levothyroxine**. Separate doses by two hours."
+            }
           ],
-          "warning": "Particulate antacids are withheld on the morning of surgery. If aspirated, the particles themselves cause a severe chemical pneumonitis. Where acid prophylaxis is needed before anaesthesia, a clear non-particulate agent such as sodium citrate is used instead.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "perioperative"],
-          "links": ["gastric-acid-secretion", "ppis", "preop-hold", "ph-partition"]
+          "warning": "If aspirated, the suspended particles in a particulate antacid cause a severe chemical pneumonitis in their own right — worse than the acid injury they were given to prevent. Where acid prophylaxis is needed in a patient at risk of aspiration, a clear non-particulate agent such as sodium citrate is used instead.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal"
+          ],
+          "links": [
+            "gastric-acid-secretion",
+            "ppis",
+            "ph-partition"
+          ]
         },
         {
           "id": "h2-antagonists",
           "title": "H₂ receptor antagonists",
           "subtitle": "−tidine",
-          "aka": ["famotidine", "cimetidine", "nizatidine", "H2 blocker", "tidine"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "famotidine",
+            "cimetidine",
+            "nizatidine",
+            "H2 blocker",
+            "tidine"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Block histamine at the parietal cell. Less potent than PPIs; tolerance develops.",
           "facts": [
-            { "label": "Mechanism", "value": "Competitive antagonism at parietal cell **H₂ receptors** → ↓ cAMP → reduced acid secretion, particularly **nocturnal and basal** secretion." },
-            { "label": "Why they are weaker than PPIs", "value": "They block only one of three stimulatory pathways; acetylcholine and gastrin still drive the pump." },
-            { "label": "Tolerance", "value": "Develops within days of regular use through receptor upregulation — a real limitation not shared by PPIs." },
-            { "label": "Cimetidine's problem", "value": "A potent **CYP450 inhibitor**, raising levels of warfarin, phenytoin and theophylline. It is also antiandrogenic and causes gynaecomastia. Famotidine has neither issue." },
-            { "label": "Current role", "value": "Intermittent dyspepsia, as an adjunct for nocturnal acid breakthrough, and where a PPI is not tolerated." }
+            {
+              "label": "Mechanism",
+              "value": "Competitive antagonism at parietal cell **H₂ receptors** → ↓ cAMP → reduced acid secretion, particularly **nocturnal and basal** secretion."
+            },
+            {
+              "label": "Why they are weaker than PPIs",
+              "value": "They block only one of three stimulatory pathways; acetylcholine and gastrin still drive the pump."
+            },
+            {
+              "label": "Tolerance",
+              "value": "Develops within days of regular use through receptor upregulation — a real limitation not shared by PPIs."
+            },
+            {
+              "label": "Cimetidine's problem",
+              "value": "A potent **CYP450 inhibitor**, raising levels of warfarin, phenytoin and theophylline. It is also antiandrogenic and causes gynaecomastia. Famotidine has neither issue."
+            },
+            {
+              "label": "Current role",
+              "value": "Intermittent dyspepsia, as an adjunct for nocturnal acid breakthrough, and where a PPI is not tolerated."
+            }
           ],
-          "tags": ["disc:pharmacology", "sys:gastrointestinal"],
-          "links": ["gastric-acid-secretion", "ppis", "histamine", "cyp450"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal"
+          ],
+          "links": [
+            "gastric-acid-secretion",
+            "ppis",
+            "histamine",
+            "cyp450"
+          ]
         },
         {
           "id": "ppis",
           "title": "Proton pump inhibitors",
           "subtitle": "−prazole",
-          "aka": ["PPI", "omeprazole", "pantoprazole", "esomeprazole", "lansoprazole", "rabeprazole", "prazole"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "PPI",
+            "omeprazole",
+            "pantoprazole",
+            "esomeprazole",
+            "lansoprazole",
+            "rabeprazole",
+            "prazole"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Irreversibly inhibit H⁺/K⁺-ATPase. The most effective acid suppressants.",
           "facts": [
-            { "label": "Mechanism", "value": "Prodrugs that accumulate in the acidic canaliculus, are converted to a sulfenamide, and **covalently and irreversibly** inhibit H⁺/K⁺-ATPase." },
-            { "label": "Why the effect outlasts the drug", "value": "Plasma half-life is 1–2 hours, but inhibition is irreversible, so acid secretion only recovers as **new pumps are synthesised** — over 24–48 hours." },
-            { "label": "How to dose them", "value": "**30–60 minutes before food.** They only inhibit actively secreting pumps, and a meal is what activates them. Taken with or after food, much of the effect is lost." },
-            { "label": "Uses", "value": "Peptic ulcer, GORD, H. pylori eradication, NSAID ulcer prophylaxis, Zollinger–Ellison syndrome, upper GI bleeding." },
-            { "label": "Adverse effects of long-term use", "value": "Hypomagnesaemia, B₁₂ and iron malabsorption, increased **Clostridioides difficile** and community-acquired pneumonia risk, fracture risk, interstitial nephritis, rebound acid hypersecretion on stopping." },
-            { "label": "Clopidogrel interaction", "value": "Omeprazole and esomeprazole inhibit **CYP2C19**, which activates clopidogrel. Pantoprazole is preferred when a PPI is needed alongside clopidogrel." }
+            {
+              "label": "Mechanism",
+              "value": "Prodrugs that accumulate in the acidic canaliculus, are converted to a sulfenamide, and **covalently and irreversibly** inhibit H⁺/K⁺-ATPase."
+            },
+            {
+              "label": "Why the effect outlasts the drug",
+              "value": "Plasma half-life is 1–2 hours, but inhibition is irreversible, so acid secretion only recovers as **new pumps are synthesised** — over 24–48 hours."
+            },
+            {
+              "label": "How to dose them",
+              "value": "**30–60 minutes before food.** They only inhibit actively secreting pumps, and a meal is what activates them. Taken with or after food, much of the effect is lost."
+            },
+            {
+              "label": "Uses",
+              "value": "Peptic ulcer, GORD, H. pylori eradication, NSAID ulcer prophylaxis, Zollinger–Ellison syndrome, upper GI bleeding."
+            },
+            {
+              "label": "Adverse effects of long-term use",
+              "value": "Hypomagnesaemia, B₁₂ and iron malabsorption, increased **Clostridioides difficile** and community-acquired pneumonia risk, fracture risk, interstitial nephritis, rebound acid hypersecretion on stopping."
+            },
+            {
+              "label": "Clopidogrel interaction",
+              "value": "Omeprazole and esomeprazole inhibit **CYP2C19**, which activates clopidogrel. Pantoprazole is preferred when a PPI is needed alongside clopidogrel."
+            }
           ],
           "warning": "High-dose intravenous PPI in upper GI bleeding reduces rebleeding and the need for intervention, but it does not replace endoscopy and it does not reduce mortality. Starting the infusion is not a reason to delay the scope.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield"],
-          "links": ["gastric-acid-secretion", "h2-antagonists", "h-pylori-eradication", "cyp450", "peptic-ulcer-drugs"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "gastric-acid-secretion",
+            "h2-antagonists",
+            "h-pylori-eradication",
+            "cyp450",
+            "peptic-ulcer-drugs"
+          ]
         },
         {
           "id": "mucosal-protectives",
           "title": "Mucosal protective agents",
           "subtitle": "sucralfate · bismuth · misoprostol",
-          "aka": ["sucralfate", "bismuth", "misoprostol", "cytoprotective"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "sucralfate",
+            "bismuth",
+            "misoprostol",
+            "cytoprotective"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Defend the mucosa rather than reducing acid.",
           "itemsLabel": "Agents",
           "items": [
-            { "name": "Sucralfate", "detail": "Aluminium sucrose sulfate; polymerises in acid to coat the ulcer base. Needs an acid environment, so do not give with a PPI", "noIndex": true },
-            { "name": "Bismuth subcitrate", "detail": "Coats the ulcer and is directly bactericidal to H. pylori. Blackens tongue and stool", "noIndex": true },
-            { "name": "Misoprostol", "detail": "Prostaglandin E₁ analogue; restores the prostaglandin that NSAIDs suppress", "noIndex": true }
+            {
+              "name": "Sucralfate",
+              "detail": "Aluminium sucrose sulfate; polymerises in acid to coat the ulcer base. Needs an acid environment, so do not give with a PPI",
+              "noIndex": true
+            },
+            {
+              "name": "Bismuth subcitrate",
+              "detail": "Coats the ulcer and is directly bactericidal to H. pylori. Blackens tongue and stool",
+              "noIndex": true
+            },
+            {
+              "name": "Misoprostol",
+              "detail": "Prostaglandin E₁ analogue; restores the prostaglandin that NSAIDs suppress",
+              "noIndex": true
+            }
           ],
           "facts": [
-            { "label": "How sucralfate works", "value": "In an acid environment it polymerises into a sticky gel that binds selectively to the **ulcer base**, forming a physical barrier." },
-            { "label": "The sucralfate timing trap", "value": "It requires acid to activate. Giving it with a PPI or antacid abolishes its effect — separate doses by two hours." },
-            { "label": "Why misoprostol is logical for NSAID ulcers", "value": "NSAIDs cause ulcers by inhibiting COX-1 and depleting protective prostaglandins. Misoprostol replaces them, increasing mucus and bicarbonate and reducing acid." },
-            { "label": "Misoprostol's other use", "value": "It is a uterotonic — used for induction of labour, medical termination and **postpartum haemorrhage**." }
+            {
+              "label": "How sucralfate works",
+              "value": "In an acid environment it polymerises into a sticky gel that binds selectively to the **ulcer base**, forming a physical barrier."
+            },
+            {
+              "label": "The sucralfate timing trap",
+              "value": "It requires acid to activate. Giving it with a PPI or antacid abolishes its effect — separate doses by two hours."
+            },
+            {
+              "label": "Why misoprostol is logical for NSAID ulcers",
+              "value": "NSAIDs cause ulcers by inhibiting COX-1 and depleting protective prostaglandins. Misoprostol replaces them, increasing mucus and bicarbonate and reducing acid."
+            },
+            {
+              "label": "Misoprostol's other use",
+              "value": "It is a uterotonic — used for induction of labour, medical termination and **postpartum haemorrhage**."
+            }
           ],
           "warning": "Misoprostol causes uterine contraction and is absolutely contraindicated in pregnancy. It is teratogenic, causing Möbius sequence and limb defects. Confirm pregnancy status and contraception before prescribing it for gastric protection in a woman of childbearing age.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield"],
-          "links": ["ppis", "peptic-ulcer-drugs", "h-pylori-eradication"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "ppis",
+            "peptic-ulcer-drugs",
+            "h-pylori-eradication"
+          ]
         },
         {
           "id": "h-pylori-eradication",
           "title": "Helicobacter pylori eradication",
           "subtitle": "triple and quadruple therapy",
-          "aka": ["h pylori", "helicobacter", "triple therapy", "quadruple therapy", "eradication"],
-          "status": { "label": "REGIMEN", "tone": "green" },
+          "aka": [
+            "h pylori",
+            "helicobacter",
+            "triple therapy",
+            "quadruple therapy",
+            "eradication"
+          ],
+          "status": {
+            "label": "REGIMEN",
+            "tone": "green"
+          },
           "summary": "A PPI plus two antibiotics for 14 days; confirm cure after treatment.",
           "facts": [
-            { "label": "Standard triple therapy", "value": "**PPI + amoxicillin + clarithromycin**, twice daily. Metronidazole substitutes for amoxicillin in penicillin allergy." },
-            { "label": "Quadruple therapy", "value": "PPI + bismuth + metronidazole + tetracycline. Used where clarithromycin resistance is high or after treatment failure." },
-            { "label": "Duration", "value": "**14 days.** Seven-day courses have materially lower eradication rates." },
-            { "label": "Why the PPI is essential", "value": "Raising gastric pH improves antibiotic stability and mucosal concentration, and H. pylori replicates more at higher pH, which makes it more susceptible." },
-            { "label": "Confirming eradication", "value": "**Urea breath test or faecal antigen**, at least 4 weeks after antibiotics and 2 weeks after stopping the PPI — otherwise you get a false negative." },
-            { "label": "Who to test and treat", "value": "Peptic ulcer disease, MALT lymphoma, early gastric cancer after resection, and before starting long-term NSAIDs in a high-risk patient." }
+            {
+              "label": "Standard triple therapy",
+              "value": "**PPI + amoxicillin + clarithromycin**, twice daily. Metronidazole substitutes for amoxicillin in penicillin allergy."
+            },
+            {
+              "label": "Quadruple therapy",
+              "value": "PPI + bismuth + metronidazole + tetracycline. Used where clarithromycin resistance is high or after treatment failure."
+            },
+            {
+              "label": "Duration",
+              "value": "**14 days.** Seven-day courses have materially lower eradication rates."
+            },
+            {
+              "label": "Why the PPI is essential",
+              "value": "Raising gastric pH improves antibiotic stability and mucosal concentration, and H. pylori replicates more at higher pH, which makes it more susceptible."
+            },
+            {
+              "label": "Confirming eradication",
+              "value": "**Urea breath test or faecal antigen**, at least 4 weeks after antibiotics and 2 weeks after stopping the PPI — otherwise you get a false negative."
+            },
+            {
+              "label": "Who to test and treat",
+              "value": "Peptic ulcer disease, MALT lymphoma, early gastric cancer after resection, and before starting long-term NSAIDs in a high-risk patient."
+            }
           ],
           "warning": "Serology stays positive after successful eradication and cannot be used to confirm cure. A PPI, bismuth or recent antibiotics all suppress the organism enough to cause false-negative breath and antigen tests — stop the PPI two weeks beforehand.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield"],
-          "links": ["ppis", "peptic-ulcer-drugs", "mucosal-protectives"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "ppis",
+            "peptic-ulcer-drugs",
+            "mucosal-protectives"
+          ]
         }
       ]
     },
@@ -171,93 +476,289 @@
           "id": "vomiting-physiology",
           "title": "Nausea, vomiting and retching",
           "subtitle": "the four inputs to the vomiting centre",
-          "aka": ["vomiting centre", "CTZ", "chemoreceptor trigger zone", "emesis", "retching"],
-          "status": { "label": "PHYSIOLOGY", "tone": "teal" },
+          "aka": [
+            "vomiting centre",
+            "CTZ",
+            "chemoreceptor trigger zone",
+            "emesis",
+            "retching"
+          ],
+          "status": {
+            "label": "PHYSIOLOGY",
+            "tone": "teal"
+          },
           "summary": "Four afferent routes converge on the medulla — each with its own receptors.",
           "table": {
-            "cols": ["Input", "Receptors", "Triggered by", "Best drug"],
+            "cols": [
+              "Input",
+              "Receptors",
+              "Triggered by",
+              "Best drug"
+            ],
             "rows": [
-              ["Chemoreceptor trigger zone", "**D₂**, 5-HT₃, NK₁", "Drugs, opioids, uraemia, hypercalcaemia", "Metoclopramide, haloperidol, droperidol"],
-              ["Vagal — gut", "**5-HT₃**", "Chemotherapy, radiation, gastric irritation, bowel distension", "Ondansetron"],
-              ["Vestibular", "**H₁**, muscarinic", "Motion, middle ear disease", "Hyoscine, cyclizine, promethazine"],
-              ["Cortical", "GABA, others", "Anxiety, sight, smell, raised ICP", "Benzodiazepine; treat the cause"]
+              [
+                "Chemoreceptor trigger zone",
+                "**D₂**, 5-HT₃, NK₁",
+                "Drugs, opioids, uraemia, hypercalcaemia",
+                "Metoclopramide, haloperidol, droperidol"
+              ],
+              [
+                "Vagal — gut",
+                "**5-HT₃**",
+                "Chemotherapy, radiation, gastric irritation, bowel distension",
+                "Ondansetron"
+              ],
+              [
+                "Vestibular",
+                "**H₁**, muscarinic",
+                "Motion, middle ear disease",
+                "Hyoscine, cyclizine, promethazine"
+              ],
+              [
+                "Cortical",
+                "GABA, others",
+                "Anxiety, sight, smell, raised ICP",
+                "Benzodiazepine; treat the cause"
+              ]
             ]
           },
           "facts": [
-            { "label": "Nausea", "value": "A **subjective feeling** of the urge to vomit. No expulsion." },
-            { "label": "Retching", "value": "Rhythmic contraction of respiratory **and abdominal** muscles against a closed glottis, without expulsion." },
-            { "label": "Vomiting", "value": "Forcible expulsion of gastric contents — an **active** process requiring abdominal muscle contraction, distinct from passive regurgitation." },
-            { "label": "Why the CTZ is drug-sensitive", "value": "It lies in the area postrema, a **circumventricular organ outside the blood–brain barrier**, so it samples the blood directly." },
-            { "label": "How to choose an antiemetic", "value": "Match the drug to the **cause**, not to the symptom. Opioid-induced vomiting is D₂-mediated; chemotherapy is 5-HT₃; motion sickness is H₁ and muscarinic." }
+            {
+              "label": "Nausea",
+              "value": "A **subjective feeling** of the urge to vomit. No expulsion."
+            },
+            {
+              "label": "Retching",
+              "value": "Rhythmic contraction of respiratory **and abdominal** muscles against a closed glottis, without expulsion."
+            },
+            {
+              "label": "Vomiting",
+              "value": "Forcible expulsion of gastric contents — an **active** process requiring abdominal muscle contraction, distinct from passive regurgitation."
+            },
+            {
+              "label": "Why the CTZ is drug-sensitive",
+              "value": "It lies in the area postrema, a **circumventricular organ outside the blood–brain barrier**, so it samples the blood directly."
+            },
+            {
+              "label": "How to choose an antiemetic",
+              "value": "Match the drug to the **cause**, not to the symptom. Opioid-induced vomiting is D₂-mediated; chemotherapy is 5-HT₃; motion sickness is H₁ and muscarinic."
+            }
           ],
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "physiology", "high-yield"],
-          "links": ["antiemetics", "metoclopramide", "ondansetron", "blood-brain-barrier", "antihistamines"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "physiology",
+            "high-yield"
+          ],
+          "links": [
+            "antiemetics",
+            "metoclopramide",
+            "ondansetron",
+            "blood-brain-barrier",
+            "antihistamines"
+          ]
         },
         {
           "id": "antiemetics",
           "title": "Antiemetics",
           "subtitle": "by receptor class",
-          "aka": ["antiemetic", "anti-emetic", "PONV", "nausea drugs"],
-          "status": { "label": "OVERVIEW", "tone": "blue" },
+          "aka": [
+            "antiemetic",
+            "anti-emetic",
+            "PONV",
+            "nausea drugs"
+          ],
+          "status": {
+            "label": "OVERVIEW",
+            "tone": "blue"
+          },
           "summary": "Pick by mechanism of the nausea; combine classes when one fails.",
           "table": {
-            "cols": ["Class", "Agents", "Best for", "Main problem"],
+            "cols": [
+              "Class",
+              "Agents",
+              "Best for",
+              "Main problem"
+            ],
             "rows": [
-              ["5-HT₃ antagonists", "Ondansetron, granisetron, tropisetron", "Chemotherapy, radiotherapy, post-operative", "Constipation, headache, **QT prolongation**"],
-              ["D₂ antagonists", "Metoclopramide, domperidone, prochlorperazine, haloperidol", "Drug and opioid-induced, gastric stasis", "**Extrapyramidal effects**; domperidone spares these"],
-              ["H₁ antihistamines", "Cyclizine, promethazine, cinnarizine", "Motion sickness, vestibular causes", "Sedation, antimuscarinic effects"],
-              ["Antimuscarinics", "Hyoscine hydrobromide", "Motion sickness, secretions", "Dry mouth, blurred vision, delirium in the elderly"],
-              ["NK₁ antagonists", "Aprepitant, fosaprepitant", "Delayed chemotherapy-induced vomiting", "CYP3A4 interactions"],
-              ["Corticosteroids", "Dexamethasone", "Post-operative and chemotherapy, as an adjunct", "Hyperglycaemia; perineal burning if given fast"],
-              ["Cannabinoids", "Nabilone", "Refractory chemotherapy nausea", "Dysphoria, sedation"]
+              [
+                "5-HT₃ antagonists",
+                "Ondansetron, granisetron, tropisetron",
+                "Chemotherapy, radiotherapy, post-operative",
+                "Constipation, headache, **QT prolongation**"
+              ],
+              [
+                "D₂ antagonists",
+                "Metoclopramide, domperidone, prochlorperazine, haloperidol",
+                "Drug and opioid-induced, gastric stasis",
+                "**Extrapyramidal effects**; domperidone spares these"
+              ],
+              [
+                "H₁ antihistamines",
+                "Cyclizine, promethazine, cinnarizine",
+                "Motion sickness, vestibular causes",
+                "Sedation, antimuscarinic effects"
+              ],
+              [
+                "Antimuscarinics",
+                "Hyoscine hydrobromide",
+                "Motion sickness, secretions",
+                "Dry mouth, blurred vision, delirium in the elderly"
+              ],
+              [
+                "NK₁ antagonists",
+                "Aprepitant, fosaprepitant",
+                "Delayed chemotherapy-induced vomiting",
+                "CYP3A4 interactions"
+              ],
+              [
+                "Corticosteroids",
+                "Dexamethasone",
+                "Post-operative and chemotherapy, as an adjunct",
+                "Hyperglycaemia; perineal burning if given fast"
+              ],
+              [
+                "Cannabinoids",
+                "Nabilone",
+                "Refractory chemotherapy nausea",
+                "Dysphoria, sedation"
+              ]
             ]
           },
           "facts": [
-            { "label": "Post-operative nausea and vomiting", "value": "Best managed by **combining classes with different mechanisms** — typically ondansetron plus dexamethasone — rather than increasing the dose of one." },
-            { "label": "Risk factors for PONV", "value": "Female sex, non-smoker, previous PONV or motion sickness, and post-operative opioid use — the four Apfel factors." },
-            { "label": "The one to avoid in bowel obstruction", "value": "**Metoclopramide** — it is prokinetic, and increasing peristalsis against a mechanical obstruction causes colic and risks perforation." }
+            {
+              "label": "Post-operative nausea and vomiting",
+              "value": "Best managed by **combining classes with different mechanisms** — typically ondansetron plus dexamethasone — rather than increasing the dose of one."
+            },
+            {
+              "label": "Risk factors for PONV",
+              "value": "Female sex, non-smoker, previous PONV or motion sickness, and post-operative opioid use — the four Apfel factors."
+            },
+            {
+              "label": "The one to avoid in bowel obstruction",
+              "value": "**Metoclopramide** — it is prokinetic, and increasing peristalsis against a mechanical obstruction causes colic and risks perforation."
+            }
           ],
           "warning": "Ondansetron and droperidol both prolong the QT interval and are frequently given together, often to patients who are also on other QT-prolonging drugs and may be hypokalaemic after vomiting. Check the potassium and consider an ECG before stacking them.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield", "perioperative"],
-          "links": ["vomiting-physiology", "metoclopramide", "ondansetron", "antihistamines"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "vomiting-physiology",
+            "metoclopramide",
+            "ondansetron",
+            "antihistamines"
+          ]
         },
         {
           "id": "metoclopramide",
           "title": "Metoclopramide",
           "subtitle": "D₂ antagonist and prokinetic",
-          "aka": ["metoclopramide", "maxolon", "prokinetic", "domperidone"],
-          "status": { "label": "DRUG", "tone": "amber" },
+          "aka": [
+            "metoclopramide",
+            "maxolon",
+            "prokinetic",
+            "domperidone"
+          ],
+          "status": {
+            "label": "DRUG",
+            "tone": "amber"
+          },
           "summary": "Antiemetic centrally, prokinetic peripherally. Watch for dystonia.",
           "facts": [
-            { "label": "Central action", "value": "**D₂ antagonism at the chemoreceptor trigger zone** — the antiemetic effect." },
-            { "label": "Peripheral action", "value": "Blocks D₂ receptors in the enteric nervous system, enhancing acetylcholine release — **increased gastric tone and peristalsis, relaxed pylorus, increased lower oesophageal sphincter tone**." },
-            { "label": "Uses", "value": "Drug and opioid-induced nausea, gastroparesis (especially diabetic), GORD, and to promote gastric emptying before urgent anaesthesia or endoscopy." },
-            { "label": "Extrapyramidal effects", "value": "**Acute dystonic reaction** — oculogyric crisis, torticollis, trismus — most common in young women and children, often within hours of the first dose. Treated with benztropine or procyclidine." },
-            { "label": "Domperidone", "value": "Also a D₂ antagonist but does **not cross the blood–brain barrier**, so it avoids extrapyramidal effects. It does prolong the QT interval." },
-            { "label": "Other adverse effects", "value": "Hyperprolactinaemia causing galactorrhoea, gynaecomastia and menstrual disturbance; tardive dyskinesia with prolonged use." }
+            {
+              "label": "Central action",
+              "value": "**D₂ antagonism at the chemoreceptor trigger zone** — the antiemetic effect."
+            },
+            {
+              "label": "Peripheral action",
+              "value": "Blocks D₂ receptors in the enteric nervous system, enhancing acetylcholine release — **increased gastric tone and peristalsis, relaxed pylorus, increased lower oesophageal sphincter tone**."
+            },
+            {
+              "label": "Uses",
+              "value": "Drug and opioid-induced nausea, gastroparesis (especially diabetic), GORD, and to promote gastric emptying before urgent anaesthesia or endoscopy."
+            },
+            {
+              "label": "Extrapyramidal effects",
+              "value": "**Acute dystonic reaction** — oculogyric crisis, torticollis, trismus — most common in young women and children, often within hours of the first dose. Treated with benztropine or procyclidine."
+            },
+            {
+              "label": "Domperidone",
+              "value": "Also a D₂ antagonist but does **not cross the blood–brain barrier**, so it avoids extrapyramidal effects. It does prolong the QT interval."
+            },
+            {
+              "label": "Other adverse effects",
+              "value": "Hyperprolactinaemia causing galactorrhoea, gynaecomastia and menstrual disturbance; tardive dyskinesia with prolonged use."
+            }
           ],
           "warning": "Do not give metoclopramide in suspected mechanical bowel obstruction or after recent gastrointestinal anastomosis — increasing peristalsis against an obstruction causes pain and risks perforation. Use a non-prokinetic antiemetic such as ondansetron or haloperidol instead.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield", "perioperative"],
-          "links": ["vomiting-physiology", "antiemetics", "ondansetron", "blood-brain-barrier"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "vomiting-physiology",
+            "antiemetics",
+            "ondansetron",
+            "blood-brain-barrier"
+          ]
         },
         {
           "id": "ondansetron",
           "title": "Ondansetron",
           "subtitle": "5-HT₃ antagonist",
-          "aka": ["ondansetron", "zofran", "granisetron", "5HT3 antagonist", "setron"],
-          "status": { "label": "DRUG", "tone": "green" },
+          "aka": [
+            "ondansetron",
+            "zofran",
+            "granisetron",
+            "5HT3 antagonist",
+            "setron"
+          ],
+          "status": {
+            "label": "DRUG",
+            "tone": "green"
+          },
           "summary": "Blocks 5-HT₃ centrally and on vagal afferents. No extrapyramidal effects.",
           "facts": [
-            { "label": "Mechanism", "value": "Antagonism at **5-HT₃ receptors** on vagal afferents in the gut wall and centrally at the chemoreceptor trigger zone." },
-            { "label": "Why it suits chemotherapy nausea", "value": "Cytotoxics damage enterochromaffin cells, releasing large amounts of serotonin that stimulates vagal afferents. Ondansetron blocks that pathway directly." },
-            { "label": "Uses", "value": "Chemotherapy and radiotherapy-induced nausea, post-operative nausea and vomiting, hyperemesis gravidarum." },
-            { "label": "Advantage over D₂ antagonists", "value": "**No extrapyramidal effects and no sedation**, which is why it dominates post-operative practice." },
-            { "label": "Adverse effects", "value": "Constipation (very common), headache, flushing, transaminitis, **dose-dependent QT prolongation**." },
-            { "label": "Where it is weak", "value": "**Motion sickness and vestibular nausea** — those are H₁ and muscarinic, not serotonergic. Use hyoscine or cyclizine instead." }
+            {
+              "label": "Mechanism",
+              "value": "Antagonism at **5-HT₃ receptors** on vagal afferents in the gut wall and centrally at the chemoreceptor trigger zone."
+            },
+            {
+              "label": "Why it suits chemotherapy nausea",
+              "value": "Cytotoxics damage enterochromaffin cells, releasing large amounts of serotonin that stimulates vagal afferents. Ondansetron blocks that pathway directly."
+            },
+            {
+              "label": "Uses",
+              "value": "Chemotherapy and radiotherapy-induced nausea, post-operative nausea and vomiting, hyperemesis gravidarum."
+            },
+            {
+              "label": "Advantage over D₂ antagonists",
+              "value": "**No extrapyramidal effects and no sedation**, which is why it dominates post-operative practice."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Constipation (very common), headache, flushing, transaminitis, **dose-dependent QT prolongation**."
+            },
+            {
+              "label": "Where it is weak",
+              "value": "**Motion sickness and vestibular nausea** — those are H₁ and muscarinic, not serotonergic. Use hyoscine or cyclizine instead."
+            }
           ],
           "warning": "The 32 mg single intravenous dose was withdrawn internationally because of QT prolongation and torsades de pointes. Single IV doses should not exceed 16 mg, and should be given over at least 15 minutes.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield", "perioperative"],
-          "links": ["vomiting-physiology", "antiemetics", "metoclopramide"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "vomiting-physiology",
+            "antiemetics",
+            "metoclopramide"
+          ]
         }
       ]
     },
@@ -268,48 +769,146 @@
           "id": "laxatives",
           "title": "Laxatives",
           "subtitle": "bulk · osmotic · stimulant · softener",
-          "aka": ["laxative", "aperient", "constipation", "lactulose", "senna", "movicol", "docusate", "macrogol"],
-          "status": { "label": "CLASS", "tone": "violet" },
+          "aka": [
+            "laxative",
+            "aperient",
+            "constipation",
+            "lactulose",
+            "senna",
+            "movicol",
+            "docusate",
+            "macrogol"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
           "summary": "Four mechanisms; match the agent to the patient and the cause.",
           "table": {
-            "cols": ["Class", "Agents", "Mechanism", "Onset"],
+            "cols": [
+              "Class",
+              "Agents",
+              "Mechanism",
+              "Onset"
+            ],
             "rows": [
-              ["Bulk-forming", "Ispaghula, psyllium, sterculia", "Retain water, increase mass, stimulate peristalsis", "12–72 h"],
-              ["Osmotic", "Macrogol (PEG), lactulose, magnesium salts", "Draw water into the lumen", "1–3 days (PEG faster)"],
-              ["Stimulant", "Senna, bisacodyl, sodium picosulfate", "Stimulate the myenteric plexus, ↑ motility and secretion", "6–12 h oral"],
-              ["Softeners and lubricants", "Docusate, liquid paraffin", "Reduce surface tension, allow water into stool", "1–3 days"]
+              [
+                "Bulk-forming",
+                "Ispaghula, psyllium, sterculia",
+                "Retain water, increase mass, stimulate peristalsis",
+                "12–72 h"
+              ],
+              [
+                "Osmotic",
+                "Macrogol (PEG), lactulose, magnesium salts",
+                "Draw water into the lumen",
+                "1–3 days (PEG faster)"
+              ],
+              [
+                "Stimulant",
+                "Senna, bisacodyl, sodium picosulfate",
+                "Stimulate the myenteric plexus, ↑ motility and secretion",
+                "6–12 h oral"
+              ],
+              [
+                "Softeners and lubricants",
+                "Docusate, liquid paraffin",
+                "Reduce surface tension, allow water into stool",
+                "1–3 days"
+              ]
             ]
           },
           "facts": [
-            { "label": "Hepatic encephalopathy", "value": "**Lactulose.** Colonic bacteria ferment it to lactic and acetic acid, which acidifies the lumen, traps ammonia as ammonium and reduces its absorption. Titrate to two or three soft stools daily." },
-            { "label": "Opioid-induced constipation", "value": "A stimulant plus a softener is standard. **Bulk-forming agents are a poor choice** — they add mass to a gut that is not moving. Peripherally-acting opioid antagonists (naloxegol, methylnaltrexone) are used when laxatives fail." },
-            { "label": "Bowel preparation", "value": "**Macrogol (PEG)** based preparations, sometimes with sodium picosulfate or bisacodyl." },
-            { "label": "Pregnancy and children", "value": "Bulk-forming agents first, then lactulose or macrogol. Stimulants are avoided where possible." },
-            { "label": "Prucalopride", "value": "A selective 5-HT₄ agonist prokinetic, for chronic constipation unresponsive to laxatives." },
-            { "label": "The rule before prescribing any laxative", "value": "**Exclude obstruction.** A stimulant laxative given to an obstructed patient causes colic and risks perforation." }
+            {
+              "label": "Hepatic encephalopathy",
+              "value": "**Lactulose.** Colonic bacteria ferment it to lactic and acetic acid, which acidifies the lumen, traps ammonia as ammonium and reduces its absorption. Titrate to two or three soft stools daily."
+            },
+            {
+              "label": "Opioid-induced constipation",
+              "value": "A stimulant plus a softener is standard. **Bulk-forming agents are a poor choice** — they add mass to a gut that is not moving. Peripherally-acting opioid antagonists (naloxegol, methylnaltrexone) are used when laxatives fail."
+            },
+            {
+              "label": "Bowel preparation",
+              "value": "**Macrogol (PEG)** based preparations, sometimes with sodium picosulfate or bisacodyl."
+            },
+            {
+              "label": "Pregnancy and children",
+              "value": "Bulk-forming agents first, then lactulose or macrogol. Stimulants are avoided where possible."
+            },
+            {
+              "label": "Prucalopride",
+              "value": "A selective 5-HT₄ agonist prokinetic, for chronic constipation unresponsive to laxatives."
+            },
+            {
+              "label": "The rule before prescribing any laxative",
+              "value": "**Exclude obstruction.** A stimulant laxative given to an obstructed patient causes colic and risks perforation."
+            }
           ],
           "warning": "The source poster recommends liquid paraffin for the elderly and for cardiovascular patients, and sodium phosphate for bowel preparation. Both are problematic. **Liquid paraffin** causes lipoid pneumonia if aspirated and should be avoided in anyone elderly, sedated or with impaired swallowing. **Oral sodium phosphate** causes acute phosphate nephropathy and is avoided in the elderly, in renal impairment, and in patients on ACE inhibitors, ARBs or diuretics.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield", "source-corrected"],
-          "links": ["antidiarrhoeals", "vomiting-physiology", "preop-cease"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "antidiarrhoeals",
+            "vomiting-physiology"
+          ]
         },
         {
           "id": "antidiarrhoeals",
           "title": "Antidiarrhoeals",
           "subtitle": "and when not to use them",
-          "aka": ["antidiarrhoeal", "loperamide", "imodium", "codeine diarrhoea", "ORS", "oral rehydration"],
-          "status": { "label": "CLASS", "tone": "amber" },
+          "aka": [
+            "antidiarrhoeal",
+            "loperamide",
+            "imodium",
+            "codeine diarrhoea",
+            "ORS",
+            "oral rehydration"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "amber"
+          },
           "summary": "Rehydration first. Antimotility drugs are contraindicated in invasive infection.",
           "facts": [
-            { "label": "First-line treatment for acute diarrhoea", "value": "**Oral rehydration solution.** It is the intervention that saves lives; antimotility agents only improve comfort." },
-            { "label": "How ORS works", "value": "Glucose and sodium are co-transported across the enterocyte by **SGLT1**, and water follows osmotically. This transporter keeps working even when the mucosa is inflamed, which is why ORS works in cholera." },
-            { "label": "WHO low-osmolarity ORS", "value": "Osmolarity 245 mOsm/L — sodium 75, glucose 75, potassium 20, chloride 65, citrate 10 mmol/L. Lower osmolarity than the older formula, reducing stool volume and vomiting." },
-            { "label": "Loperamide", "value": "A µ-opioid agonist acting on the myenteric plexus. It is a **P-glycoprotein substrate** and is pumped back out of the CNS, which is why it has no central opioid effect at normal dose." },
-            { "label": "Zinc in childhood diarrhoea", "value": "Supplementation for 10–14 days reduces duration and severity, and is recommended by the WHO." },
-            { "label": "Racecadotril", "value": "An enkephalinase inhibitor that reduces intestinal secretion without slowing motility. Used in some countries; **not marketed in Australia**." }
+            {
+              "label": "First-line treatment for acute diarrhoea",
+              "value": "**Oral rehydration solution.** It is the intervention that saves lives; antimotility agents only improve comfort."
+            },
+            {
+              "label": "How ORS works",
+              "value": "Glucose and sodium are co-transported across the enterocyte by **SGLT1**, and water follows osmotically. This transporter keeps working even when the mucosa is inflamed, which is why ORS works in cholera."
+            },
+            {
+              "label": "WHO low-osmolarity ORS",
+              "value": "Osmolarity 245 mOsm/L — sodium 75, glucose 75, potassium 20, chloride 65, citrate 10 mmol/L. Lower osmolarity than the older formula, reducing stool volume and vomiting."
+            },
+            {
+              "label": "Loperamide",
+              "value": "A µ-opioid agonist acting on the myenteric plexus. It is a **P-glycoprotein substrate** and is pumped back out of the CNS, which is why it has no central opioid effect at normal dose."
+            },
+            {
+              "label": "Zinc in childhood diarrhoea",
+              "value": "Supplementation for 10–14 days reduces duration and severity, and is recommended by the WHO."
+            },
+            {
+              "label": "Racecadotril",
+              "value": "An enkephalinase inhibitor that reduces intestinal secretion without slowing motility. Used in some countries; **not marketed in Australia**."
+            }
           ],
           "warning": "Do not give an antimotility drug in bloody diarrhoea, fever, suspected *C. difficile*, or acute severe ulcerative colitis. Slowing transit prolongs mucosal contact with the pathogen or toxin and precipitates **toxic megacolon**. In inflammatory bowel disease this is a recognised cause of emergency colectomy.",
-          "tags": ["disc:pharmacology", "sys:gastrointestinal", "high-yield"],
-          "links": ["laxatives", "h-pylori-eradication"]
+          "tags": [
+            "disc:pharmacology",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "laxatives",
+            "h-pylori-eradication"
+          ]
         }
       ]
     }

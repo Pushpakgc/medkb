@@ -30,8 +30,37 @@ entries by tag and groups them into sections by a second tag:
 "title": "Cardiovascular" }` when the tag is an abbreviation. Groups not named in
 `order` are appended alphabetically, so content is never silently dropped.
 
-`preop-au.json` is a **normal, visible subject** — it is not part of either axis
-because perioperative advice cuts across all of them.
+### Pre-op is sealed off — do not re-entangle it
+
+`preop-au.json` is a **normal, visible subject** with its own card, and it is
+deliberately isolated from everything else. It mirrors the standalone Preop site:
+ten grouped entries following that site's own sections, not one card per drug.
+
+**The rule, decided August 2026 and not to be quietly reversed:**
+
+| | |
+|---|---|
+| Tags | `disc:perioperative` only. **No `sys:` tags** — pre-op must not appear in any system view. |
+| Links | Pre-op entries link only to other pre-op entries. No pharmacology entry links to a pre-op entry, and vice versa. |
+| System views | Their `order` arrays contain no Perioperative section. |
+| Prose | Pharmacology entries carry **no pre-op instructions**. |
+
+**Where the line falls inside a drug entry.** Keep facts that are true of the drug
+regardless of surgery; remove the instruction about what to do before an operation.
+
+- Keep: abrupt beta-blocker withdrawal causes rebound infarction · clonidine
+  withdrawal causes rebound hypertension · SGLT2 inhibitors cause euglycaemic DKA ·
+  tamsulosin causes floppy iris · particulate antacid aspiration causes pneumonitis ·
+  steroids suppress the HPA axis · SSRIs impair platelet aggregation
+- Remove: "continue it through the fasting period" · "withhold for 3 days before
+  surgery" · "basal insulin continues through fasting" · "ask about steroid use
+  preoperatively" · "held on the morning of surgery"
+
+An earlier version split pre-op into 51 per-drug cards tagged into the system views.
+That was reverted — searching `aspirin` should return the cardiovascular antiplatelet
+entry, and the pre-op subject should be somewhere you go deliberately, not something
+that surfaces alongside it. `grep -c perioperativ data/pharm-*.json` should return 0
+for every file.
 
 ## Tagging rules — the thing to get right
 
@@ -56,6 +85,25 @@ to move it.
 Adding anatomy or physiology later needs no structural work at all: create
 `anat-cvs.json`, tag entries `disc:anatomy` + `sys:cardiovascular`, and the
 Cardiovascular view picks them up and files them above the pharmacology.
+
+**Reserved slots.** A view whose `match` tag has no entries yet is hidden from the
+home grid rather than rendering an empty card, so slots can be wired ahead of the
+content. `microbiology` is currently reserved and appears the moment the first
+entry is tagged `disc:microbiology`. Every system view already lists Microbiology
+in its `order`, between Pathology and Pharmacology — bug before drug.
+
+### Microbiology, when it arrives
+
+Organisms and drugs are tagged differently, and this is the distinction to hold on to:
+
+| Content | disc: | sys: | Lands in |
+|---|---|---|---|
+| *Staph aureus*, *C. difficile*, *H. pylori* | `disc:microbiology` | the system it infects | Microbiology **and** that system view |
+| Flucloxacillin, metronidazole, gentamicin | `disc:pharmacology` | `sys:micro` | Pharmacology → Antimicrobials |
+| A drug with a system-specific role, e.g. rifaximin | `disc:pharmacology` | `sys:micro`, `sys:gastrointestinal` | Antimicrobials **and** the GI view |
+
+So *H. pylori* the organism is microbiology; the eradication regimen is
+pharmacology. They cross-link rather than duplicate.
 
 ## Search is the product
 

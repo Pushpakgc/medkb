@@ -1,0 +1,454 @@
+{
+  "id": "pharm-endo",
+  "title": "Pharmacology · Endocrine",
+  "blurb": "Insulin and the oral and injectable antidiabetic agents.",
+  "tone": "amber",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Insulin",
+      "entries": [
+        {
+          "id": "insulin",
+          "title": "Insulin",
+          "subtitle": "mechanism and metabolic effects",
+          "aka": [
+            "insulin",
+            "insulin action",
+            "GLUT4"
+          ],
+          "status": {
+            "label": "DRUG",
+            "tone": "red"
+          },
+          "summary": "Tyrosine kinase receptor; drives glucose and potassium into cells.",
+          "facts": [
+            {
+              "label": "Receptor",
+              "value": "A **tyrosine kinase (enzyme-linked) receptor**. Binding causes autophosphorylation, then phosphorylation of IRS proteins and a downstream cascade."
+            },
+            {
+              "label": "Glucose uptake",
+              "value": "**GLUT-4 translocation** to the membrane in muscle and adipose tissue. Brain, liver and red cells use insulin-independent transporters, which is why the brain still takes up glucose in type 1 diabetes."
+            },
+            {
+              "label": "Anabolic effects",
+              "value": "↑ glycogenesis, ↑ lipogenesis, ↑ protein synthesis and amino acid uptake; ↓ gluconeogenesis, ↓ glycogenolysis, ↓ lipolysis and ketogenesis."
+            },
+            {
+              "label": "Effect on potassium",
+              "value": "Stimulates **Na⁺/K⁺-ATPase**, driving K⁺ into cells. This is the basis of insulin–dextrose for hyperkalaemia, and of the profound hypokalaemia seen during DKA treatment."
+            },
+            {
+              "label": "Uses",
+              "value": "Type 1 diabetes (essential), type 2 when oral agents are inadequate, **diabetic ketoacidosis and hyperosmolar hyperglycaemic state**, hyperkalaemia and gestational diabetes."
+            },
+            {
+              "label": "Why it must be injected",
+              "value": "A polypeptide — degraded by gastric acid and intestinal proteases if swallowed."
+            },
+            {
+              "label": "Does not cross the placenta",
+              "value": "Large and polar, so it is the treatment of choice in pregnancy."
+            }
+          ],
+          "warning": "Insulin is consistently among the highest-risk medications in hospital. The recurring errors are abbreviating units as 'U' (misread as a zero, giving a tenfold overdose), using a standard syringe rather than an insulin syringe, and omitting basal insulin in type 1 diabetes during fasting — which causes ketoacidosis even when the glucose looks acceptable.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:endocrine",
+            "high-yield"
+          ],
+          "links": [
+            "insulin-preparations",
+            "metformin",
+            "receptor-families"
+          ]
+        },
+        {
+          "id": "insulin-preparations",
+          "title": "Insulin preparations",
+          "subtitle": "by duration of action",
+          "aka": [
+            "insulin types",
+            "lispro",
+            "aspart",
+            "glargine",
+            "degludec",
+            "NPH",
+            "isophane",
+            "basal bolus"
+          ],
+          "status": {
+            "label": "TABLE",
+            "tone": "blue"
+          },
+          "summary": "Rapid for meals, long for background; pre-mixed compromises both.",
+          "table": {
+            "cols": [
+              "Class",
+              "Agents",
+              "Onset",
+              "Duration",
+              "Role"
+            ],
+            "rows": [
+              [
+                "Rapid-acting analogue",
+                "Lispro, aspart, glulisine",
+                "10–20 min",
+                "3–5 h",
+                "Mealtime bolus; pump"
+              ],
+              [
+                "Short-acting (regular)",
+                "Neutral / soluble insulin",
+                "30–60 min",
+                "6–8 h",
+                "**The only insulin given IV** — infusions, DKA"
+              ],
+              [
+                "Intermediate",
+                "Isophane / NPH",
+                "1–2 h",
+                "12–18 h",
+                "Basal; has a pronounced peak"
+              ],
+              [
+                "Long-acting analogue",
+                "Glargine, detemir",
+                "2–4 h",
+                "20–24 h",
+                "Basal, flatter profile, fewer nocturnal hypos"
+              ],
+              [
+                "Ultra-long analogue",
+                "Degludec",
+                "1–2 h",
+                "**>42 h**",
+                "Basal with very flexible timing"
+              ],
+              [
+                "Pre-mixed",
+                "30/70, 50/50 biphasic",
+                "Mixed",
+                "Mixed",
+                "Twice daily; less flexible, more hypos"
+              ]
+            ]
+          },
+          "facts": [
+            {
+              "label": "Which insulin can be given intravenously",
+              "value": "**Only short-acting (regular/neutral) insulin.** Analogues and suspensions are for subcutaneous use."
+            },
+            {
+              "label": "Why rapid analogues are given with the meal",
+              "value": "Their onset matches absorption of the meal. Regular insulin has to be given 30 minutes beforehand, which patients frequently get wrong."
+            },
+            {
+              "label": "Basal-bolus regimen",
+              "value": "A long-acting basal insulin plus a rapid-acting bolus with each meal — the closest mimic of physiological secretion and the standard in type 1 diabetes."
+            }
+          ],
+          "warning": "The source poster lists **insulin zinc suspension (Lente insulin)** as an intermediate-acting preparation. Lente and Ultralente were discontinued internationally well over a decade ago and are not available in Australia. The poster also omits **degludec**, the ultra-long-acting analogue now in common use.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:endocrine",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "insulin",
+            "metformin"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Oral and non-insulin agents",
+      "entries": [
+        {
+          "id": "metformin",
+          "title": "Metformin",
+          "subtitle": "biguanide",
+          "aka": [
+            "metformin",
+            "biguanide",
+            "diaformin",
+            "diabex",
+            "glucophage"
+          ],
+          "status": {
+            "label": "DRUG",
+            "tone": "green"
+          },
+          "summary": "First-line in type 2 diabetes. Does not cause hypoglycaemia alone.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "Enters the hepatocyte via **OCT1**, inhibits **mitochondrial complex I**, raises the AMP:ATP ratio and activates **AMPK**."
+            },
+            {
+              "label": "Net effects",
+              "value": "↓ hepatic gluconeogenesis (the dominant action), ↑ peripheral glucose uptake, ↑ glycogen synthesis, ↓ intestinal glucose absorption."
+            },
+            {
+              "label": "Why it does not cause hypoglycaemia",
+              "value": "It **reduces hepatic glucose output** rather than stimulating insulin secretion, so it cannot drive glucose below normal on its own."
+            },
+            {
+              "label": "Other advantages",
+              "value": "Weight neutral or modest weight loss, improves insulin sensitivity, no beta cell exhaustion, favourable cardiovascular profile, combinable with any other agent."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Gastrointestinal upset (very common, dose-related, better with slow titration and the modified-release form), metallic taste, **vitamin B₁₂ deficiency** with long-term use, and lactic acidosis (rare)."
+            },
+            {
+              "label": "Pharmacokinetics",
+              "value": "Well absorbed orally, **not metabolised**, excreted unchanged by the kidney. Half-life about 6.5 hours. Renal clearance is why renal function determines the dose."
+            },
+            {
+              "label": "Current renal thresholds",
+              "value": "Contraindicated below **eGFR 30**. Between 30 and 45, do not start it and reduce the dose if already established."
+            }
+          ],
+          "warning": "The source poster gives two contraindications that are no longer current. **Congestive heart failure** was removed as a contraindication in 2016 — metformin is now considered safe and probably beneficial in stable heart failure, and is only withheld in acute decompensation with hypoperfusion. **Withholding for 48 hours before iodinated contrast** is also obsolete: current radiology guidance is that no interruption is needed if eGFR is 30 or above with no acute kidney injury, and that withholding for 48 hours applies only *after* contrast in those with eGFR below 30 or AKI.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:endocrine",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "sulfonylureas",
+            "sglt2-inhibitors",
+            "glp1-agonists",
+            "creatinine-clearance"
+          ]
+        },
+        {
+          "id": "sulfonylureas",
+          "title": "Sulfonylureas",
+          "subtitle": "gliclazide · glipizide · glibenclamide",
+          "aka": [
+            "sulfonylurea",
+            "gliclazide",
+            "glipizide",
+            "glimepiride",
+            "glibenclamide",
+            "diamicron"
+          ],
+          "status": {
+            "label": "HYPO RISK",
+            "tone": "red"
+          },
+          "summary": "Force insulin release regardless of glucose — hence hypoglycaemia.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "Bind the **SUR1 subunit of the K-ATP channel** on the beta cell → channel closes → depolarisation → voltage-gated Ca²⁺ entry → insulin exocytosis."
+            },
+            {
+              "label": "Why they cause hypoglycaemia",
+              "value": "Insulin is released **independently of the blood glucose**. A fasting patient still secretes insulin, which is what makes prolonged fasting hazardous on a sulfonylurea."
+            },
+            {
+              "label": "Requirement",
+              "value": "Functioning beta cells. Useless in type 1 diabetes and progressively less effective as type 2 advances — 'beta cell exhaustion'."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Hypoglycaemia and weight gain, occasionally hyponatraemia and cholestasis."
+            },
+            {
+              "label": "Which agent is safest",
+              "value": "**Gliclazide** — shorter-acting with the lowest hypoglycaemia risk. Glibenderamide (glyburide) has the highest and is avoided in the elderly and in renal impairment."
+            },
+            {
+              "label": "Meglitinides",
+              "value": "Repaglinide and nateglinide act at the same channel at a different site, with faster onset and shorter duration — taken with meals for postprandial control."
+            }
+          ],
+          "warning": "Sulfonylurea hypoglycaemia is prolonged and relapses after apparent correction, because the drug keeps stimulating insulin release for many hours. A patient given 50% dextrose will drop again. They require admission, a dextrose infusion and repeated glucose monitoring — and octreotide in refractory cases, which suppresses the insulin release directly.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:endocrine",
+            "high-yield"
+          ],
+          "links": [
+            "metformin",
+            "insulin"
+          ]
+        },
+        {
+          "id": "glp1-agonists",
+          "title": "GLP-1 receptor agonists",
+          "subtitle": "−glutide · incretin mimetics",
+          "aka": [
+            "GLP-1",
+            "semaglutide",
+            "liraglutide",
+            "dulaglutide",
+            "exenatide",
+            "tirzepatide",
+            "ozempic",
+            "trulicity",
+            "victoza",
+            "mounjaro",
+            "incretin"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
+          "summary": "Glucose-dependent insulin release, slowed gastric emptying, appetite suppression.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "Activate GLP-1 receptors → **glucose-dependent** insulin secretion, ↓ glucagon, **slowed gastric emptying**, and central appetite suppression."
+            },
+            {
+              "label": "Why hypoglycaemia is uncommon",
+              "value": "Insulin release is **glucose-dependent** — the effect switches off as glucose normalises. Risk rises only when combined with a sulfonylurea or insulin."
+            },
+            {
+              "label": "Agents",
+              "value": "Exenatide, liraglutide (daily); dulaglutide, semaglutide (weekly). **Tirzepatide** is a dual GIP/GLP-1 agonist. Semaglutide also has an oral formulation."
+            },
+            {
+              "label": "Uses",
+              "value": "Type 2 diabetes, obesity, and cardiovascular and renal risk reduction — the outcome trials are the reason they moved up the treatment algorithm."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Nausea, vomiting, diarrhoea (dose-limiting, improves with titration), injection site reactions, gallstones with rapid weight loss, and **pancreatitis** (rare)."
+            },
+            {
+              "label": "Contraindication",
+              "value": "Personal or family history of **medullary thyroid carcinoma or MEN 2** — based on rodent C-cell tumour data."
+            }
+          ],
+          "warning": "Gastric emptying is slowed substantially, and the effect does not correlate with symptoms — **a patient may have solid gastric content despite an appropriate fast, and absence of nausea does not mean an empty stomach.** Retained food has been demonstrated on gastric ultrasound and at endoscopy.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:endocrine",
+            "high-yield"
+          ],
+          "links": [
+            "sglt2-inhibitors",
+            "metformin",
+            "dpp4-inhibitors"
+          ]
+        },
+        {
+          "id": "dpp4-inhibitors",
+          "title": "DPP-4 inhibitors",
+          "subtitle": "−gliptin",
+          "aka": [
+            "gliptin",
+            "sitagliptin",
+            "linagliptin",
+            "vildagliptin",
+            "DPP4",
+            "januvia"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "violet"
+          },
+          "summary": "Block breakdown of endogenous incretins. Weight neutral, well tolerated.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "Inhibit **dipeptidyl peptidase-4**, the enzyme that degrades endogenous GLP-1 and GIP — raising incretin levels rather than supplying an analogue."
+            },
+            {
+              "label": "Compared with GLP-1 agonists",
+              "value": "Oral and better tolerated, but a **much weaker effect** on glucose and no weight loss, because they only amplify physiological incretin levels."
+            },
+            {
+              "label": "Advantages",
+              "value": "Weight neutral, low hypoglycaemia risk, generally well tolerated. Linagliptin needs no renal dose adjustment."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "Nasopharyngitis, headache, **pancreatitis** (rare), arthralgia, and bullous pemphigoid."
+            },
+            {
+              "label": "Heart failure signal",
+              "value": "**Saxagliptin** was associated with increased heart failure hospitalisation in the SAVOR-TIMI trial. Avoid it in patients with heart failure."
+            }
+          ],
+          "tags": [
+            "disc:pharmacology",
+            "sys:endocrine"
+          ],
+          "links": [
+            "glp1-agonists",
+            "metformin"
+          ]
+        },
+        {
+          "id": "sglt2-inhibitors",
+          "title": "SGLT2 inhibitors",
+          "subtitle": "−gliflozin",
+          "aka": [
+            "SGLT2",
+            "gliflozin",
+            "empagliflozin",
+            "dapagliflozin",
+            "canagliflozin",
+            "jardiance",
+            "forxiga",
+            "euglycaemic ketoacidosis"
+          ],
+          "status": {
+            "label": "CLASS",
+            "tone": "amber"
+          },
+          "summary": "Block proximal tubular glucose reabsorption. Cardiorenal benefit beyond glucose.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "Inhibit **SGLT2 in the proximal convoluted tubule**, blocking about 90% of filtered glucose reabsorption and causing glycosuria."
+            },
+            {
+              "label": "Insulin independence",
+              "value": "The mechanism is entirely independent of insulin, so they work at any stage of beta cell failure and do not cause hypoglycaemia alone."
+            },
+            {
+              "label": "Why they are used beyond diabetes",
+              "value": "They reduce heart failure hospitalisation and slow chronic kidney disease progression **in patients without diabetes**, which is why they are now heart failure and CKD drugs in their own right."
+            },
+            {
+              "label": "Additional effects",
+              "value": "Modest weight loss (calorie loss in urine), blood pressure reduction through osmotic diuresis."
+            },
+            {
+              "label": "Adverse effects",
+              "value": "**Genital mycotic infection** (common), urinary tract infection, volume depletion and hypotension, and **Fournier gangrene** (rare but reported)."
+            },
+            {
+              "label": "The surgical hazard",
+              "value": "**Euglycaemic diabetic ketoacidosis** — ketoacidosis with a normal or only mildly raised glucose, precipitated by fasting, surgery, sepsis or dehydration."
+            }
+          ],
+          "warning": "Euglycaemic DKA is missed because the blood glucose looks acceptable. In any unwell patient taking a gliflozin — unexplained tachypnoea, nausea, vomiting, abdominal pain or a raised anion gap — **measure ketones regardless of the glucose**. Fasting, dehydration, sepsis and acute illness are the usual precipitants.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:endocrine",
+            "sys:renal",
+            "high-yield"
+          ],
+          "links": [
+            "metformin",
+            "glp1-agonists",
+            "creatinine-clearance"
+          ]
+        }
+      ]
+    }
+  ]
+}

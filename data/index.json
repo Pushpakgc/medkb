@@ -2,16 +2,16 @@
   "title": "Clinical Knowledge Base",
   "eyebrow": "Personal reference · exam & daily use",
   "footer": "**Personal working reference — not a protocol.** Always confirm against current guidance and local policy.",
-
   "subjects": [
     "preop-au.json",
     "pharm-general.json",
     "pharm-ans.json",
     "pharm-cvs.json",
     "pharm-resp.json",
-    "pharm-git.json"
+    "pharm-git.json",
+    "pharm-cns.json",
+    "pharm-endo.json"
   ],
-
   "views": [
     {
       "id": "pharmacology",
@@ -21,16 +21,96 @@
       "match": "disc:pharmacology",
       "groupBy": "sys",
       "order": [
-        { "key": "general", "title": "General principles" },
-        { "key": "autonomic", "title": "Autonomic nervous system" },
-        { "key": "cardiovascular", "title": "Cardiovascular" },
-        { "key": "respiratory", "title": "Respiratory" },
-        { "key": "gastrointestinal", "title": "Gastrointestinal" },
-        { "key": "endocrine", "title": "Endocrine" },
-        { "key": "renal", "title": "Renal" },
-        { "key": "neuro", "title": "Central nervous system" },
-        { "key": "inflammation", "title": "Inflammation & analgesia" },
-        { "key": "micro", "title": "Antimicrobials" }
+        {
+          "key": "general",
+          "title": "General principles"
+        },
+        {
+          "key": "autonomic",
+          "title": "Autonomic nervous system"
+        },
+        {
+          "key": "cardiovascular",
+          "title": "Cardiovascular"
+        },
+        {
+          "key": "respiratory",
+          "title": "Respiratory"
+        },
+        {
+          "key": "gastrointestinal",
+          "title": "Gastrointestinal"
+        },
+        {
+          "key": "endocrine",
+          "title": "Endocrine"
+        },
+        {
+          "key": "renal",
+          "title": "Renal"
+        },
+        {
+          "key": "neuro",
+          "title": "Central nervous system"
+        },
+        {
+          "key": "inflammation",
+          "title": "Inflammation & analgesia"
+        },
+        {
+          "key": "micro",
+          "title": "Antimicrobials"
+        }
+      ]
+    },
+    {
+      "id": "microbiology",
+      "title": "Microbiology",
+      "blurb": "Organisms, and where each one causes disease.",
+      "tone": "teal",
+      "match": "disc:microbiology",
+      "groupBy": "sys",
+      "order": [
+        {
+          "key": "general",
+          "title": "General principles"
+        },
+        {
+          "key": "autonomic",
+          "title": "Autonomic nervous system"
+        },
+        {
+          "key": "cardiovascular",
+          "title": "Cardiovascular"
+        },
+        {
+          "key": "respiratory",
+          "title": "Respiratory"
+        },
+        {
+          "key": "gastrointestinal",
+          "title": "Gastrointestinal"
+        },
+        {
+          "key": "endocrine",
+          "title": "Endocrine"
+        },
+        {
+          "key": "renal",
+          "title": "Renal"
+        },
+        {
+          "key": "neuro",
+          "title": "Central nervous system"
+        },
+        {
+          "key": "inflammation",
+          "title": "Inflammation & analgesia"
+        },
+        {
+          "key": "micro",
+          "title": "Antimicrobials"
+        }
       ]
     },
     {
@@ -40,7 +120,13 @@
       "tone": "red",
       "match": "sys:cardiovascular",
       "groupBy": "disc",
-      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+      "order": [
+        "Anatomy",
+        "Physiology",
+        "Pathology",
+        "Microbiology",
+        "Pharmacology"
+      ]
     },
     {
       "id": "sys-respiratory",
@@ -49,7 +135,13 @@
       "tone": "blue",
       "match": "sys:respiratory",
       "groupBy": "disc",
-      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+      "order": [
+        "Anatomy",
+        "Physiology",
+        "Pathology",
+        "Microbiology",
+        "Pharmacology"
+      ]
     },
     {
       "id": "sys-gastrointestinal",
@@ -58,7 +150,13 @@
       "tone": "green",
       "match": "sys:gastrointestinal",
       "groupBy": "disc",
-      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+      "order": [
+        "Anatomy",
+        "Physiology",
+        "Pathology",
+        "Microbiology",
+        "Pharmacology"
+      ]
     },
     {
       "id": "sys-autonomic",
@@ -67,7 +165,13 @@
       "tone": "teal",
       "match": "sys:autonomic",
       "groupBy": "disc",
-      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+      "order": [
+        "Anatomy",
+        "Physiology",
+        "Pathology",
+        "Microbiology",
+        "Pharmacology"
+      ]
     }
   ]
 }

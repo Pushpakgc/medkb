@@ -171,7 +171,10 @@ function route() {
 
 function renderHome() {
   $('#crumb').innerHTML = '';
-  const shown = S.views.concat(S.subjects.filter(s => !s.hidden));
+  /* a view with no matching entries yet is a reserved slot, not a broken card —
+     it stays out of the grid until its first entry is tagged into it */
+  const shown = S.views.filter(v => v.sections.length)
+    .concat(S.subjects.filter(s => !s.hidden));
   const cards = shown.map(sub => {
     const n = (sub.sections || []).reduce((a, s) => a + (s.entries || []).length, 0);
     return '<button class="subj" style="border-top-color:var(--' + (sub.tone || 'blue') + ')" ' +

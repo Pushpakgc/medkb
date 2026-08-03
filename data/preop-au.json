@@ -4,6 +4,7 @@
   "blurb": "What to tell the patient about each medication before elective surgery.",
   "tone": "amber",
   "reviewed": "2026-08",
+  "_note": "Self-contained. Mirrors the standalone Preop site. Entries here carry disc:perioperative only — no sys: tags, and no links in or out of the other subjects. Keep it that way.",
   "sections": [
     {
       "title": "The countdown",
@@ -12,7 +13,7 @@
           "id": "preop-countdown",
           "title": "Pre-op countdown",
           "subtitle": "day −7 to day 0",
-          "aka": ["countdown", "when to stop", "how many days before surgery"],
+          "aka": ["countdown", "when to stop", "how many days before surgery", "timeline"],
           "status": { "label": "TIMELINE", "tone": "blue" },
           "summary": "Day 0 is the day of surgery. Work backwards from it.",
           "table": {
@@ -26,9 +27,15 @@
               ["0", "Skip ACEi/ARB, diuretics, all diabetes tablets, mealtime insulin", "Take basal insulin and all heart, brain and lung medications"]
             ]
           },
+          "facts": [
+            { "label": "CONTINUE", "value": "Take as normal, including the morning of surgery." },
+            { "label": "HOLD", "value": "Take until the night before, then skip the morning dose." },
+            { "label": "CONSULT", "value": "The treating team decides the timing." },
+            { "label": "CEASE", "value": "Stop a set number of days ahead." }
+          ],
           "warning": "These are default timings. They shift with renal function, bleeding risk and thrombotic risk. Anticoagulant and insulin plans are set by the treating team, not by this table.",
           "tags": ["disc:perioperative", "high-yield"],
-          "links": ["preop-anticoagulants", "preop-glp1", "preop-insulin", "preop-cease"]
+          "links": ["preop-continue-cardiac", "preop-hold", "preop-anticoagulants", "preop-cease", "preop-glp1", "preop-insulin"]
         }
       ]
     },
@@ -37,36 +44,36 @@
       "entries": [
         {
           "id": "preop-continue-cardiac",
-          "title": "Heart and blood pressure — continue",
-          "subtitle": "including the morning of surgery",
-          "aka": ["beta blockers preop", "statin preop", "cardiac medications surgery"],
+          "title": "Heart and blood pressure",
+          "subtitle": "continue · including the morning of surgery",
+          "aka": ["beta blockers preop", "statin preop", "cardiac medications surgery", "metoprolol preop", "clonidine preop", "digoxin preop", "GTN preop"],
           "status": { "label": "CONTINUE", "tone": "green" },
           "summary": "Take with a sip of water. Stopping causes more harm than continuing.",
           "itemsLabel": "Continue these",
           "items": [
-            { "name": "Beta-blockers", "detail": "−olol. Take with a sip of water. Stopping risks rebound tachycardia, hypertension and infarction", "noIndex": true },
+            { "name": "Beta-blockers", "detail": "−olol. Take with a sip of water. Stopping risks rebound tachycardia", "noIndex": true },
             { "name": "Calcium channel blockers", "detail": "Take with a sip of water", "noIndex": true },
             { "name": "Nitrates", "detail": "Bring the GTN spray to hospital", "noIndex": true },
             { "name": "Statins", "detail": "−statin. Take with a sip of water", "noIndex": true },
-            { "name": "Clonidine", "detail": "Never stop abruptly — rebound hypertensive crisis", "noIndex": true },
+            { "name": "Clonidine", "detail": "Never stop abruptly", "noIndex": true },
             { "name": "Amiodarone", "detail": "Continue", "noIndex": true },
             { "name": "Digoxin", "detail": "Continue", "noIndex": true }
           ],
           "warning": "Clonidine and beta-blockers are the two on this list where abrupt cessation is actively dangerous. A patient nil by mouth on long-term clonidine needs a transdermal or intravenous substitute, not simple omission.",
           "tags": ["disc:perioperative", "high-yield"],
-          "links": ["preop-hold", "beta-blockers", "central-alpha2-agonists", "nitrates", "digoxin"]
+          "links": ["preop-hold", "preop-continue-neuro", "preop-continue-other"]
         },
         {
           "id": "preop-continue-neuro",
-          "title": "Brain and mental health — continue",
-          "subtitle": "anticonvulsants · Parkinson's · psychotropics",
-          "aka": ["anticonvulsants preop", "parkinsons medication surgery", "antidepressants preop", "MAOI surgery"],
+          "title": "Brain and mental health",
+          "subtitle": "continue · anticonvulsants · Parkinson's · psychotropics",
+          "aka": ["anticonvulsants preop", "parkinsons medication surgery", "antidepressants preop", "MAOI surgery", "antipsychotic preop", "benzodiazepine preop"],
           "status": { "label": "CONTINUE", "tone": "green" },
           "summary": "Never miss an anticonvulsant or a Parkinson's dose. Flag MAOIs early.",
           "itemsLabel": "Continue these",
           "items": [
             { "name": "Anticonvulsants", "detail": "Never miss a dose — seizure risk", "noIndex": true },
-            { "name": "Parkinson's medications", "detail": "Take on time with a sip of water. Flag a long fast early — missed doses cause rigidity and swallowing failure", "noIndex": true },
+            { "name": "Parkinson's medications", "detail": "Take on time with a sip of water. Flag a long fast early", "noIndex": true },
             { "name": "Antidepressants", "detail": "SSRI and SNRI — take as normal", "noIndex": true },
             { "name": "Antipsychotics", "detail": "Take as normal", "noIndex": true },
             { "name": "MAOIs", "detail": "Take as normal, but tell the anaesthetist — it changes drug choice", "noIndex": true },
@@ -74,18 +81,18 @@
           ],
           "warning": "MAOIs interact dangerously with pethidine and with indirectly acting sympathomimetics such as ephedrine and metaraminol, risking serotonin syndrome or hypertensive crisis. The anaesthetist needs to know before induction, not at the end of the list.",
           "tags": ["disc:perioperative", "high-yield"],
-          "links": ["preop-continue-cardiac", "preop-hold"]
+          "links": ["preop-continue-cardiac", "preop-continue-other", "preop-hold"]
         },
         {
           "id": "preop-continue-other",
-          "title": "Hormones, lungs, stomach and eyes — continue",
-          "subtitle": "steroids · inhalers · PPIs",
-          "aka": ["steroids preop", "inhalers surgery", "thyroxine preop", "antiretrovirals surgery"],
+          "title": "Hormones, lungs, stomach and eyes",
+          "subtitle": "continue · steroids · inhalers · PPIs",
+          "aka": ["steroids preop", "inhalers surgery", "thyroxine preop", "antiretrovirals surgery", "eye drops preop", "contraception surgery"],
           "status": { "label": "CONTINUE", "tone": "green" },
           "summary": "Bring inhalers and eye drops into theatre; they are needed there.",
           "itemsLabel": "Continue these",
           "items": [
-            { "name": "Corticosteroids", "detail": "Usual dose. The team decides whether additional perioperative cover is needed", "noIndex": true },
+            { "name": "Corticosteroids", "detail": "Usual dose. The team decides whether additional cover is needed", "noIndex": true },
             { "name": "Levothyroxine", "detail": "Take as normal", "noIndex": true },
             { "name": "HIV antiretrovirals", "detail": "Never stop. Bring supply to hospital", "noIndex": true },
             { "name": "Inhalers", "detail": "Continue and bring them to theatre", "noIndex": true },
@@ -94,7 +101,7 @@
             { "name": "Progestogen-only contraception", "detail": "No need to stop — no added clot risk", "noIndex": true }
           ],
           "tags": ["disc:perioperative"],
-          "links": ["preop-cease", "preop-continue-cardiac"]
+          "links": ["preop-continue-cardiac", "preop-continue-neuro", "preop-cease"]
         }
       ]
     },
@@ -105,7 +112,7 @@
           "id": "preop-hold",
           "title": "Hold on the morning",
           "subtitle": "take until the night before",
-          "aka": ["ACE inhibitor preop", "skip morning dose", "metformin preop", "diuretics preop"],
+          "aka": ["ACE inhibitor preop", "skip morning dose", "metformin preop", "diuretics preop", "sulfonylurea preop", "gliptin preop", "mealtime insulin preop", "oral iron preop", "antacid preop"],
           "status": { "label": "HOLD", "tone": "amber" },
           "summary": "Take the night before, then skip the morning dose only.",
           "itemsLabel": "Hold these on the morning",
@@ -121,22 +128,22 @@
             { "name": "Oral iron", "detail": "Skip on the morning", "noIndex": true }
           ],
           "facts": [
-            { "label": "Why ACEi and ARBs are held", "value": "Continuing them raises the incidence of induction hypotension that is refractory to the usual vasopressors. The exception is heart failure, where stopping is worse." },
+            { "label": "Why ACEi and ARBs are held", "value": "Continuing them raises the incidence of induction hypotension that is refractory to the usual vasopressors." },
             { "label": "The heart failure exception", "value": "In a patient taking an ACE inhibitor or ARB **for heart failure**, continue it. The haemodynamic cost of stopping outweighs the hypotension risk." }
           ],
           "tags": ["disc:perioperative", "high-yield"],
-          "links": ["preop-continue-cardiac", "preop-insulin", "preop-cease", "antihypertensive-classes"]
+          "links": ["preop-countdown", "preop-continue-cardiac", "preop-insulin", "preop-cease"]
         }
       ]
     },
     {
-      "title": "Anticoagulants and antiplatelets",
+      "title": "Consult — blood thinners",
       "entries": [
         {
           "id": "preop-anticoagulants",
           "title": "Anticoagulants and antiplatelets",
           "subtitle": "timing set by the treating team",
-          "aka": ["warfarin preop", "DOAC preop", "aspirin surgery", "clopidogrel surgery", "bridging"],
+          "aka": ["warfarin preop", "DOAC preop", "aspirin surgery", "clopidogrel surgery", "bridging", "apixaban preop", "ticagrelor preop", "blood thinner surgery"],
           "status": { "label": "CONSULT", "tone": "blue" },
           "summary": "Never decide these alone — thrombotic risk is the other half of the equation.",
           "table": {
@@ -157,7 +164,7 @@
           ],
           "warning": "The question is never just 'when do we stop it'. It is 'what happens to this patient if we do'. A patient with a drug-eluting stent placed six weeks ago and a patient with atrial fibrillation and a CHA₂DS₂-VA of 2 sit at opposite ends of that judgement.",
           "tags": ["disc:perioperative", "high-yield"],
-          "links": ["preop-countdown", "creatinine-clearance"]
+          "links": ["preop-countdown", "preop-cease"]
         }
       ]
     },
@@ -168,7 +175,7 @@
           "id": "preop-cease",
           "title": "Cease days to weeks before",
           "subtitle": "SGLT2 · NSAIDs · herbals · oestrogen",
-          "aka": ["SGLT2 preop", "gliflozin surgery", "NSAIDs before surgery", "herbal supplements surgery", "oral contraceptive surgery", "lithium preop", "euglycaemic ketoacidosis", "euDKA", "empagliflozin", "dapagliflozin"],
+          "aka": ["SGLT2 preop", "gliflozin surgery", "NSAIDs before surgery", "herbal supplements surgery", "oral contraceptive surgery", "lithium preop", "PDE5 preop", "sildenafil preop", "the pill before surgery", "HRT surgery", "euglycaemic ketoacidosis"],
           "status": { "label": "CEASE", "tone": "red" },
           "summary": "Each has a different lead time; the oestrogen one is four weeks.",
           "table": {
@@ -185,18 +192,18 @@
           },
           "warning": "SGLT2 inhibitors cause ketoacidosis at a **normal or near-normal blood glucose**, so the usual screen misses it. In any unwell postoperative patient taking a gliflozin, check ketones regardless of the BGL.",
           "tags": ["disc:perioperative", "high-yield"],
-          "links": ["preop-countdown", "preop-glp1", "nitrates"]
+          "links": ["preop-countdown", "preop-glp1", "preop-anticoagulants"]
         }
       ]
     },
     {
-      "title": "Diabetes",
+      "title": "Do not stop these",
       "entries": [
         {
           "id": "preop-glp1",
           "title": "GLP-1 and GLP-1/GIP agonists",
           "subtitle": "do not stop them",
-          "aka": ["GLP-1", "semaglutide preop", "Ozempic surgery", "tirzepatide", "GLP1 fasting", "Mounjaro"],
+          "aka": ["GLP-1", "semaglutide preop", "Ozempic surgery", "tirzepatide", "GLP1 fasting", "Mounjaro", "wegovy", "trulicity preop"],
           "status": { "label": "CONTINUE", "tone": "green" },
           "summary": "Keep taking them. Manage the risk with diet and airway planning instead.",
           "facts": [
@@ -209,12 +216,17 @@
           "warning": "This recommendation reversed within eighteen months of the earlier advice to withhold. It is society guidance with a name attached, so re-check it at least annually.",
           "tags": ["disc:perioperative", "high-yield", "guideline-derived"],
           "links": ["preop-insulin", "preop-cease", "preop-countdown"]
-        },
+        }
+      ]
+    },
+    {
+      "title": "Insulin",
+      "entries": [
         {
           "id": "preop-insulin",
           "title": "Insulin",
           "subtitle": "by preparation type",
-          "aka": ["insulin preop", "basal insulin surgery", "insulin pump surgery", "premixed insulin"],
+          "aka": ["insulin preop", "basal insulin surgery", "insulin pump surgery", "premixed insulin", "lantus surgery", "novorapid preop"],
           "status": { "label": "CONSULT", "tone": "blue" },
           "summary": "Basal continues, mealtime stops, pre-mixed halves, pump keeps running.",
           "table": {
@@ -234,13 +246,13 @@
       ]
     },
     {
-      "title": "Immunosuppression",
+      "title": "Immunosuppressants",
       "entries": [
         {
           "id": "preop-immunosuppressants",
           "title": "Immunosuppressants",
           "subtitle": "DMARDs · biologics · transplant drugs",
-          "aka": ["DMARDs surgery", "biologics preop", "methotrexate surgery", "transplant medications surgery", "JAK inhibitor preop"],
+          "aka": ["DMARDs surgery", "biologics preop", "methotrexate surgery", "transplant medications surgery", "JAK inhibitor preop", "tacrolimus preop"],
           "status": { "label": "CONSULT", "tone": "blue" },
           "summary": "Conventional DMARDs continue; time biologics to the end of the cycle.",
           "table": {
@@ -254,7 +266,7 @@
           },
           "warning": "Transplant immunosuppression is never interrupted for surgery. A missed period of tacrolimus or ciclosporin risks acute rejection of the graft, and enzyme-inducing drugs given perioperatively — rifampicin in particular — do the same.",
           "tags": ["disc:perioperative"],
-          "links": ["preop-continue-other", "cyp450"]
+          "links": ["preop-continue-other", "preop-cease"]
         }
       ]
     }
