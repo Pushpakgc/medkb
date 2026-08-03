@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Knowledge Base</title>
+<meta name="theme-color" content="#16233D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MedKB">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <button class="brand" onclick="go('#/')">
+      <div class="eyebrow" id="appEyebrow"></div>
+      <h1 id="appTitle">Knowledge Base</h1>
+    </button>
+    <div class="hdr-tools">
+      <button class="tbtn" id="examBtn" title="Blur answers, tap to reveal">Exam mode</button>
+    </div>
+  </header>
+
+  <div class="searchbar">
+    <span class="ico">⌕</span>
+    <input id="q" type="search" placeholder="Search anything — press / to jump here" autocomplete="off"
+           role="combobox" aria-expanded="false" aria-controls="ac">
+    <button id="clr" aria-label="Clear">×</button>
+    <div id="ac" role="listbox"></div>
+  </div>
+
+  <div class="exam-bar">
+    <span>Exam mode — answers hidden. Tap a panel to reveal it.</span>
+    <button id="revealAll">Reveal all</button>
+  </div>
+
+  <div class="offbar" id="off">Offline — showing the saved copy.</div>
+  <div class="crumb" id="crumb"></div>
+  <div id="view"><div class="empty">Loading…</div></div>
+
+  <footer id="footNote"></footer>
+</div>
+
+<div class="lightbox" id="lb"><img id="lbImg" alt=""></div>
+<script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "title": "Clinical Knowledge Base",
+  "eyebrow": "Personal reference · exam & daily use",
+  "footer": "**Personal working reference — not a protocol.** Always confirm against current guidance and local policy.",
+
+  "subjects": [
+    "preop-au.json",
+    "pharm-general.json",
+    "pharm-ans.json",
+    "pharm-cvs.json"
+  ],
+
+  "views": [
+    {
+      "id": "pharmacology",
+      "title": "Pharmacology",
+      "blurb": "Every drug and principle in one place, grouped by system.",
+      "tone": "violet",
+      "match": "disc:pharmacology",
+      "groupBy": "sys",
+      "order": [
+        { "key": "general", "title": "General principles" },
+        { "key": "autonomic", "title": "Autonomic nervous system" },
+        { "key": "cardiovascular", "title": "Cardiovascular" },
+        { "key": "respiratory", "title": "Respiratory" },
+        { "key": "gastrointestinal", "title": "Gastrointestinal" },
+        { "key": "endocrine", "title": "Endocrine" },
+        { "key": "renal", "title": "Renal" },
+        { "key": "neuro", "title": "Central nervous system" },
+        { "key": "inflammation", "title": "Inflammation & analgesia" },
+        { "key": "micro", "title": "Antimicrobials" }
+      ]
+    },
+    {
+      "id": "sys-cardiovascular",
+      "title": "Cardiovascular",
+      "blurb": "Anatomy through to pharmacology, in learning order.",
+      "tone": "red",
+      "match": "sys:cardiovascular",
+      "groupBy": "disc",
+      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+    },
+    {
+      "id": "sys-autonomic",
+      "title": "Autonomic nervous system",
+      "blurb": "Receptors, transmitters and the drugs that act on them.",
+      "tone": "teal",
+      "match": "sys:autonomic",
+      "groupBy": "disc",
+      "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"]
+    }
+  ]
+}

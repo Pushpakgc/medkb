@@ -1,0 +1,274 @@
+{
+  "id": "pharm-cvs",
+  "title": "Pharmacology · Cardiovascular",
+  "blurb": "Antihypertensives, antianginals and inotropes.",
+  "tone": "red",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Antihypertensives",
+      "entries": [
+        {
+          "id": "antihypertensive-classes",
+          "title": "Antihypertensive classes",
+          "subtitle": "overview of the main groups",
+          "aka": ["antihypertensives", "blood pressure drugs", "drugs for hypertension"],
+          "status": { "label": "OVERVIEW", "tone": "blue" },
+          "summary": "Five main groups; choice is driven by comorbidity rather than by potency.",
+          "table": {
+            "cols": ["Class", "Mechanism", "Favoured when", "Avoid when"],
+            "rows": [
+              ["ACE inhibitors", "Block conversion of angiotensin I to II", "Diabetes, proteinuria, heart failure, post-MI", "Pregnancy, bilateral renal artery stenosis, angio-oedema"],
+              ["ARBs", "Block the AT₁ receptor", "As above, when ACE inhibitor causes cough", "Pregnancy, bilateral renal artery stenosis"],
+              ["Calcium channel blockers", "Block L-type Ca²⁺ channels", "Elderly, isolated systolic hypertension, angina, Raynaud", "Non-dihydropyridines in HFrEF and heart block"],
+              ["Thiazide diuretics", "Inhibit Na⁺/Cl⁻ cotransport in the distal tubule", "Elderly, black patients, heart failure", "Gout, hyponatraemia, significant hypokalaemia"],
+              ["Beta-blockers", "Block β₁ — ↓ rate, contractility and renin", "Angina, post-MI, heart failure, tachyarrhythmia", "Asthma, severe bradycardia, decompensated heart failure"]
+            ]
+          },
+          "facts": [
+            { "label": "Why ACE inhibitors cause cough", "value": "ACE also degrades **bradykinin**. Blocking it raises bradykinin in the airway, producing a dry cough in around 10%. ARBs do not, because they act downstream." },
+            { "label": "Angio-oedema", "value": "Same bradykinin mechanism, but potentially fatal. It can occur years after starting the drug, and recurrence with an ARB, while uncommon, does happen." },
+            { "label": "The first-dose problem", "value": "ACE inhibitors and α₁-blockers can both cause a marked first-dose fall in pressure — worst in the volume-depleted or diuretic-treated patient." }
+          ],
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "high-yield"],
+          "links": ["beta-blockers", "calcium-channel-blockers", "central-alpha2-agonists", "alpha1-blockers"]
+        },
+        {
+          "id": "beta-blockers",
+          "title": "Beta-blockers",
+          "subtitle": "−olol · β-adrenoceptor antagonists",
+          "aka": ["beta blocker", "b-blocker", "beta-adrenoceptor antagonist"],
+          "status": { "label": "CLASS", "tone": "violet" },
+          "summary": "Reduce rate, contractility and renin; never stop them abruptly.",
+          "facts": [
+            { "label": "Mechanism", "value": "Block β₁ receptors — **↓ heart rate, ↓ contractility, ↓ cardiac output, ↓ renin release** from juxtaglomerular cells." },
+            { "label": "Why they work in angina", "value": "They cut myocardial oxygen **demand**, and by slowing the heart they lengthen diastole, which is when the coronaries actually fill. Both sides of the supply–demand equation improve." },
+            { "label": "Cardioselective agents", "value": "Metoprolol, atenolol, bisoprolol — relatively β₁-selective. **Selectivity is relative and is lost at higher doses.**" },
+            { "label": "Non-selective agents", "value": "Propranolol, sotalol, timolol — block β₂ as well, hence bronchospasm and masking of hypoglycaemia." },
+            { "label": "Mixed α and β", "value": "**Labetalol** and carvedilol. Labetalol's IV α:β blocking ratio is about 1:7." },
+            { "label": "Uses", "value": "Hypertension, stable angina, post-MI, heart failure (bisoprolol, carvedilol, metoprolol succinate), tachyarrhythmia and rate control, hypertrophic cardiomyopathy, thyrotoxicosis, essential tremor, migraine prophylaxis, portal hypertension." },
+            { "label": "Contraindications", "value": "Asthma, severe bradycardia or high-grade heart block, cardiogenic shock, decompensated heart failure, **Prinzmetal (variant) angina**." },
+            { "label": "Why they are contraindicated in variant angina", "value": "Blocking β₂-mediated coronary vasodilation leaves α₁-mediated vasoconstriction unopposed, which can worsen coronary spasm." }
+          ],
+          "itemsLabel": "Agents",
+          "items": [
+            { "name": "Metoprolol", "detail": "β₁-selective; tartrate is short-acting, succinate is once-daily and the heart failure form", "noIndex": true },
+            { "name": "Atenolol", "detail": "β₁-selective, renally cleared — accumulates in renal impairment", "noIndex": true },
+            { "name": "Bisoprolol", "detail": "Most β₁-selective; a heart failure agent", "noIndex": true },
+            { "name": "Propranolol", "detail": "Non-selective, lipophilic, crosses the BBB; thyrotoxicosis, tremor, migraine", "noIndex": true },
+            { "name": "Labetalol", "detail": "Mixed α and β; used in pregnancy and in aortic dissection", "noIndex": true },
+            { "name": "Carvedilol", "detail": "Mixed α and β; heart failure", "noIndex": true },
+            { "name": "Esmolol", "detail": "Ultra-short acting, metabolised by red-cell esterases; intraoperative rate control", "noIndex": true },
+            { "name": "Sotalol", "detail": "Non-selective plus class III activity; prolongs QT", "noIndex": true }
+          ],
+          "warning": "Abrupt withdrawal causes receptor upregulation and rebound tachycardia, hypertension, angina and infarction. Never omit a beta-blocker perioperatively in a patient who is established on one — continue it through the fasting period. Do **not** start a beta-blocker de novo in the days before non-cardiac surgery: the POISE trial showed reduced infarction but increased stroke and death.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "sys:autonomic", "high-yield", "perioperative"],
+          "links": ["calcium-channel-blockers", "adrenergic-receptors", "antianginal-drugs", "antihypertensive-classes"]
+        },
+        {
+          "id": "calcium-channel-blockers",
+          "title": "Calcium channel blockers",
+          "subtitle": "dihydropyridine vs non-dihydropyridine",
+          "aka": ["CCB", "calcium antagonist", "amlodipine", "verapamil", "diltiazem"],
+          "status": { "label": "CLASS", "tone": "violet" },
+          "summary": "Dihydropyridines act on vessels; verapamil and diltiazem act on the heart.",
+          "facts": [
+            { "label": "Mechanism", "value": "Block **L-type** calcium channels, reducing calcium entry into vascular smooth muscle and cardiac myocytes — vasodilation, reduced contractility, slowed conduction." },
+            { "label": "The one distinction that matters", "value": "**Dihydropyridines** (−dipine) act on vessels and cause reflex tachycardia. **Non-dihydropyridines** (verapamil, diltiazem) act on the heart and slow it." },
+            { "label": "Drug of choice in variant angina", "value": "Calcium channel blockers — they relieve coronary spasm, which is the mechanism of the disease." },
+            { "label": "Why nifedipine causes gingival hyperplasia", "value": "A class effect of dihydropyridines on gingival fibroblasts; also seen with phenytoin and ciclosporin." }
+          ],
+          "table": {
+            "cols": ["Feature", "Verapamil", "Diltiazem", "Dihydropyridines"],
+            "rows": [
+              ["Selectivity", "Heart > vessels", "Heart and vessels", "Vessels ≫ heart"],
+              ["Main action", "↓ HR, ↓ contractility, ↓ AV conduction", "Intermediate — ↓ HR and vasodilation", "Marked vasodilation, little effect on rate"],
+              ["Uses", "Rate control in AF and SVT, variant angina", "Stable and variant angina, rate control", "Hypertension, stable and variant angina, Raynaud"],
+              ["Adverse effects", "**Constipation**, bradycardia, heart block", "Bradycardia, oedema, headache", "Headache, flushing, ankle oedema, reflex tachycardia"],
+              ["Contraindications", "HFrEF, heart block, sick sinus syndrome", "HFrEF, heart block, hypotension", "Severe aortic stenosis, unstable angina"]
+            ]
+          },
+          "warning": "Intravenous verapamil or diltiazem given with a beta-blocker can cause profound bradycardia, complete heart block and asystole. The combination is essentially contraindicated. Verapamil given to a broad-complex tachycardia that is actually VT can cause cardiovascular collapse — if the rhythm is broad and you are unsure, treat it as VT.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "high-yield"],
+          "links": ["beta-blockers", "antianginal-drugs", "antihypertensive-classes"]
+        },
+        {
+          "id": "central-alpha2-agonists",
+          "title": "Central α₂-agonists",
+          "subtitle": "clonidine · methyldopa · dexmedetomidine",
+          "aka": ["clonidine", "alpha 2 agonist", "central sympatholytic"],
+          "status": { "label": "CLASS", "tone": "violet" },
+          "summary": "Stimulate α₂ in the vasomotor centre, reducing sympathetic outflow.",
+          "facts": [
+            { "label": "Mechanism", "value": "Agonism at **α₂ receptors in the medullary vasomotor centre** reduces central sympathetic outflow — lowering heart rate, systemic vascular resistance and blood pressure." },
+            { "label": "Why a sympathomimetic lowers blood pressure", "value": "α₂ receptors are predominantly presynaptic and inhibitory. Stimulating them switches off noradrenaline release." },
+            { "label": "Clonidine's other uses", "value": "Adjunct analgesia, opioid and alcohol withdrawal, ADHD, menopausal flushing." },
+            { "label": "Dexmedetomidine", "value": "Highly selective α₂ agonist used for sedation in intensive care — produces sedation without significant respiratory depression." },
+            { "label": "Methyldopa's niche", "value": "One of the few antihypertensives with a long safety record in **pregnancy**." },
+            { "label": "Adverse effects", "value": "Sedation, dry mouth, bradycardia, depression, and rebound hypertension on abrupt withdrawal." }
+          ],
+          "warning": "Abrupt clonidine withdrawal causes severe rebound hypertension with a catecholamine surge that can exceed the pre-treatment pressure. This matters perioperatively — a patient nil by mouth on long-term clonidine needs a transdermal or IV substitute, not simple omission.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "sys:autonomic", "perioperative"],
+          "links": ["methyldopa", "alpha1-blockers", "adrenergic-receptors", "antihypertensive-classes"]
+        },
+        {
+          "id": "methyldopa",
+          "title": "Methyldopa",
+          "subtitle": "false transmitter",
+          "aka": ["methyldopa", "aldomet", "alpha methyldopa"],
+          "status": { "label": "DRUG", "tone": "amber" },
+          "summary": "A prodrug converted to a false transmitter acting centrally at α₂.",
+          "flowLabel": "Tap a step in the pathway",
+          "flow": [
+            { "step": "1", "title": "Methyldopa (α-methyldopa)", "tone": "violet", "detail": "The administered drug. It is itself α-methyldopa — an analogue of L-DOPA. It is taken up into central noradrenergic neurones." },
+            { "step": "2", "title": "→ α-methyldopamine", "tone": "blue", "detail": "Decarboxylated by **DOPA decarboxylase**, the same enzyme that converts levodopa to dopamine." },
+            { "step": "3", "title": "→ α-methylnoradrenaline", "tone": "teal", "detail": "Hydroxylated by **dopamine β-hydroxylase**. This is the false transmitter — stored in vesicles and released in place of noradrenaline." },
+            { "step": "4", "title": "Stimulates central α₂ receptors", "tone": "green", "detail": "α-methylnoradrenaline is a more potent α₂ agonist than noradrenaline, so it reduces sympathetic outflow — **↓ sympathetic outflow, ↓ blood pressure**." }
+          ],
+          "facts": [
+            { "label": "Main indication", "value": "Hypertension in **pregnancy** — long track record of fetal safety." },
+            { "label": "Haematological adverse effect", "value": "**Positive direct antiglobulin (Coombs) test** in up to 20% of patients, though frank haemolytic anaemia occurs in well under 1%. A positive DAT alone is not a reason to stop the drug." },
+            { "label": "Other adverse effects", "value": "Sedation and fatigue, depression, drug-induced lupus, hepatotoxicity." },
+            { "label": "Practical consequence of the positive DAT", "value": "It interferes with **crossmatching**. Flag methyldopa to the blood bank if the patient may need transfusion." }
+          ],
+          "warning": "The source poster draws the pathway as methyldopa → α-methyldopa → α-methyldopamine → α-methylnoradrenaline. The first step is spurious: methyldopa **is** α-methyldopa. The correct pathway has three species, not four.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "sys:autonomic", "source-corrected"],
+          "links": ["central-alpha2-agonists", "antihypertensive-classes"]
+        },
+        {
+          "id": "alpha1-blockers",
+          "title": "α₁-blockers",
+          "subtitle": "−osin · prazosin · tamsulosin",
+          "aka": ["alpha blocker", "prazosin", "doxazosin", "tamsulosin", "alpha 1 antagonist", "floppy iris", "IFIS", "phenoxybenzamine", "phentolamine", "phaeochromocytoma"],
+          "status": { "label": "CLASS", "tone": "violet" },
+          "summary": "Vasodilate and relax the bladder neck; first dose can drop the patient.",
+          "facts": [
+            { "label": "Mechanism", "value": "Block α₁ receptors on vascular smooth muscle — vasodilation and reduced systemic vascular resistance — and on the bladder neck and prostatic capsule." },
+            { "label": "Two indications in one drug", "value": "Hypertension and **benign prostatic hyperplasia**, which is why prazosin and its relatives persist in men with both." },
+            { "label": "First-dose phenomenon", "value": "Marked postural hypotension and syncope after the first dose. Give it at night and start low." },
+            { "label": "Tamsulosin", "value": "α₁A-selective — acts on the prostate with less effect on blood pressure." },
+            { "label": "Phenoxybenzamine", "value": "**Irreversible, non-competitive** α-blocker. Used to prepare a patient for phaeochromocytoma resection because its blockade cannot be overcome by the catecholamine surge on tumour handling." },
+            { "label": "Phentolamine", "value": "Short-acting competitive α-blocker; used for noradrenaline extravasation and intraoperative hypertensive crises." }
+          ],
+          "warning": "**Intraoperative floppy iris syndrome.** Tamsulosin and the other α₁-blockers cause iris billowing and pupil constriction during cataract surgery, with a real risk of capsule rupture. Stopping the drug preoperatively does not reliably prevent it — the ophthalmologist needs to know the patient has ever taken it.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "sys:autonomic", "perioperative", "high-yield"],
+          "links": ["central-alpha2-agonists", "adrenergic-receptors", "antihypertensive-classes", "noradrenaline"]
+        },
+        {
+          "id": "hypertensive-emergency",
+          "title": "Hypertensive emergency",
+          "subtitle": "severe hypertension with acute end-organ damage",
+          "aka": ["hypertensive emergency", "hypertensive crisis", "malignant hypertension", "hypertensive urgency"],
+          "status": { "label": "EMERGENCY", "tone": "red" },
+          "summary": "It is the organ damage, not the number, that defines an emergency.",
+          "flowLabel": "Tap a step",
+          "flow": [
+            { "step": "1", "title": "Distinguish emergency from urgency", "tone": "red", "detail": "**Emergency** = severe hypertension, usually ≥180/120, **with evidence of acute end-organ damage**. **Urgency** = the same numbers without organ damage, and is managed with oral agents over days. The distinction is clinical, not numerical." },
+            { "step": "2", "title": "Look for the target organ", "tone": "amber",
+              "detail": "Brain, heart, kidney, eye, vasculature.",
+              "children": [
+                { "step": "2a", "title": "Neurological", "detail": "Hypertensive encephalopathy, intracranial haemorrhage, ischaemic stroke." },
+                { "step": "2b", "title": "Cardiac", "detail": "Acute coronary syndrome, acute pulmonary oedema." },
+                { "step": "2c", "title": "Renal", "detail": "Acute kidney injury, haematuria, proteinuria." },
+                { "step": "2d", "title": "Vascular", "detail": "**Aortic dissection** — the one situation where the target is much lower and much faster." },
+                { "step": "2e", "title": "Ocular", "detail": "Grade III–IV retinopathy — flame haemorrhages, exudates, papilloedema." }
+              ] },
+            { "step": "3", "title": "Set the target", "tone": "blue",
+              "detail": "Lower mean arterial pressure by **20–25% in the first hour**, then towards 160/100 over the following 2–6 hours, then normal over 24–48 hours.",
+              "children": [
+                { "step": "3a", "title": "Why not faster", "detail": "Chronic hypertension shifts the cerebral autoregulation curve to the right. A rapid fall to 'normal' pressure drops flow below the autoregulatory threshold and causes **watershed infarction**." },
+                { "step": "3b", "title": "The exception", "detail": "In **aortic dissection**, target systolic 100–120 mmHg and heart rate under 60 within 20 minutes. Rate control with a beta-blocker comes **first**, before any vasodilator." },
+                { "step": "3c", "title": "The other exception", "detail": "In acute ischaemic stroke, permissive hypertension is the rule — do not lower pressure unless thrombolysis is planned or systolic exceeds 220." }
+              ] },
+            { "step": "4", "title": "Choose a titratable IV agent", "tone": "green",
+              "detail": "Short-acting and reversible, given by infusion with intra-arterial monitoring where possible.",
+              "children": [
+                { "step": "4a", "title": "GTN", "detail": "Preferred with acute pulmonary oedema or myocardial ischaemia — venodilation reduces preload." },
+                { "step": "4b", "title": "Esmolol or labetalol", "detail": "Aortic dissection and tachyarrhythmia. Esmolol's very short half-life makes it easy to titrate." },
+                { "step": "4c", "title": "Hydralazine", "detail": "Pre-eclampsia and eclampsia, alongside magnesium sulfate." },
+                { "step": "4d", "title": "Sodium nitroprusside", "detail": "Effective but now second-line — risk of **cyanide and thiocyanate toxicity**, particularly with prolonged infusion or renal impairment." }
+              ] }
+          ],
+          "warning": "The source poster lists labetalol as **preferred in phaeochromocytoma**. That is contentious and arguably unsafe. Labetalol's IV α:β ratio is roughly 1:7, so giving it before adequate α-blockade leaves α-mediated vasoconstriction relatively unopposed and can worsen the crisis. Establish α-blockade first — phentolamine acutely, phenoxybenzamine for elective preparation — and add a beta-blocker afterwards for reflex tachycardia.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "emergency", "high-yield"],
+          "links": ["beta-blockers", "alpha1-blockers", "nitrates", "antihypertensive-classes"]
+        }
+      ]
+    },
+    {
+      "title": "Ischaemic heart disease",
+      "entries": [
+        {
+          "id": "antianginal-drugs",
+          "title": "Antianginal drugs",
+          "subtitle": "supply and demand",
+          "aka": ["antianginal", "angina drugs", "angina treatment"],
+          "status": { "label": "OVERVIEW", "tone": "blue" },
+          "summary": "Every antianginal either raises oxygen supply or lowers demand.",
+          "facts": [
+            { "label": "The underlying imbalance", "value": "Angina is a mismatch between myocardial oxygen **supply** and **demand**." },
+            { "label": "Determinants of demand", "value": "Heart rate, contractility, wall tension (preload and afterload)." },
+            { "label": "Determinants of supply", "value": "Coronary blood flow — which occurs in **diastole** — and oxygen-carrying capacity." },
+            { "label": "How nitrates work", "value": "Mainly by reducing **preload** through venodilation, which lowers wall tension and therefore demand. Coronary dilation is a lesser contribution." },
+            { "label": "How beta-blockers work", "value": "Lower rate and contractility, cutting demand; slowing the heart lengthens diastole and improves supply." },
+            { "label": "How calcium channel blockers work", "value": "Reduce afterload and, for the non-dihydropyridines, rate and contractility. They also relieve coronary spasm." },
+            { "label": "Types of angina", "value": "**Stable** — predictable, on exertion, relieved by rest. **Unstable** — at rest or crescendo, an acute coronary syndrome. **Variant (Prinzmetal)** — coronary spasm, often at rest and in the early morning, with transient ST elevation." }
+          ],
+          "table": {
+            "cols": ["Class", "Examples", "Main effect", "Note"],
+            "rows": [
+              ["Nitrates", "GTN, isosorbide mononitrate", "↓ preload", "Tolerance develops — needs a nitrate-free interval"],
+              ["Beta-blockers", "Metoprolol, atenolol, bisoprolol", "↓ rate, ↓ contractility", "Contraindicated in variant angina"],
+              ["Calcium channel blockers", "Amlodipine, diltiazem, verapamil", "↓ afterload, relieve spasm", "**Drug of choice in variant angina**"],
+              ["Potassium channel opener", "Nicorandil", "Arterial and venous dilation", "Can cause troublesome oral and GI ulceration"],
+              ["Late Na⁺ current inhibitor", "Ranolazine", "↓ wall tension, no effect on rate or BP", "Useful when rate and pressure are already low"],
+              ["If channel inhibitor", "Ivabradine", "↓ rate only, at the SA node", "Needs sinus rhythm to work"]
+            ]
+          },
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "high-yield"],
+          "links": ["nitrates", "beta-blockers", "calcium-channel-blockers"]
+        },
+        {
+          "id": "nitrates",
+          "title": "Nitrates",
+          "subtitle": "GTN · isosorbide",
+          "aka": ["GTN", "glyceryl trinitrate", "nitroglycerin", "isosorbide mononitrate", "nitrates"],
+          "status": { "label": "CLASS", "tone": "violet" },
+          "summary": "Nitric oxide donors — venodilate, cut preload, relieve angina.",
+          "facts": [
+            { "label": "Mechanism", "value": "Metabolised to **nitric oxide**, which activates guanylate cyclase → ↑ cGMP → dephosphorylation of myosin light chain → smooth muscle relaxation." },
+            { "label": "Vascular selectivity", "value": "**Veins ≫ arteries** at usual doses. The dominant effect is reduced preload, so lower wall tension and lower oxygen demand." },
+            { "label": "Why GTN is sublingual", "value": "Near-total first-pass metabolism makes the oral route useless for acute relief." },
+            { "label": "Tolerance", "value": "Develops within 24 hours of continuous exposure. Prevented by a **nitrate-free interval** of 8–12 hours daily — hence asymmetric dosing of isosorbide mononitrate." },
+            { "label": "Adverse effects", "value": "Throbbing headache (most common, often limits use), flushing, postural hypotension, reflex tachycardia, methaemoglobinaemia at very high dose." }
+          ],
+          "warning": "Nitrates with a **PDE-5 inhibitor** — sildenafil, tadalafil, vardenafil — cause profound, refractory hypotension. Both raise cGMP by different routes. Allow 24 hours after sildenafil or vardenafil and 48 hours after tadalafil. Ask about it explicitly before giving GTN to a man with chest pain; he will not volunteer it. Also avoid nitrates in severe aortic stenosis, hypertrophic obstructive cardiomyopathy and right ventricular infarction, where cardiac output depends on preload.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "high-yield", "emergency"],
+          "links": ["antianginal-drugs", "hypertensive-emergency", "first-pass-metabolism"]
+        },
+        {
+          "id": "digoxin",
+          "title": "Digoxin",
+          "subtitle": "cardiac glycoside",
+          "aka": ["digoxin", "cardiac glycoside", "digitalis", "lanoxin", "xanthopsia", "reverse tick", "digibind", "digifab", "digoxin toxicity"],
+          "status": { "label": "NARROW INDEX", "tone": "red" },
+          "summary": "Positive inotrope and vagomimetic; toxicity is common and potentiated by hypokalaemia.",
+          "facts": [
+            { "label": "Mechanism", "value": "Inhibits the **Na⁺/K⁺-ATPase**. Intracellular Na⁺ rises, which reduces Ca²⁺ extrusion by the Na⁺/Ca²⁺ exchanger, so intracellular Ca²⁺ rises and contractility increases." },
+            { "label": "The second, separate action", "value": "**Vagomimetic** — increases vagal tone, slowing AV nodal conduction. This, not the inotropy, is what controls rate in atrial fibrillation." },
+            { "label": "Why it fails as a rate control agent in exercise", "value": "Its effect is vagally mediated, and exercise withdraws vagal tone. Digoxin controls rate at rest and poorly on exertion — which is why it suits the sedentary elderly patient." },
+            { "label": "Why hypokalaemia precipitates toxicity", "value": "Digoxin and potassium **compete for the same binding site** on Na⁺/K⁺-ATPase. Low potassium means less competition and more digoxin bound, so toxicity occurs at a normal serum digoxin level." },
+            { "label": "Features of toxicity", "value": "Nausea, vomiting, anorexia, confusion, **xanthopsia** (yellow-green visual haloes), and almost any arrhythmia — classically bidirectional VT or atrial tachycardia with block." },
+            { "label": "Classic ECG change", "value": "Downsloping 'reverse tick' ST depression. This indicates **digoxin effect, not toxicity** — it is present at therapeutic levels." },
+            { "label": "Precipitants of toxicity", "value": "Hypokalaemia, hypomagnesaemia, hypercalcaemia, renal impairment, hypothyroidism, and interacting drugs — amiodarone, verapamil, quinidine, macrolides, spironolactone." },
+            { "label": "Treatment of significant toxicity", "value": "Correct electrolytes, and give **digoxin-specific antibody fragments (Digifab)** for life-threatening arrhythmia or hyperkalaemia." }
+          ],
+          "warning": "Do not give intravenous calcium for the hyperkalaemia of digoxin toxicity. The historical concern is that it precipitates irreversible systolic arrest — 'stone heart'. The evidence for this is weaker than the teaching suggests, but with digoxin-specific antibody available there is no reason to take the risk. Treat the toxicity, not the potassium.",
+          "tags": ["disc:pharmacology", "sys:cardiovascular", "high-yield", "toxicology"],
+          "links": ["calcium-channel-blockers", "beta-blockers", "creatinine-clearance", "volume-of-distribution"]
+        }
+      ]
+    }
+  ]
+}

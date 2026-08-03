@@ -1,0 +1,124 @@
+# Working notes for this repo
+
+Companion to `MEDKB-SPEC.md`. The spec is the durable standard; this file records
+decisions specific to *this* app that a future session needs to know.
+
+## The two-axis structure
+
+You wanted both a single Pharmacology subject and per-system study paths that run
+Anatomy → Physiology → Pathology → Pharmacology. The engine ships with one axis,
+so `app.js` gained a **virtual subjects** block (about 40 lines, additive, clearly
+commented). Nothing else in the engine was touched.
+
+**Content is stored once.** Storage files are per system and carry `"hidden": true`,
+which keeps them off the home grid:
+
+    data/pharm-general.json     Pharmacology · General principles
+    data/pharm-ans.json         Pharmacology · Autonomic
+    data/pharm-cvs.json         Pharmacology · Cardiovascular
+
+**Views are assembled at boot** from `views` in `data/index.json`. A view gathers
+entries by tag and groups them into sections by a second tag:
+
+```json
+{ "id": "sys-cardiovascular", "title": "Cardiovascular", "tone": "red",
+  "match": "sys:cardiovascular", "groupBy": "disc",
+  "order": ["Anatomy", "Physiology", "Pathology", "Pharmacology"] }
+```
+
+`order` items are a plain string (key = its lowercase form) or `{ "key": "cvs",
+"title": "Cardiovascular" }` when the tag is an abbreviation. Groups not named in
+`order` are appended alphabetically, so content is never silently dropped.
+
+`preop-au.json` is a **normal, visible subject** — it is not part of either axis
+because perioperative advice cuts across all of them.
+
+## Tagging rules — the thing to get right
+
+Every entry carries exactly one `disc:` tag and zero or more `sys:` tags.
+
+| Tag | Meaning |
+|---|---|
+| `disc:pharmacology` | Discipline. Drives which discipline view it lands in, and which section of a system view. |
+| `sys:cardiovascular` | System. Drives which system views it appears in. **Omit it** for content belonging to no system. |
+
+Multiple `sys:` tags are correct and expected. Adrenaline is tagged
+`sys:autonomic` *and* `sys:cardiovascular`, so it appears under both — from one
+stored copy. Seven entries currently do this.
+
+Adding anatomy or physiology later needs no structural work at all: create
+`anat-cvs.json`, tag entries `disc:anatomy` + `sys:cardiovascular`, and the
+Cardiovascular view picks them up and files them above the pharmacology.
+
+## Search is the product
+
+The engine indexes **titles, `aka`, `items[].name`, comma-separated brands inside
+`items[].detail`, layer names and tags**. It does *not* index `facts` values or
+`body` prose.
+
+So: if a distinctive term lives only inside a fact — `xanthopsia`, `floppy iris`,
+`euglycaemic ketoacidosis` — it is unfindable. **Put it in `aka`.** This was caught
+by `tools/render-test.js` and is now a standing rule. Set `"noIndex": true` on an
+item whose `detail` is prose rather than a brand list, or the index fills with
+sentence fragments.
+
+## Exam mode
+
+Exam mode blurs `facts` **values**, `body`, `items` and layer detail, leaving labels
+visible. So write facts as question → answer:
+
+- Good: `"label": "Why hypokalaemia precipitates digoxin toxicity"` → the mechanism
+- Bad: `"label": "Note"` → "Also remember…"
+
+## Quality gates
+
+    ./tools/gates.sh
+
+Runs, in order: `node --check`; schema, duplicate-id, dangling-link, tag, table and
+calculator-shape checks; hand-worked calculator cases; view assembly; and a full
+jsdom render plus search test. All five must pass before a commit.
+
+`tools/render-test.js` needs `npm install jsdom` — dev-only, not shipped. It skips
+itself cleanly if jsdom is absent.
+
+**Bump `VERSION` in `sw.js` on every release** or phones keep serving the old copy.
+Currently `medkb-v2`.
+
+## Calculator status
+
+| Calculator | Derived from | Hand-tested | MDCalc cross-check |
+|---|---|---|---|
+| Volume of distribution | Definition | 3 cases | n/a — trivial |
+| Therapeutic index | Definition | 2 cases | n/a — trivial |
+| Cockcroft–Gault | Cockcroft & Gault, *Nephron* 1976;16:31–41 | 4 cases | **outstanding** |
+
+Cockcroft–Gault carries a visible `warning` until step 5 of the spec's verification
+protocol is done by hand on the phone. Remove the warning and the `unverified` tag
+together — `tools/check.js` fails if one is present without the other.
+
+Unit conversion is recorded in `calc.note`: the paper uses mg/dL, Australia uses
+µmol/L, 1 mg/dL = 88.4 µmol/L, so the denominator constant is 72 ÷ 88.4 = **0.815**.
+
+Dosing weight follows the spec: actual if below ideal, adjusted (ideal + 40% of the
+excess) if more than 20% above. The 120 kg / 170 cm test case reproduces the spec's
+worked example exactly — 156 mL/min on actual weight versus 114 on adjusted.
+
+## Source material
+
+Batch 1 came from Instagram infographics by `pharmaroadmap`, an Indian
+MBBS/NEET-PG revision account. **No source images are stored** — facts are not
+copyrightable, illustrations are, and per spec section 7 only images you own belong
+in `img/`.
+
+The source is written for Indian and US practice. Six substantive errors were found
+and corrected in batch 1; each correction carries the `source-corrected` tag and
+explains the discrepancy in its `warning` panel, so nothing is silently overridden.
+Search `source-corrected` to review them.
+
+## Conventions
+
+- Entry `id`s are lowercase-hyphenated and **permanent** once created — things link to them.
+- Append, never rewrite. New content goes in new entries or new facts.
+- `summary` under 15 words; `tools/check.js` warns above it.
+- Australian units throughout: creatinine µmol/L, glucose mmol/L, temperature °C.
+- Terse and clinical. Sentence case. No exclamation marks.

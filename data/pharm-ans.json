@@ -1,0 +1,257 @@
+{
+  "id": "pharm-ans",
+  "title": "Pharmacology · Autonomic",
+  "blurb": "Cholinergic and adrenergic transmission and the drugs acting on it.",
+  "tone": "teal",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Cholinergic system",
+      "entries": [
+        {
+          "id": "ans-overview",
+          "title": "Autonomic nervous system — overview",
+          "subtitle": "sympathetic vs parasympathetic",
+          "aka": ["ANS", "autonomic nervous system", "sympathetic", "parasympathetic"],
+          "status": { "label": "PHYSIOLOGY", "tone": "teal" },
+          "summary": "Opposing systems at most organs; know the receptor at each effector.",
+          "table": {
+            "cols": ["Organ", "Parasympathetic (M₃ unless stated)", "Sympathetic", "Receptor"],
+            "rows": [
+              ["Eye", "Miosis, accommodation for near vision", "Mydriasis", "M₃ / α₁"],
+              ["Heart", "↓ rate, ↓ AV conduction", "↑ rate, ↑ contractility", "M₂ / β₁"],
+              ["Bronchi", "Constriction, ↑ secretions", "Dilation", "M₃ / β₂"],
+              ["Gut", "↑ motility, ↑ secretion, sphincters relax", "↓ motility, sphincters contract", "M₃ / α₂, β₂"],
+              ["Bladder", "Detrusor contracts, sphincter relaxes — voiding", "Detrusor relaxes, sphincter contracts — storage", "M₃ / β₃, α₁"],
+              ["Blood vessels", "No significant innervation", "Constriction; dilation in skeletal muscle", "α₁ / β₂"],
+              ["Sweat glands", "—", "Sweating", "**M₃** — sympathetic but cholinergic"],
+              ["Adrenal medulla", "—", "Adrenaline release", "**N** — nicotinic, no postganglionic neurone"]
+            ]
+          },
+          "facts": [
+            { "label": "Two exceptions worth memorising", "value": "**Sweat glands** are sympathetic but use acetylcholine at muscarinic receptors. The **adrenal medulla** is innervated directly by a preganglionic sympathetic fibre and has no postganglionic neurone — it is a modified ganglion." },
+            { "label": "Transmitter at all ganglia", "value": "Acetylcholine at **nicotinic** receptors — both sympathetic and parasympathetic." },
+            { "label": "Why atropine causes dry skin and fever", "value": "It blocks the muscarinic receptors on sweat glands, abolishing sweating." }
+          ],
+          "tags": ["disc:pharmacology", "sys:autonomic", "physiology", "high-yield"],
+          "links": ["cholinergic-agonists", "adrenergic-receptors", "receptor-families"]
+        },
+        {
+          "id": "cholinergic-agonists",
+          "title": "Cholinergic agonists",
+          "subtitle": "direct and indirect",
+          "aka": ["parasympathomimetic", "cholinergic drugs", "cholinomimetic"],
+          "status": { "label": "CLASS", "tone": "violet" },
+          "summary": "Direct agents bind the receptor; indirect ones block acetylcholinesterase.",
+          "facts": [
+            { "label": "Why acetylcholine itself is not a drug", "value": "It is hydrolysed within seconds by plasma pseudocholinesterase, so even a large IV dose is destroyed before it acts usefully." },
+            { "label": "Choline esters", "value": "**Bethanechol** and carbachol. Bethanechol resists cholinesterase and is selective for muscarinic receptors — used for urinary retention and atonic bladder." },
+            { "label": "Alkaloids", "value": "**Pilocarpine** and muscarine. Pilocarpine is used topically in glaucoma and orally as a sialogogue for xerostomia." },
+            { "label": "Indirect agents", "value": "Anticholinesterases — they raise synaptic acetylcholine rather than binding the receptor themselves." }
+          ],
+          "itemsLabel": "Agents by class",
+          "items": [
+            { "name": "Bethanechol", "detail": "Direct, muscarinic-selective, resists cholinesterase; urinary retention", "noIndex": true },
+            { "name": "Carbachol", "detail": "Direct, muscarinic and nicotinic; topical in glaucoma", "noIndex": true },
+            { "name": "Pilocarpine", "detail": "Alkaloid; glaucoma, xerostomia", "noIndex": true },
+            { "name": "Neostigmine", "detail": "Reversible anticholinesterase; quaternary, does not cross BBB", "noIndex": true },
+            { "name": "Physostigmine", "detail": "Reversible; tertiary amine, crosses BBB — used in central antimuscarinic syndrome", "noIndex": true },
+            { "name": "Pyridostigmine", "detail": "Reversible, long-acting; myasthenia gravis", "noIndex": true },
+            { "name": "Donepezil", "detail": "Reversible, central; Alzheimer disease", "noIndex": true },
+            { "name": "Organophosphates", "detail": "Irreversible; insecticides and nerve agents", "noIndex": true }
+          ],
+          "tags": ["disc:pharmacology", "sys:autonomic", "high-yield"],
+          "links": ["muscarinic-actions", "anticholinesterases", "ans-overview"]
+        },
+        {
+          "id": "muscarinic-actions",
+          "title": "Muscarinic effects — DUMBBELLS",
+          "subtitle": "the cholinergic toxidrome",
+          "aka": ["DUMBBELLS", "SLUDGE", "muscarinic effects", "cholinergic excess"],
+          "status": { "label": "MNEMONIC", "tone": "amber" },
+          "summary": "Every secretion increases and every smooth muscle contracts.",
+          "itemsLabel": "DUMBBELLS",
+          "items": [
+            { "name": "D — Diarrhoea and decreased BP", "detail": "Increased gut motility; M₃-mediated endothelial nitric oxide release causes vasodilation", "noIndex": true },
+            { "name": "U — Urination", "detail": "Detrusor contracts, trigone and sphincter relax", "noIndex": true },
+            { "name": "M — Miosis", "detail": "Sphincter pupillae contracts", "noIndex": true },
+            { "name": "B — Bronchospasm and bronchial secretions", "detail": "Contraindicates cholinergic drugs in asthma", "noIndex": true },
+            { "name": "B — Bradycardia", "detail": "M₂ in the SA and AV node — decreased rate, force and AV conduction", "noIndex": true },
+            { "name": "E — Emesis and excitation of gut", "detail": "Increased tone, peristalsis and secretion; sphincters relax", "noIndex": true },
+            { "name": "L — Lacrimation", "detail": "Increased tear production", "noIndex": true },
+            { "name": "L — Lethargy and confusion", "detail": "Only with agents that cross the blood–brain barrier", "noIndex": true },
+            { "name": "S — Salivation and sweating", "detail": "Sweating is muscarinic despite being sympathetically driven", "noIndex": true }
+          ],
+          "facts": [
+            { "label": "Effect on the eye in glaucoma", "value": "Contraction of the ciliary muscle opens the **trabecular meshwork** at the canal of Schlemm, increasing aqueous outflow and lowering intraocular pressure." },
+            { "label": "Cost of that effect", "value": "Ciliary contraction fixes accommodation for near vision — **spasm of accommodation**, causing blurred distance vision and a myopic shift." },
+            { "label": "The antidote", "value": "**Atropine** for the muscarinic effects. It does not touch the nicotinic effects, so fasciculation and weakness persist." }
+          ],
+          "tags": ["disc:pharmacology", "sys:autonomic", "high-yield", "toxicology"],
+          "links": ["cholinergic-agonists", "organophosphate-poisoning", "anticholinesterases"]
+        },
+        {
+          "id": "anticholinesterases",
+          "title": "Anticholinesterases",
+          "subtitle": "reversible and irreversible",
+          "aka": ["acetylcholinesterase inhibitor", "neostigmine", "physostigmine", "pyridostigmine"],
+          "status": { "label": "CLASS", "tone": "violet" },
+          "summary": "Raise synaptic acetylcholine; whether they enter the brain depends on charge.",
+          "facts": [
+            { "label": "The structural rule", "value": "**Quaternary** compounds carry a permanent positive charge and stay out of the CNS — neostigmine, pyridostigmine, edrophonium. **Tertiary** amines cross — physostigmine, donepezil, rivastigmine." },
+            { "label": "Reversal of neuromuscular blockade", "value": "Neostigmine raises acetylcholine at the neuromuscular junction, outcompeting a non-depolarising blocker. Given **with glycopyrrolate or atropine** to block the muscarinic effects." },
+            { "label": "Why glycopyrrolate rather than atropine", "value": "Glycopyrrolate is quaternary and does not cross the blood–brain barrier, so it avoids central antimuscarinic delirium in the elderly." },
+            { "label": "Neostigmine will not reverse a deep block", "value": "It has a ceiling — once acetylcholinesterase is fully inhibited, more drug adds nothing. **Sugammadex** is required for deep rocuronium or vecuronium blockade." },
+            { "label": "Physostigmine's niche", "value": "Central **antimuscarinic** (anticholinergic) toxidrome — it crosses the BBB where neostigmine cannot." },
+            { "label": "Ageing", "value": "Organophosphate-bound enzyme undergoes irreversible 'ageing' over hours. Pralidoxime only works **before** ageing occurs, which is why it must be given early." }
+          ],
+          "warning": "Giving neostigmine before any spontaneous recovery has appeared can deepen and prolong the block. Wait for at least one twitch on train-of-four before reversing.",
+          "tags": ["disc:pharmacology", "sys:autonomic", "anaesthesia", "high-yield"],
+          "links": ["cholinergic-agonists", "organophosphate-poisoning", "blood-brain-barrier"]
+        },
+        {
+          "id": "organophosphate-poisoning",
+          "title": "Organophosphate poisoning",
+          "subtitle": "irreversible anticholinesterase",
+          "aka": ["organophosphate", "OP poisoning", "nerve agent", "pralidoxime", "intermediate syndrome", "sarin", "malathion", "atropinisation"],
+          "status": { "label": "EMERGENCY", "tone": "red" },
+          "summary": "Atropine to dry the secretions, pralidoxime to regenerate the enzyme, and early.",
+          "flowLabel": "Tap a step",
+          "flow": [
+            { "step": "1", "title": "Recognise", "tone": "red", "detail": "Muscarinic excess — **DUMBBELLS**. Plus nicotinic features: fasciculation, weakness, then paralysis. Plus CNS: agitation, seizures, coma. A garlic or solvent odour may be present." },
+            { "step": "2", "title": "Decontaminate and protect yourself", "tone": "amber", "detail": "Remove clothing, wash the skin. Staff need gloves and gowns — **secondary contamination of resuscitation teams is well described**." },
+            { "step": "3", "title": "Atropine", "tone": "green",
+              "detail": "Give and **double the dose every 5 minutes** until secretions dry. Very large cumulative doses may be needed — tens of milligrams is not unusual.",
+              "children": [
+                { "step": "3a", "title": "The endpoint is the chest, not the pupil", "detail": "Titrate to **clear lung fields and a dry axilla**. Do not titrate to pupil size or heart rate — patients die of bronchorrhoea and bronchospasm, not of miosis." }
+              ] },
+            { "step": "4", "title": "Pralidoxime", "tone": "blue", "detail": "An oxime that reactivates acetylcholinesterase, addressing the **nicotinic** features that atropine cannot. Must be given before the enzyme–organophosphate complex 'ages' and becomes permanent." },
+            { "step": "5", "title": "Benzodiazepine for seizures", "tone": "violet", "detail": "Diazepam or midazolam. Phenytoin is ineffective for organophosphate-induced seizures." },
+            { "step": "6", "title": "Anticipate the intermediate syndrome", "tone": "amber", "detail": "Proximal and respiratory muscle weakness appearing 24–96 hours after apparent recovery. Watch for respiratory failure after the acute phase settles." }
+          ],
+          "warning": "Suxamethonium is metabolised by plasma cholinesterase, which organophosphates also inhibit. Neuromuscular blockade after suxamethonium in these patients can last hours rather than minutes.",
+          "tags": ["disc:pharmacology", "sys:autonomic", "toxicology", "high-yield"],
+          "links": ["muscarinic-actions", "anticholinesterases"]
+        },
+        {
+          "id": "mushroom-poisoning",
+          "title": "Mushroom poisoning",
+          "subtitle": "onset time separates the syndromes",
+          "aka": ["amanita", "muscarine", "amatoxin", "mushroom poisoning"],
+          "status": { "label": "TOXICOLOGY", "tone": "red" },
+          "summary": "Early symptoms are usually benign; late onset suggests amatoxin and liver failure.",
+          "table": {
+            "cols": ["Onset", "Genus", "Toxin", "Features", "Treatment"],
+            "rows": [
+              ["Under 2 h", "Inocybe, Clitocybe", "Muscarine", "Muscarinic excess — salivation, vomiting, bradycardia, bronchospasm", "**Atropine**, titrated to secretions"],
+              ["Under 2 h", "Amanita muscaria, Psilocybe", "Muscimol, ibotenic acid, psilocybin", "Central — hallucinations, agitation, ataxia", "Supportive; benzodiazepine for agitation. **Atropine is contraindicated**"],
+              ["6–24 h", "**Amanita phalloides**", "Amatoxin", "Delayed severe gastroenteritis, then a deceptive quiescent phase, then fulminant hepatic and renal failure", "Supportive, IV **silibinin**, N-acetylcysteine, early transplant referral"]
+            ]
+          },
+          "facts": [
+            { "label": "The single most useful discriminator", "value": "**Time to onset.** Symptoms within two hours usually mean a benign syndrome. Onset after six hours suggests amatoxin and carries a mortality of 10–30%." },
+            { "label": "The deceptive phase", "value": "Amatoxin gastroenteritis settles at 24–36 hours and the patient appears to improve. Hepatic failure declares itself at 48–96 hours. Do not discharge on the strength of clinical improvement." },
+            { "label": "Why atropine is wrong for Amanita muscaria", "value": "Despite the name, it contains almost no muscarine. Its toxins are antimuscarinic and GABAergic, so atropine worsens the delirium." }
+          ],
+          "warning": "The source poster recommends **thioctic acid** (alpha-lipoic acid) for Amanita phalloides. That is an obsolete therapy with no supporting evidence and it has been abandoned. Current management is aggressive supportive care, IV silibinin where available, N-acetylcysteine, and early referral to a liver transplant centre.",
+          "tags": ["disc:pharmacology", "sys:autonomic", "toxicology", "source-corrected"],
+          "links": ["muscarinic-actions", "cholinergic-agonists"]
+        }
+      ]
+    },
+    {
+      "title": "Adrenergic system",
+      "entries": [
+        {
+          "id": "adrenergic-receptors",
+          "title": "Adrenoceptors",
+          "subtitle": "α₁ α₂ β₁ β₂ β₃",
+          "aka": ["adrenoceptor", "alpha receptor", "beta receptor", "adrenergic receptors"],
+          "status": { "label": "HIGH YIELD", "tone": "violet" },
+          "summary": "All are GPCRs. α₁ constricts, β₁ drives the heart, β₂ dilates and relaxes.",
+          "table": {
+            "cols": ["Receptor", "Second messenger", "Main tissue", "Effect"],
+            "rows": [
+              ["α₁", "↑ IP₃ / DAG → ↑ Ca²⁺", "Vascular smooth muscle, bladder neck, pupil", "Vasoconstriction, ↑ SVR, mydriasis, urinary retention"],
+              ["α₂", "↓ cAMP", "Presynaptic nerve terminal, CNS vasomotor centre", "↓ noradrenaline release, ↓ central sympathetic outflow, sedation"],
+              ["β₁", "↑ cAMP", "Heart, juxtaglomerular cells", "↑ rate, ↑ contractility, ↑ conduction, ↑ renin"],
+              ["β₂", "↑ cAMP", "Bronchi, skeletal muscle vessels, uterus, liver", "Bronchodilation, vasodilation, tocolysis, glycogenolysis, **↓ serum K⁺**"],
+              ["β₃", "↑ cAMP", "Adipose tissue, detrusor", "Lipolysis, bladder relaxation"]
+            ]
+          },
+          "facts": [
+            { "label": "Why salbutamol lowers potassium", "value": "β₂ stimulation drives potassium **into cells** via Na⁺/K⁺-ATPase. This is the basis of nebulised salbutamol as a treatment for hyperkalaemia — and of the hypokalaemia seen after heavy asthma treatment." },
+            { "label": "Why β₂ agonists cause tremor", "value": "β₂ receptors on skeletal muscle. Dose-related and the commonest reason patients stop the drug." },
+            { "label": "The α₂ paradox", "value": "α₂ is mostly **presynaptic and inhibitory**, so an α₂ agonist such as clonidine lowers blood pressure despite being a sympathomimetic." },
+            { "label": "Receptor family", "value": "All adrenoceptors are **G protein-coupled**, so the response takes seconds, not milliseconds." }
+          ],
+          "tags": ["disc:pharmacology", "sys:autonomic", "high-yield"],
+          "links": ["adrenaline", "noradrenaline", "receptor-families", "beta-blockers"]
+        },
+        {
+          "id": "adrenaline",
+          "title": "Adrenaline",
+          "subtitle": "epinephrine · α and β agonist",
+          "aka": ["epinephrine", "adrenaline"],
+          "status": { "label": "DRUG", "tone": "red" },
+          "summary": "Non-selective α and β agonist. First-line and only first-line drug in anaphylaxis.",
+          "facts": [
+            { "label": "Receptors", "value": "α₁, α₂, β₁, β₂ — non-selective, with **β effects dominant at low dose** and α at high dose." },
+            { "label": "Why it works in anaphylaxis", "value": "α₁ reverses vasodilation and mucosal oedema; β₁ supports cardiac output; β₂ bronchodilates **and** stabilises mast cells, reducing further mediator release. No other single drug does all four." },
+            { "label": "Route in anaphylaxis", "value": "**Intramuscular, anterolateral thigh.** Subcutaneous absorption is too slow and unreliable in a shocked patient." },
+            { "label": "Adult IM dose in anaphylaxis", "value": "0.5 mg (0.5 mL of 1:1000), repeated every 5 minutes as needed." },
+            { "label": "Cardiac arrest dose", "value": "1 mg IV of 1:10 000 every 3–5 minutes." },
+            { "label": "Effect on blood pressure", "value": "Systolic rises, diastolic often **falls** because of β₂-mediated vasodilation in skeletal muscle. Mean arterial pressure changes little at low dose." },
+            { "label": "Metabolic effects", "value": "Hyperglycaemia via glycogenolysis and gluconeogenesis, and hypokalaemia via β₂." }
+          ],
+          "warning": "Confusing the 1:1000 and 1:10 000 concentrations is one of the most frequently reported serious medication errors in hospital practice. 1:1000 is 1 mg/mL and is the intramuscular preparation; 1:10 000 is 0.1 mg/mL and is the intravenous one.",
+          "tags": ["disc:pharmacology", "sys:autonomic", "sys:cardiovascular", "emergency", "high-yield"],
+          "links": ["adrenergic-receptors", "noradrenaline", "receptor-families"]
+        },
+        {
+          "id": "noradrenaline",
+          "title": "Noradrenaline",
+          "subtitle": "norepinephrine · predominantly α",
+          "aka": ["norepinephrine", "noradrenaline", "levophed"],
+          "status": { "label": "DRUG", "tone": "red" },
+          "summary": "Mainly α₁ with some β₁; the vasopressor of choice in septic shock.",
+          "facts": [
+            { "label": "Receptors", "value": "α₁ and α₂ strongly, β₁ modestly, **negligible β₂**. That last point is the whole difference from adrenaline." },
+            { "label": "Haemodynamic effect", "value": "Marked vasoconstriction raising **both** systolic and diastolic pressure. Cardiac output rises only slightly." },
+            { "label": "Reflex bradycardia", "value": "The rise in mean arterial pressure triggers a baroreceptor reflex that can slow the heart despite direct β₁ stimulation." },
+            { "label": "Clinical role", "value": "First-line vasopressor in **septic shock** and most vasodilatory shock states." },
+            { "label": "Adverse effects", "value": "Digital and mesenteric ischaemia at high dose; reflex bradycardia; tissue necrosis on extravasation." }
+          ],
+          "warning": "Extravasation causes full-thickness skin necrosis. Treat with local infiltration of **phentolamine**, an α-blocker, into the affected area. Central administration is preferred but peripheral use through a well-sited large cannula is acceptable short-term while central access is obtained.",
+          "tags": ["disc:pharmacology", "sys:autonomic", "sys:cardiovascular", "emergency", "high-yield"],
+          "links": ["adrenaline", "adrenergic-receptors", "dopamine"]
+        },
+        {
+          "id": "dopamine",
+          "title": "Dopamine",
+          "subtitle": "dose-dependent receptor selectivity",
+          "aka": ["dopamine", "renal dose dopamine"],
+          "status": { "label": "DRUG", "tone": "amber" },
+          "summary": "Receptor selectivity shifts with dose — and 'renal dose' dopamine does not work.",
+          "table": {
+            "cols": ["Dose (µg/kg/min)", "Receptor", "Effect"],
+            "rows": [
+              ["1–2 (low)", "D₁", "Renal, mesenteric and coronary vasodilation; ↑ renal blood flow and urine output"],
+              ["2–10 (moderate)", "β₁", "↑ heart rate, ↑ contractility, ↑ cardiac output"],
+              ["Above 10 (high)", "α₁", "Vasoconstriction, ↑ SVR, ↑ afterload — behaves like noradrenaline"]
+            ]
+          },
+          "facts": [
+            { "label": "Why the dose bands are unreliable", "value": "The ranges overlap substantially between individuals. A dose intended to be 'renal' frequently produces α effects in one patient and none in another." },
+            { "label": "Adverse effects", "value": "Tachyarrhythmia — more than with noradrenaline — nausea and vomiting, and tissue necrosis on extravasation." },
+            { "label": "Monitoring", "value": "Blood pressure, heart rate, ECG and urine output." }
+          ],
+          "warning": "The source poster lists **low-dose dopamine for prevention of acute kidney injury**. This is obsolete. The ANZICS trial (Bellomo et al, Lancet 2000) and subsequent meta-analyses found no benefit on renal outcome or mortality, and dopamine causes more arrhythmia than noradrenaline. 'Renal dose' dopamine should not be used.",
+          "tags": ["disc:pharmacology", "sys:autonomic", "sys:cardiovascular", "source-corrected"],
+          "links": ["noradrenaline", "adrenaline", "adrenergic-receptors"]
+        }
+      ]
+    }
+  ]
+}

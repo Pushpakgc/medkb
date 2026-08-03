@@ -1,0 +1,633 @@
+{
+  "id": "pharm-general",
+  "title": "Pharmacology · General principles",
+  "blurb": "Pharmacokinetics, pharmacodynamics and adverse reactions.",
+  "tone": "violet",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Foundations",
+      "entries": [
+        {
+          "id": "pharmacology-scope",
+          "title": "Pharmacology",
+          "subtitle": "scope · branches · definitions",
+          "aka": ["what is pharmacology", "branches of pharmacology"],
+          "status": { "label": "CONCEPT", "tone": "violet" },
+          "summary": "Two halves — what the drug does to the body, and the body to the drug.",
+          "facts": [
+            { "label": "Pharmacodynamics", "value": "What the **drug does to the body** — mechanism, receptors, therapeutic and adverse effects. Salbutamol causing bronchodilation." },
+            { "label": "Pharmacokinetics", "value": "What the **body does to the drug** — absorption, distribution, metabolism, excretion (ADME). Paracetamol being metabolised by the liver." },
+            { "label": "Pharmacotherapeutics", "value": "Use of drugs to prevent and treat disease." },
+            { "label": "Clinical pharmacology", "value": "Study of drugs in humans — trials, rational use, drug safety." },
+            { "label": "Toxicology", "value": "Harmful effects of drugs and poisons. Paracetamol overdose causing hepatic necrosis." },
+            { "label": "Definition of a drug", "value": "Any substance used for diagnosis, prevention, treatment or cure of disease, or to modify physiological function." }
+          ],
+          "body": "Pharmacodynamics plus pharmacokinetics is the whole of pharmacology. Every drug question in an exam is one or the other, and knowing which you are being asked usually tells you the answer.",
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["adme-overview", "receptor-families"]
+        },
+        {
+          "id": "drug-sources",
+          "title": "Sources of drugs",
+          "subtitle": "natural · synthetic · semi-synthetic · biotechnology",
+          "aka": ["drug origin", "where drugs come from"],
+          "status": { "label": "CONCEPT", "tone": "violet" },
+          "summary": "Four sources; semi-synthetic means a natural drug chemically modified.",
+          "itemsLabel": "Sources with worked examples",
+          "items": [
+            { "name": "Plant", "detail": "Morphine from opium poppy; atropine from belladonna; digoxin from foxglove", "noIndex": true },
+            { "name": "Animal", "detail": "Heparin from porcine mucosa; insulin historically bovine and porcine", "noIndex": true },
+            { "name": "Mineral", "detail": "Iron salts; magnesium sulfate", "noIndex": true },
+            { "name": "Microbial", "detail": "Penicillin from Penicillium; streptomycin from Streptomyces", "noIndex": true },
+            { "name": "Synthetic", "detail": "Made entirely in the laboratory — paracetamol, diazepam", "noIndex": true },
+            { "name": "Semi-synthetic", "detail": "A natural molecule chemically modified — ampicillin and amoxicillin from penicillin", "noIndex": true },
+            { "name": "Biotechnology", "detail": "Recombinant insulin; monoclonal antibodies", "noIndex": true }
+          ],
+          "tags": ["disc:pharmacology", "sys:general"],
+          "links": ["pharmacology-scope"]
+        },
+        {
+          "id": "drug-classification",
+          "title": "Classifying drugs",
+          "subtitle": "five axes",
+          "aka": ["drug classification"],
+          "status": { "label": "CONCEPT", "tone": "violet" },
+          "summary": "Five axes — action, use, structure, source, mechanism. Colour is not one of them.",
+          "table": {
+            "cols": ["Axis", "Basis", "Example"],
+            "rows": [
+              ["Pharmacological action", "Primary effect produced", "Analgesics, diuretics, antihypertensives"],
+              ["Therapeutic use", "Condition treated or prevented", "Antipyretics, antidiabetics, antimalarials"],
+              ["Chemical structure", "Molecular skeleton", "Steroids, benzodiazepines, sulfonamides"],
+              ["Source", "Origin of the molecule", "Natural, synthetic, semi-synthetic"],
+              ["Mechanism of action", "Molecular target", "Beta-blockers, calcium channel blockers, ACE inhibitors"]
+            ]
+          },
+          "body": "Modern classification increasingly favours mechanism, because it predicts both the therapeutic effect and the adverse effect profile from the same fact.",
+          "tags": ["disc:pharmacology", "sys:general"],
+          "links": ["drug-sources"]
+        }
+      ]
+    },
+    {
+      "title": "Pharmacokinetics — absorption",
+      "entries": [
+        {
+          "id": "adme-overview",
+          "title": "ADME",
+          "subtitle": "absorption · distribution · metabolism · excretion",
+          "aka": ["pharmacokinetics", "adme", "fate of a drug"],
+          "status": { "label": "CONCEPT", "tone": "blue" },
+          "summary": "The four processes that set how much drug reaches the target, and for how long.",
+          "flowLabel": "Tap a step",
+          "flow": [
+            { "step": "A", "title": "Absorption", "tone": "blue", "detail": "Movement from the site of administration into the bloodstream. Bypassed entirely by the IV route." },
+            { "step": "D", "title": "Distribution", "tone": "teal", "detail": "Reversible transfer between body-fluid compartments. Determines volume of distribution and whether the drug reaches brain, fetus or CSF." },
+            { "step": "M", "title": "Metabolism", "tone": "amber", "detail": "Chemical conversion, mostly hepatic, to more polar metabolites that can be excreted. Phase I then Phase II." },
+            { "step": "E", "title": "Excretion", "tone": "green", "detail": "Removal of drug and metabolites — renal is dominant, then biliary, lung, sweat, saliva, breast milk." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["bioavailability", "drug-distribution", "drug-metabolism", "drug-excretion"]
+        },
+        {
+          "id": "routes-of-administration",
+          "title": "Routes of administration",
+          "subtitle": "enteral · parenteral · topical · inhalational",
+          "aka": ["route of administration", "how drugs are given"],
+          "status": { "label": "CONCEPT", "tone": "blue" },
+          "summary": "Choice of route is mostly a trade-off between speed of onset and safety.",
+          "table": {
+            "cols": ["Route", "Onset", "First-pass?", "Typical use"],
+            "rows": [
+              ["Intravenous", "Immediate", "Bypassed", "Emergency, 100% bioavailability, irreversible once given"],
+              ["Intramuscular", "Fast", "Bypassed", "Faster than SC; avoid if anticoagulated"],
+              ["Subcutaneous", "Slow, sustained", "Bypassed", "Insulin, heparin; not for large volumes"],
+              ["Intradermal", "Very slow", "Bypassed", "Tuberculin test, BCG; smallest volume of all routes"],
+              ["Oral", "Slow", "**Yes**", "Most common, most convenient, least reliable absorption"],
+              ["Sublingual", "Rapid", "Bypassed", "GTN — potent drugs in small doses only"],
+              ["Rectal", "Variable", "Partly bypassed", "Vomiting or unconscious patient; absorption unpredictable"],
+              ["Transdermal", "Slow, prolonged", "Bypassed", "Fentanyl, nicotine, hyoscine patches"],
+              ["Inhalational", "Rapid", "Bypassed", "Volatile anaesthetics, salbutamol; huge absorptive surface"]
+            ]
+          },
+          "facts": [
+            { "label": "Selection depends on", "value": "Nature of the drug, site of action, urgency, dose required, age and condition of patient, compliance." },
+            { "label": "Route with 100% bioavailability", "value": "Intravenous, by definition — no absorption step to lose drug at." },
+            { "label": "Smallest administered volume", "value": "Intradermal." },
+            { "label": "Route with most variable absorption", "value": "Oral — gastric emptying, food, pH, first-pass and transporters all interfere." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["first-pass-metabolism", "bioavailability"]
+        },
+        {
+          "id": "first-pass-metabolism",
+          "title": "First-pass metabolism",
+          "subtitle": "presystemic elimination",
+          "aka": ["first pass effect", "presystemic metabolism"],
+          "status": { "label": "CONCEPT", "tone": "amber" },
+          "summary": "Drug absorbed from gut is metabolised by liver before reaching the systemic circulation.",
+          "facts": [
+            { "label": "Anatomical basis", "value": "Venous drainage of the stomach and intestine goes to the **portal vein**, so orally absorbed drug traverses the liver before the systemic circulation." },
+            { "label": "Routes that avoid it", "value": "Sublingual, buccal, transdermal, inhalational, and all parenteral routes." },
+            { "label": "Route that partly avoids it", "value": "Rectal — the lower rectum drains to the inferior rectal veins and thence to the IVC, but the upper rectum drains to the portal system." },
+            { "label": "Why GTN is sublingual", "value": "Near-complete first-pass extraction makes oral GTN useless for acute angina." },
+            { "label": "Clinical consequence", "value": "Oral dose of a high-extraction drug is far larger than the IV dose — morphine, propranolol, GTN, lignocaine." }
+          ],
+          "warning": "Lignocaine is never given orally for arrhythmia because first-pass metabolism is near-total and the metabolites are cardiotoxic and convulsant.",
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["routes-of-administration", "bioavailability", "cyp450"]
+        },
+        {
+          "id": "bioavailability",
+          "title": "Bioavailability",
+          "subtitle": "F · fraction reaching the systemic circulation",
+          "aka": ["bioavailability", "bioequivalence", "F value"],
+          "status": { "label": "CONCEPT", "tone": "blue" },
+          "summary": "Fraction of an administered dose that reaches the circulation unchanged.",
+          "facts": [
+            { "label": "Definition", "value": "The **rate and extent** to which unchanged drug reaches the systemic circulation from a given dose." },
+            { "label": "Bioavailability of the IV route", "value": "100% (F = 1) by definition." },
+            { "label": "Two things that reduce F", "value": "Incomplete absorption from the gut, and first-pass metabolism in gut wall and liver." },
+            { "label": "Bioequivalence", "value": "Two formulations of the same drug producing the same rate and extent of absorption — the basis of generic substitution." },
+            { "label": "Drugs too polar to absorb orally", "value": "Gentamicin and the other aminoglycosides — given parenterally for systemic effect." },
+            { "label": "Drugs destroyed in the gut", "value": "Insulin and other peptides are degraded by gastric acid and proteases, so must be injected." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["first-pass-metabolism", "absorption-factors", "routes-of-administration"]
+        },
+        {
+          "id": "absorption-factors",
+          "title": "Factors affecting absorption",
+          "subtitle": "formulation · solubility · surface area",
+          "aka": ["drug absorption", "factors influencing absorption"],
+          "status": { "label": "CONCEPT", "tone": "blue" },
+          "summary": "Smaller particles, faster dissolution and lipid solubility all increase absorption.",
+          "facts": [
+            { "label": "Physical state", "value": "Liquid formulations are absorbed faster than solid ones — no disintegration or dissolution step." },
+            { "label": "Lipid solubility and ionisation", "value": "Lipid-soluble, un-ionised drug crosses membranes most readily." },
+            { "label": "Particle size", "value": "Smaller particles give greater surface area and faster dissolution — hence microfine aspirin, digoxin, griseofulvin." },
+            { "label": "Disintegration time", "value": "Time for the tablet to break into particles. Shorter is faster." },
+            { "label": "Dissolution time", "value": "Time for particles to enter solution. Usually the rate-limiting step for a solid oral dose." },
+            { "label": "Excipients", "value": "Inert fillers and binders can interfere — calcium binds tetracyclines and markedly reduces their absorption." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general"],
+          "links": ["bioavailability", "ph-partition"]
+        },
+        {
+          "id": "ph-partition",
+          "title": "pH partition and ion trapping",
+          "subtitle": "weak acids and bases across membranes",
+          "aka": ["ion trapping", "ionisation and absorption", "pH partition hypothesis"],
+          "status": { "label": "HIGH YIELD", "tone": "amber" },
+          "summary": "Un-ionised crosses membranes; ionised is trapped. Acids un-ionise in acid, bases in alkali.",
+          "facts": [
+            { "label": "The rule for a weak acid", "value": "Un-ionised — and therefore best absorbed — in an **acidic** medium. Aspirin and the barbiturates are un-ionised in the stomach." },
+            { "label": "The rule for a weak base", "value": "Un-ionised — and therefore best absorbed — in an **alkaline** medium. Morphine and amphetamine are un-ionised in the small intestine." },
+            { "label": "Ion trapping", "value": "Once a molecule ionises it cannot cross back, so it accumulates on the side of the membrane where it is charged." },
+            { "label": "Why alkalinising urine helps in salicylate overdose", "value": "Alkaline urine ionises the weak acid aspirin, trapping it in the tubular lumen and preventing reabsorption." },
+            { "label": "The practical caveat", "value": "Despite the rule, most oral drug — acid or base — is absorbed in the **small intestine**, because its surface area dwarfs the stomach's." }
+          ],
+          "warning": "The source poster states the opposite rule — that weak acids are better absorbed in alkaline pH and weak bases in acidic pH. That is wrong, and it contradicts the diagram printed beside it on the same poster. The version above is correct.",
+          "tags": ["disc:pharmacology", "sys:general", "high-yield", "source-corrected"],
+          "links": ["absorption-factors", "urinary-ph-trapping", "bioavailability"]
+        }
+      ]
+    },
+    {
+      "title": "Pharmacokinetics — distribution",
+      "entries": [
+        {
+          "id": "body-fluid-compartments",
+          "title": "Body fluid compartments",
+          "subtitle": "70 kg adult · 42 L total body water",
+          "aka": ["total body water", "ECF", "ICF", "fluid compartments"],
+          "status": { "label": "PHYSIOLOGY", "tone": "teal" },
+          "summary": "42 L total: 28 L intracellular, 14 L extracellular, of which 3 L is plasma.",
+          "layersLabel": "Tap a compartment — outermost to innermost",
+          "layers": [
+            { "name": "Total body water — 42 L", "tone": "blue", "detail": "Approximately **60% of body weight** in a 70 kg adult male. Lower in women and the elderly, higher in neonates." },
+            { "name": "Extracellular fluid — 14 L", "tone": "teal", "detail": "One third of total body water. **ECF = plasma + interstitial + transcellular.** A drug distributing to roughly 14 L, such as gentamicin, is confined to the ECF." },
+            { "name": "Interstitial fluid — 10.5 L", "tone": "green", "detail": "The largest part of the ECF. Expands in oedema, sepsis and after large-volume resuscitation, which raises the volume of distribution of water-soluble drugs." },
+            { "name": "Plasma — 3 L", "tone": "red", "detail": "The vascular compartment. A drug with a volume of distribution of 3–5 L is essentially confined to plasma — **heparin and warfarin**, both highly protein-bound." },
+            { "name": "Transcellular fluid — 0.5 L", "tone": "amber", "detail": "CSF, synovial, pleural, peritoneal, pericardial and ocular fluid. Small in volume but pharmacologically important — it is where you need the drug in meningitis or peritonitis." },
+            { "name": "Intracellular fluid — 28 L", "tone": "violet", "detail": "Two thirds of total body water. Only lipid-soluble, un-ionised drugs enter it freely. Ethanol distributes through the whole 42 L." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "physiology"],
+          "links": ["volume-of-distribution", "drug-distribution"]
+        },
+        {
+          "id": "drug-distribution",
+          "title": "Drug distribution",
+          "subtitle": "redistribution · tissue reservoirs",
+          "aka": ["distribution", "redistribution"],
+          "status": { "label": "CONCEPT", "tone": "teal" },
+          "summary": "Reversible transfer between compartments; redistribution can terminate a drug's effect.",
+          "facts": [
+            { "label": "Redistribution", "value": "Movement of drug from a highly perfused organ to a less perfused one. It terminates the effect **without any drug being eliminated**." },
+            { "label": "The classic example", "value": "**Thiopentone.** High cerebral blood flow gives rapid onset of anaesthesia; redistribution to muscle and fat within minutes ends it. The drug is still in the body." },
+            { "label": "Why repeat thiopentone doses are dangerous", "value": "Once fat is saturated, redistribution can no longer terminate the effect, so duration becomes dependent on slow hepatic metabolism and the patient stays asleep." },
+            { "label": "Tissue reservoirs", "value": "Tetracyclines in bone and teeth; chloroquine in liver and retina; digoxin in cardiac and skeletal muscle; thiopentone and organochlorines in adipose tissue." },
+            { "label": "Consequence of tissue storage", "value": "Prolonged toxicity with chronic use — retinopathy with chloroquine, permanent tooth staining with tetracycline in children." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["volume-of-distribution", "body-fluid-compartments", "plasma-protein-binding"]
+        },
+        {
+          "id": "volume-of-distribution",
+          "title": "Volume of distribution",
+          "subtitle": "Vd · apparent volume",
+          "aka": ["Vd", "apparent volume of distribution"],
+          "status": { "label": "CALCULATOR", "tone": "blue" },
+          "summary": "Apparent volume needed to contain the dose at the measured plasma concentration.",
+          "facts": [
+            { "label": "Definition", "value": "The hypothetical volume of fluid into which a drug appears to distribute, if it were present throughout at the plasma concentration." },
+            { "label": "Formula", "value": "Vd = total amount of drug in the body ÷ plasma concentration. Expressed in litres." },
+            { "label": "Why 'apparent'", "value": "It is not a real anatomical volume. A Vd of 500 L in a 70 kg person simply means the drug has left the plasma for the tissues." },
+            { "label": "Low Vd (3–5 L)", "value": "Drug confined to plasma — heparin, warfarin. Usually high molecular weight or extensively protein-bound." },
+            { "label": "Vd around 14 L", "value": "Distributed through the extracellular fluid — gentamicin, streptomycin." },
+            { "label": "Vd around 42 L", "value": "Distributed through total body water — ethanol." },
+            { "label": "Very high Vd (>42 L)", "value": "Sequestered in tissue or fat — digoxin (~500 L), chloroquine, amiodarone." },
+            { "label": "Why Vd matters in overdose", "value": "A high Vd means little drug is in the plasma, so **haemodialysis will not remove it**. Dialysis is only useful for low-Vd drugs." }
+          ],
+          "calc": {
+            "label": "Calculate apparent volume of distribution",
+            "formula": "dose / conc",
+            "unit": "L",
+            "decimals": 1,
+            "inputs": [
+              { "id": "dose", "label": "Amount of drug in body", "type": "number", "unit": "mg", "placeholder": "e.g. 500" },
+              { "id": "conc", "label": "Plasma concentration", "type": "number", "unit": "mg/L", "placeholder": "e.g. 10" }
+            ],
+            "bands": [
+              { "max": 6, "label": "Confined to plasma — dialysable", "tone": "green" },
+              { "max": 20, "label": "Extracellular fluid", "tone": "blue" },
+              { "max": 50, "label": "Total body water", "tone": "teal" },
+              { "label": "Tissue-sequestered — **not** removed by dialysis", "tone": "amber" }
+            ],
+            "note": "Vd = amount in body ÷ plasma concentration. Units must match: mg with mg/L, or µg with µg/L. Bands are for a 70 kg adult."
+          },
+          "tags": ["disc:pharmacology", "sys:general", "high-yield", "calculator"],
+          "links": ["body-fluid-compartments", "drug-distribution", "plasma-protein-binding"]
+        },
+        {
+          "id": "plasma-protein-binding",
+          "title": "Plasma protein binding",
+          "subtitle": "albumin · α₁-acid glycoprotein",
+          "aka": ["protein binding", "free drug", "displacement interaction"],
+          "status": { "label": "HIGH YIELD", "tone": "amber" },
+          "summary": "Only free drug is active. Bound drug is a reservoir that prolongs action.",
+          "facts": [
+            { "label": "What binds what", "value": "**Albumin** binds acidic drugs (warfarin, phenytoin, aspirin). **α₁-acid glycoprotein** binds basic drugs (lignocaine, propranolol)." },
+            { "label": "Which fraction is active", "value": "Only the **free (unbound)** fraction. It alone crosses membranes, reaches receptors, is metabolised and is excreted." },
+            { "label": "Effect of high protein binding", "value": "Low Vd, prolonged duration of action, poor removal by haemodialysis." },
+            { "label": "Displacement interaction", "value": "A second highly bound drug displaces the first, transiently raising free concentration. **Sulfonamides or aspirin displacing warfarin** raises free warfarin and INR." },
+            { "label": "Why displacement is often clinically silent", "value": "The extra free drug is usually cleared faster too, so steady state is restored. Displacement matters most for drugs with a narrow therapeutic index and low clearance." },
+            { "label": "Effect of hypoalbuminaemia", "value": "Less binding capacity, higher free fraction. Relevant in liver disease, nephrotic syndrome and the acutely unwell surgical patient — total phenytoin levels mislead." }
+          ],
+          "warning": "In hypoalbuminaemia a **total** phenytoin level looks reassuring while the free level is toxic. Measure free phenytoin, or correct the total, in critically ill or malnourished patients.",
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["volume-of-distribution", "drug-interactions"]
+        },
+        {
+          "id": "blood-brain-barrier",
+          "title": "Blood–brain barrier",
+          "subtitle": "what crosses and what does not",
+          "aka": ["BBB", "blood brain barrier"],
+          "status": { "label": "CONCEPT", "tone": "teal" },
+          "summary": "Tight junctions; only lipid-soluble un-ionised drug crosses. Inflammation opens it.",
+          "table": {
+            "cols": ["Crosses", "Does not cross", "Why"],
+            "rows": [
+              ["Diazepam, midazolam", "—", "Highly lipid-soluble"],
+              ["Volatile anaesthetics, thiopentone", "—", "Lipid-soluble, un-ionised"],
+              ["Amphetamine", "Dopamine", "Amphetamine is lipophilic; dopamine is polar — hence levodopa as the prodrug"],
+              ["Levodopa", "Dopamine", "Levodopa uses the **L-amino acid transporter**"],
+              ["Chloramphenicol", "Aminoglycosides", "Aminoglycosides are highly polar cations"],
+              ["Physostigmine", "Neostigmine", "Physostigmine is a tertiary amine; neostigmine is a quaternary ammonium and stays out"]
+            ]
+          },
+          "facts": [
+            { "label": "Structural basis", "value": "Continuous capillary endothelium with **tight junctions**, no fenestrations, wrapped in astrocyte foot processes." },
+            { "label": "Effect of meningitis", "value": "Inflammation increases permeability, which is why **benzylpenicillin** reaches therapeutic CSF concentrations in meningitis but not in a healthy brain." },
+            { "label": "Circumventricular organs", "value": "Areas that lack a barrier — the **chemoreceptor trigger zone** is one, which is why peripherally-acting dopamine antagonists such as domperidone still cause antiemesis." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["drug-distribution", "anticholinesterases"]
+        },
+        {
+          "id": "placental-transfer",
+          "title": "Placental transfer",
+          "subtitle": "drugs in pregnancy",
+          "aka": ["placental barrier", "drugs crossing placenta"],
+          "status": { "label": "CONCEPT", "tone": "teal" },
+          "summary": "A poor barrier — assume a drug crosses unless it is large or charged.",
+          "facts": [
+            { "label": "What crosses readily", "value": "Lipid-soluble, un-ionised, low molecular weight, poorly protein-bound drugs — alcohol, diazepam, opioids, sulfonamides, thalidomide, warfarin." },
+            { "label": "What does not cross", "value": "**Heparin** (large, highly polar), **insulin** (large peptide), and non-depolarising muscle relaxants such as d-tubocurarine and rocuronium (quaternary, charged)." },
+            { "label": "Anticoagulation in pregnancy", "value": "Heparin does not cross, so it is the anticoagulant of choice. Warfarin does cross and is teratogenic in the first trimester and causes fetal haemorrhage later." },
+            { "label": "Practical rule", "value": "Treat the placenta as permeable. The question is not whether the drug reaches the fetus but whether the exposure matters." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["blood-brain-barrier", "drug-distribution"]
+        }
+      ]
+    },
+    {
+      "title": "Pharmacokinetics — metabolism and excretion",
+      "entries": [
+        {
+          "id": "drug-metabolism",
+          "title": "Drug metabolism",
+          "subtitle": "Phase I and Phase II",
+          "aka": ["biotransformation", "phase 1", "phase 2", "drug metabolism"],
+          "status": { "label": "CONCEPT", "tone": "amber" },
+          "summary": "Convert lipid-soluble drug into polar metabolite that the kidney can excrete.",
+          "flowLabel": "Tap a phase",
+          "flow": [
+            { "step": "I", "title": "Phase I — functionalisation", "tone": "amber",
+              "detail": "**Oxidation, reduction, hydrolysis.** Introduces or unmasks a polar group. Mostly CYP450 in hepatic smooth endoplasmic reticulum. The product may be active, inactive or toxic.",
+              "children": [
+                { "step": "1a", "title": "May activate a prodrug", "detail": "Codeine to morphine by CYP2D6; enalapril to enalaprilat." },
+                { "step": "1b", "title": "May create a toxic metabolite", "detail": "Paracetamol to **NAPQI** by CYP2E1 — the basis of paracetamol hepatotoxicity and of N-acetylcysteine as antidote." }
+              ] },
+            { "step": "II", "title": "Phase II — conjugation", "tone": "green",
+              "detail": "**Glucuronidation, sulfation, acetylation, glutathione conjugation, methylation.** Attaches a large polar molecule. Almost always inactivating, and almost always increases water solubility.",
+              "children": [
+                { "step": "2a", "title": "The exception that is still active", "detail": "**Morphine-6-glucuronide** is a more potent analgesic than morphine and accumulates in renal failure." }
+              ] },
+            { "step": "→", "title": "Excretion", "tone": "blue", "detail": "Polar metabolites are excreted in urine or bile. Phase II is not obligatory — some drugs go straight to excretion after Phase I, and some undergo Phase II alone." }
+          ],
+          "facts": [
+            { "label": "Purpose", "value": "Make a lipid-soluble drug water-soluble so the kidney can excrete it. A lipid-soluble drug would simply be reabsorbed from the tubule." },
+            { "label": "Where Phase I happens", "value": "Mostly **microsomal** — CYP450 in smooth endoplasmic reticulum of hepatocytes." },
+            { "label": "Where Phase II happens", "value": "Mostly **non-microsomal** — cytosolic enzymes. Glucuronidation is the exception: it is microsomal." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["cyp450", "microsomal-vs-nonmicrosomal", "hofmann-elimination"]
+        },
+        {
+          "id": "cyp450",
+          "title": "Cytochrome P450",
+          "subtitle": "inducers and inhibitors",
+          "aka": ["CYP450", "cytochrome p450", "enzyme induction", "enzyme inhibition"],
+          "status": { "label": "HIGH YIELD", "tone": "red" },
+          "summary": "Inducers take weeks and lower drug levels; inhibitors act in days and raise them.",
+          "facts": [
+            { "label": "Location", "value": "Smooth endoplasmic reticulum of hepatocytes, and to a lesser extent kidney, lung and intestinal wall." },
+            { "label": "Requirements", "value": "**NADPH and molecular oxygen**, plus NADPH–CYP450 reductase and cytochrome b5." },
+            { "label": "Enzyme induction — effect", "value": "More enzyme is synthesised, so the substrate is cleared faster and its **effect falls**. Onset over days to weeks; offset equally slow." },
+            { "label": "Enzyme inhibition — effect", "value": "Enzyme is blocked, so substrate accumulates and **toxicity rises**. Onset within one to two days." },
+            { "label": "Why induction is the more dangerous direction", "value": "Failure of the drug is silent — the transplant rejects, the seizure returns, the pregnancy happens — whereas inhibition usually announces itself as toxicity." }
+          ],
+          "itemsLabel": "Common inducers and inhibitors",
+          "items": [
+            { "name": "Inducers", "detail": "Rifampicin, carbamazepine, phenytoin, phenobarbitone, St John's wort, chronic alcohol, smoking", "noIndex": true },
+            { "name": "Inhibitors", "detail": "Erythromycin and clarithromycin, ciprofloxacin, fluconazole and the azoles, ritonavir, omeprazole, amiodarone, grapefruit juice, acute alcohol", "noIndex": true },
+            { "name": "Narrow-index substrates to watch", "detail": "Warfarin, phenytoin, ciclosporin, tacrolimus, digoxin, theophylline", "noIndex": true }
+          ],
+          "warning": "Rifampicin induces the metabolism of the combined oral contraceptive and of tacrolimus and ciclosporin. Starting it without adjusting those drugs causes contraceptive failure and graft rejection.",
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["drug-metabolism", "drug-interactions", "first-pass-metabolism"]
+        },
+        {
+          "id": "microsomal-vs-nonmicrosomal",
+          "title": "Microsomal vs non-microsomal enzymes",
+          "subtitle": "comparison",
+          "aka": ["microsomal enzymes", "non-microsomal enzymes"],
+          "status": { "label": "TABLE", "tone": "teal" },
+          "summary": "Microsomal enzymes are inducible and need NADPH; non-microsomal are neither.",
+          "table": {
+            "cols": ["Feature", "Microsomal", "Non-microsomal"],
+            "rows": [
+              ["Location", "Smooth ER — liver, kidney, lung, intestine", "Cytosol, mitochondria, plasma, lysosomes"],
+              ["Examples", "CYP450, NADPH–CYP450 reductase, cytochrome b5", "Esterases, amidases, conjugases, flavoprotein oxidases"],
+              ["Reactions", "Oxidation, reduction, hydrolysis, **glucuronidation**", "Oxidation (few), hydrolysis, all conjugations **except** glucuronidation"],
+              ["Inducible?", "Yes", "Usually not"],
+              ["Cofactors", "Requires NADPH and O₂", "Independent of NADPH and O₂"]
+            ]
+          },
+          "facts": [
+            { "label": "The one fact examiners want", "value": "Glucuronidation is the **only conjugation reaction that is microsomal** — and it occurs in both microsomal and cytosolic fractions." },
+            { "label": "Plasma esterases", "value": "Non-microsomal and pharmacologically important — they hydrolyse suxamethonium, remifentanil and esmolol, which is why all three are ultra-short-acting." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general"],
+          "links": ["drug-metabolism", "cyp450", "hofmann-elimination"]
+        },
+        {
+          "id": "hofmann-elimination",
+          "title": "Hofmann elimination",
+          "subtitle": "atracurium · cisatracurium",
+          "aka": ["hofmann elimination", "hoffman elimination", "atracurium metabolism"],
+          "status": { "label": "HIGH YIELD", "tone": "green" },
+          "summary": "Spontaneous non-enzymatic breakdown at body pH and temperature — organ-independent.",
+          "facts": [
+            { "label": "Mechanism", "value": "Spontaneous chemical degradation of a quaternary ammonium compound at physiological **pH and temperature**. No enzyme, no liver, no kidney." },
+            { "label": "Why it matters clinically", "value": "**Atracurium and cisatracurium** are the neuromuscular blockers of choice in hepatic and renal failure, because elimination is independent of both organs." },
+            { "label": "Effect of acidosis and hypothermia", "value": "Both **slow** Hofmann elimination and prolong the block. Relevant in the cold, acidotic trauma patient." },
+            { "label": "Laudanosine", "value": "A breakdown product that is epileptogenic at high concentration. Much less of a concern with cisatracurium, which is given in smaller doses." }
+          ],
+          "warning": "The source poster spells this 'Hoffmann'. The reaction is named after August Wilhelm von **Hofmann** — one 'f' doubled, one not. Worth getting right in a written exam.",
+          "tags": ["disc:pharmacology", "sys:general", "anaesthesia", "high-yield", "source-corrected"],
+          "links": ["drug-metabolism", "microsomal-vs-nonmicrosomal"]
+        },
+        {
+          "id": "drug-excretion",
+          "title": "Drug excretion",
+          "subtitle": "renal · biliary · other routes",
+          "aka": ["excretion", "elimination", "enterohepatic circulation"],
+          "status": { "label": "CONCEPT", "tone": "green" },
+          "summary": "Kidney is the major route; only free, water-soluble drug is excreted.",
+          "facts": [
+            { "label": "Routes in order of importance", "value": "Kidney, then bile and faeces, then lung, then sweat, saliva, tears and breast milk." },
+            { "label": "Renal excretion equation", "value": "Rate of excretion = glomerular **filtration** + tubular **secretion** − tubular **reabsorption**." },
+            { "label": "Glomerular filtration", "value": "Only small, **unbound** drug is filtered. Protein-bound drug is not." },
+            { "label": "Active tubular secretion", "value": "Carrier-mediated, saturable, and works against a concentration gradient. Separate transporters for acids and for bases — hence **probenecid competing with penicillin** for the acid transporter." },
+            { "label": "Tubular reabsorption", "value": "Passive, and favours lipid-soluble un-ionised drug. This is why metabolism to a polar form is necessary before excretion." },
+            { "label": "Lung", "value": "Excretes volatile anaesthetics and alcohol — the basis of the breathalyser." },
+            { "label": "Enterohepatic circulation", "value": "Drug conjugated in the liver, excreted in bile, deconjugated by gut bacteria and reabsorbed. Prolongs half-life — oestrogens, morphine, rifampicin." }
+          ],
+          "warning": "Broad-spectrum antibiotics kill the gut flora that deconjugate the oestrogen in the combined oral contraceptive, interrupting enterohepatic recycling. The evidence for clinically important contraceptive failure is weak for most antibiotics, but strong for rifampicin, which also induces CYP450.",
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["urinary-ph-trapping", "creatinine-clearance", "drug-metabolism"]
+        },
+        {
+          "id": "urinary-ph-trapping",
+          "title": "Urinary alkalinisation and acidification",
+          "subtitle": "manipulating excretion in overdose",
+          "aka": ["urinary alkalinisation", "forced alkaline diuresis", "ion trapping in urine"],
+          "status": { "label": "HIGH YIELD", "tone": "amber" },
+          "summary": "Alkalinise urine to clear weak acids; the reverse is rarely done in practice.",
+          "facts": [
+            { "label": "Principle", "value": "Ionised drug cannot be reabsorbed from the tubule. Shift the drug towards its ionised form in the urine and it is trapped and excreted." },
+            { "label": "Alkalinising the urine", "value": "Sodium bicarbonate ionises **weak acids** — used in **salicylate** and phenobarbitone overdose." },
+            { "label": "Acidifying the urine", "value": "Theoretically traps weak bases such as amphetamine. **Not used clinically** — it risks acidosis and, in rhabdomyolysis, worsens renal injury." },
+            { "label": "Target in salicylate poisoning", "value": "Urine pH 7.5–8.5, with careful potassium replacement — hypokalaemia prevents the urine from alkalinising." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "toxicology"],
+          "links": ["ph-partition", "drug-excretion"]
+        },
+        {
+          "id": "creatinine-clearance",
+          "title": "Cockcroft–Gault creatinine clearance",
+          "subtitle": "renal dosing · Australian units",
+          "aka": ["cockcroft gault", "creatinine clearance", "CrCl", "renal dosing"],
+          "status": { "label": "CALCULATOR", "tone": "blue" },
+          "summary": "Estimates creatinine clearance for drug dosing — not the same as eGFR.",
+          "facts": [
+            { "label": "Why not just use eGFR", "value": "Most drug renal-dosing thresholds — including the DOACs — were validated against **Cockcroft–Gault**, not CKD-EPI eGFR. The two disagree most at the extremes of body size." },
+            { "label": "Weight basis", "value": "Use **actual** weight if below ideal, **ideal** weight if within 20% of it, and **adjusted** weight (ideal + 40% of the excess) if more than 20% above." },
+            { "label": "Why the weight choice matters", "value": "In an obese patient, using actual weight can overestimate clearance by 30–40% and lead to a DOAC dose that is too high." },
+            { "label": "When it is unreliable", "value": "Unstable creatinine, very low muscle mass, amputees, pregnancy, and the critically ill." }
+          ],
+          "calc": {
+            "label": "Enter patient values",
+            "formula": "((140 - age) * dosewt) / (0.815 * scr) * (sex == 1 ? 1 : 0.85)",
+            "unit": "mL/min",
+            "decimals": 0,
+            "steps": [
+              { "id": "ibw", "formula": "height > 0 ? (sex == 1 ? 50 + 0.9*(height - 152.4) : 45.5 + 0.9*(height - 152.4)) : 0",
+                "label": "Ideal body weight", "unit": "kg", "decimals": 1 },
+              { "id": "dosewt", "formula": "ibw <= 0 ? weight : (weight > 1.2*ibw ? ibw + 0.4*(weight - ibw) : weight)",
+                "label": "Dosing weight used", "unit": "kg", "decimals": 1 }
+            ],
+            "inputs": [
+              { "id": "age", "label": "Age", "type": "number", "unit": "years", "placeholder": "e.g. 72" },
+              { "id": "weight", "label": "Actual body weight", "type": "number", "unit": "kg", "placeholder": "e.g. 80" },
+              { "id": "height", "label": "Height — for ideal body weight", "type": "number", "unit": "cm", "optional": true, "placeholder": "e.g. 175" },
+              { "id": "scr", "label": "Serum creatinine", "type": "number", "unit": "µmol/L", "placeholder": "e.g. 90" },
+              { "id": "sex", "label": "Sex", "type": "select", "options": [ { "label": "Male", "value": 1 }, { "label": "Female", "value": 0 } ] }
+            ],
+            "bands": [
+              { "max": 15, "label": "Kidney failure — specialist dosing advice", "tone": "red" },
+              { "max": 30, "label": "Severe impairment — many drugs contraindicated", "tone": "red" },
+              { "max": 60, "label": "Moderate impairment — dose reduction likely", "tone": "amber" },
+              { "max": 90, "label": "Mild impairment", "tone": "blue" },
+              { "label": "Normal", "tone": "green" }
+            ],
+            "note": "Derived from **Cockcroft & Gault, Nephron 1976;16:31–41**. The original uses creatinine in mg/dL: CrCl = (140 − age) × weight ÷ (72 × SCr mg/dL), × 0.85 if female. Converted for Australian units using 1 mg/dL = 88.4 µmol/L, so 72 ÷ 88.4 = **0.815**. Ideal body weight by the Devine formula. Leave height blank to force actual body weight."
+          },
+          "warning": "**Not yet cross-checked against MDCalc.** Derived independently from the 1976 paper and tested against three hand-worked cases, but step 5 of the calculator verification protocol is outstanding. Confirm one case on your phone before using it to make a dosing decision.",
+          "tags": ["disc:pharmacology", "sys:general", "calculator", "high-yield", "unverified"],
+          "links": ["drug-excretion", "volume-of-distribution"]
+        }
+      ]
+    },
+    {
+      "title": "Pharmacodynamics",
+      "entries": [
+        {
+          "id": "receptor-families",
+          "title": "Receptor families",
+          "subtitle": "four superfamilies",
+          "aka": ["receptor families", "GPCR", "ligand gated ion channel", "nuclear receptor"],
+          "status": { "label": "HIGH YIELD", "tone": "violet" },
+          "summary": "Speed of response follows structure — milliseconds for ion channels, hours for nuclear.",
+          "table": {
+            "cols": ["Family", "Location", "Second messenger", "Speed", "Examples"],
+            "rows": [
+              ["Ligand-gated ion channel", "Cell membrane — the channel itself", "None", "Milliseconds", "Nicotinic ACh, GABA-A, glutamate"],
+              ["G protein-coupled (GPCR)", "Cell membrane", "cAMP, cGMP, IP₃, DAG, Ca²⁺", "Seconds", "Muscarinic ACh, adrenoceptors, dopamine, opioid"],
+              ["Enzyme-linked", "Cell membrane", "None — the enzyme acts directly", "Minutes to hours", "Insulin, EGF, PDGF receptors"],
+              ["Nuclear", "Cytoplasm or nucleus", "None — alters gene transcription", "Hours", "Steroid, thyroid hormone, vitamin D"]
+            ]
+          },
+          "facts": [
+            { "label": "Why steroids have a lag", "value": "They act by **altering gene transcription**, so a clinical effect takes hours. This is why steroids do not treat acute anaphylaxis — adrenaline does." },
+            { "label": "Why suxamethonium works in seconds", "value": "It acts at a **ligand-gated ion channel**, the fastest family." },
+            { "label": "Largest family by drug target", "value": "GPCRs — roughly a third of all marketed drugs act on them." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["agonists-antagonists", "adrenergic-receptors", "pharmacology-scope"]
+        },
+        {
+          "id": "agonists-antagonists",
+          "title": "Agonists and antagonists",
+          "subtitle": "affinity · efficacy · potency",
+          "aka": ["agonist", "antagonist", "partial agonist", "inverse agonist", "affinity", "efficacy"],
+          "status": { "label": "CONCEPT", "tone": "violet" },
+          "summary": "Affinity is binding; efficacy is what happens next. Antagonists have affinity but no efficacy.",
+          "facts": [
+            { "label": "Affinity", "value": "How readily a drug **binds** its receptor. Both agonists and antagonists have it." },
+            { "label": "Efficacy", "value": "The ability to produce a **response** once bound. Full agonist 1, partial agonist between 0 and 1, antagonist 0, inverse agonist below 0." },
+            { "label": "Potency", "value": "Dose required for a given effect — position of the curve on the x-axis. A more potent drug is not a better drug." },
+            { "label": "Partial agonist", "value": "Produces a submaximal response even at full occupancy, and **antagonises a full agonist** when both are present. Buprenorphine at the µ receptor." },
+            { "label": "Competitive antagonist", "value": "Surmountable — shifts the dose–response curve **right** with no change in maximum. Naloxone, atropine." },
+            { "label": "Non-competitive antagonist", "value": "Insurmountable — **lowers the maximum**. Phenoxybenzamine at the α receptor, which is why its effect outlasts its plasma half-life." },
+            { "label": "Therapeutic index", "value": "TD₅₀ ÷ ED₅₀. Higher is safer. Digoxin, warfarin, phenytoin, lithium and theophylline all have a narrow index." }
+          ],
+          "calc": {
+            "label": "Therapeutic index",
+            "formula": "td50 / ed50",
+            "unit": "",
+            "decimals": 1,
+            "inputs": [
+              { "id": "td50", "label": "TD₅₀ — toxic dose in 50%", "type": "number", "unit": "mg", "placeholder": "e.g. 200" },
+              { "id": "ed50", "label": "ED₅₀ — effective dose in 50%", "type": "number", "unit": "mg", "placeholder": "e.g. 100" }
+            ],
+            "bands": [
+              { "max": 3, "label": "Narrow — monitor levels", "tone": "red" },
+              { "max": 10, "label": "Moderate", "tone": "amber" },
+              { "label": "Wide", "tone": "green" }
+            ],
+            "note": "TI = TD₅₀ ÷ ED₅₀. In humans the more useful measure is the **certain safety factor**, TD₁ ÷ ED₉₉, because it uses the tails of the curves rather than their midpoints."
+          },
+          "tags": ["disc:pharmacology", "sys:general", "high-yield", "calculator"],
+          "links": ["receptor-families", "drug-interactions"]
+        },
+        {
+          "id": "drug-interactions",
+          "title": "Drug interactions",
+          "subtitle": "additive · synergistic · antagonistic",
+          "aka": ["drug interaction", "synergism", "potentiation", "antagonism"],
+          "status": { "label": "CONCEPT", "tone": "amber" },
+          "summary": "Effects add, multiply or cancel. Know which one each named example is.",
+          "table": {
+            "cols": ["Type", "Arithmetic", "Example"],
+            "rows": [
+              ["Additive", "1 + 1 = 2", "Paracetamol with ibuprofen"],
+              ["Potentiation (supra-additive)", "0 + 1 = 3", "Carbidopa with levodopa — carbidopa has no effect alone"],
+              ["Synergism", "1 + 1 = 3", "Trimethoprim with sulfamethoxazole; ampicillin with gentamicin"],
+              ["Antagonism", "1 + 1 = 0", "Naloxone against morphine; atropine against acetylcholine"]
+            ]
+          },
+          "facts": [
+            { "label": "Pharmacokinetic interaction", "value": "One drug alters the **absorption, distribution, metabolism or excretion** of another. Rifampicin inducing warfarin metabolism." },
+            { "label": "Pharmacodynamic interaction", "value": "Two drugs act at the **same or opposing targets**. Benzodiazepine with opioid causing respiratory depression." },
+            { "label": "Which interactions matter", "value": "Those involving a narrow therapeutic index drug, a critical indication, or a frail patient. Most listed interactions never manifest." }
+          ],
+          "warning": "The interaction that kills surgical patients most often is a benzodiazepine plus an opioid plus a background of untreated obstructive sleep apnoea. It is pharmacodynamic, entirely predictable, and appears on no interaction checker as high severity.",
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["cyp450", "plasma-protein-binding", "agonists-antagonists"]
+        },
+        {
+          "id": "adverse-drug-reactions",
+          "title": "Adverse drug reactions",
+          "subtitle": "ADR vs adverse event · Rawlins–Thompson types",
+          "aka": ["ADR", "adverse drug reaction", "side effect", "type A", "type B", "rawlins thompson", "idiosyncrasy", "augmented", "bizarre"],
+          "status": { "label": "HIGH YIELD", "tone": "red" },
+          "summary": "Type A is dose-related and predictable; type B is neither and is usually immune.",
+          "table": {
+            "cols": ["Type", "Name", "Character", "Example"],
+            "rows": [
+              ["A", "Augmented", "Dose-related, predictable from the pharmacology, common, low mortality", "Bleeding on warfarin; bradycardia on a beta-blocker"],
+              ["B", "Bizarre", "Not dose-related, unpredictable, rare, high mortality", "Anaphylaxis to penicillin; malignant hyperthermia"],
+              ["C", "Chronic", "Related to cumulative dose and duration", "Steroid-induced osteoporosis; analgesic nephropathy"],
+              ["D", "Delayed", "Appears long after exposure", "Teratogenesis; secondary malignancy after alkylating agents"],
+              ["E", "End of use", "Withdrawal on stopping", "Rebound angina or MI after abrupt beta-blocker cessation"],
+              ["F", "Failure", "Unexpected therapeutic failure, often an interaction", "Oral contraceptive failure on rifampicin"]
+            ]
+          },
+          "facts": [
+            { "label": "ADR versus adverse event", "value": "An **ADR** has a causal relationship with the drug. An **adverse event** merely occurs during treatment and may be coincidental. Trials report events; pharmacovigilance seeks reactions." },
+            { "label": "Which type is preventable", "value": "Type A is usually avoidable by dose adjustment and monitoring. Type B usually is not, except by avoiding re-exposure." },
+            { "label": "Idiosyncrasy", "value": "A genetically determined abnormal response — G6PD deficiency haemolysing on primaquine; suxamethonium apnoea in plasma cholinesterase deficiency." }
+          ],
+          "tags": ["disc:pharmacology", "sys:general", "high-yield"],
+          "links": ["drug-interactions", "agonists-antagonists"]
+        }
+      ]
+    }
+  ]
+}
