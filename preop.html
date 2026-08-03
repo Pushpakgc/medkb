@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pre-Op Medication Guide — Australian Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F5EF; --paper-line:#E4E0D4;
+    --ink:#16233D; --ink-soft:#4B5876;
+    --green:#237A54; --green-bg:#E4F3EA;
+    --amber:#B5750A; --amber-bg:#FBEDD6;
+    --blue:#2B5F9E;  --blue-bg:#E4EDF8;
+    --red:#B03A32;   --red-bg:#FBE6E3;
+    --violet:#6B4FA0;--violet-bg:#EFE7F7;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;background:var(--paper);
+    background-image:linear-gradient(var(--paper-line) 1px,transparent 1px);
+    background-size:100% 42px;
+    color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1000px;margin:0 auto;padding:18px 18px 60px;}
+
+  header{padding:14px 0 16px;border-bottom:3px solid var(--ink);}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--ink-soft);margin-bottom:5px;}
+  h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(26px,5.5vw,38px);
+    margin:0 0 5px;line-height:1.05;letter-spacing:-0.01em;}
+  .subtitle{font-size:13.5px;color:var(--ink-soft);max-width:70ch;line-height:1.5;margin:0;}
+
+  /* SEARCH */
+  .searchbar{margin:20px 0 0;position:relative;z-index:20;}
+  #q{width:100%;padding:14px 44px 14px 44px;border:2px solid var(--ink);border-radius:11px;
+    background:#fff;font-family:'Inter',sans-serif;font-size:15px;color:var(--ink);outline:none;}
+  #q::placeholder{color:#98A0B4;}
+  #q::-webkit-search-cancel-button{display:none;}
+  .searchbar .ico{position:absolute;left:16px;top:23px;transform:translateY(-50%);
+    font-size:16px;color:var(--ink-soft);pointer-events:none;}
+  #clr{position:absolute;right:11px;top:23px;transform:translateY(-50%);width:26px;height:26px;
+    border-radius:7px;border:1px solid var(--paper-line);background:var(--paper);color:var(--ink-soft);
+    font-size:15px;line-height:1;cursor:pointer;display:none;}
+  #clr:hover{border-color:var(--ink);color:var(--ink);}
+
+  #ac{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;
+    border:1px solid var(--paper-line);border-radius:11px;box-shadow:0 14px 34px rgba(22,35,61,.14);
+    max-height:340px;overflow-y:auto;display:none;padding:5px;}
+  #ac.on{display:block;}
+  .opt{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;
+    padding:9px 11px;border-radius:8px;cursor:pointer;}
+  .opt:hover,.opt.sel{background:var(--paper);}
+  .opt .nm{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:13px;color:var(--ink);}
+  .opt .nm mark{background:#FFF0B8;color:var(--ink);border-radius:2px;padding:0 1px;}
+  .opt .sub{font-size:11.5px;color:var(--ink-soft);margin-top:2px;}
+  .opt .pill{font-size:9.5px;font-weight:700;padding:3px 8px;border-radius:20px;white-space:nowrap;}
+  .noopt{padding:14px 12px;font-size:13px;color:var(--ink-soft);}
+
+  /* ANSWER CARD */
+  #ans{display:none;margin:16px 0 0;background:#fff;border-radius:14px;
+    border:1px solid var(--paper-line);border-top:6px solid var(--ink);overflow:hidden;}
+  #ans.on{display:block;}
+  .ans-top{padding:17px 20px 15px;border-bottom:1px solid var(--paper-line);}
+  .ans-badge{display:inline-block;font-size:10.5px;font-weight:700;padding:4px 11px;
+    border-radius:20px;letter-spacing:.03em;margin-bottom:9px;}
+  .ans-name{font-family:'Space Grotesk',sans-serif;font-size:23px;font-weight:700;margin:0 0 4px;line-height:1.15;}
+  .ans-meta{font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
+  .ans-meta b{color:var(--ink);font-weight:600;}
+  .ans-grid{display:grid;grid-template-columns:1fr 1fr;}
+  .ans-cell{padding:14px 20px;border-right:1px solid var(--paper-line);}
+  .ans-cell:last-child{border-right:none;}
+  .ans-lab{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--ink-soft);margin-bottom:5px;}
+  .ans-val{font-size:14px;line-height:1.5;color:var(--ink);font-weight:500;}
+  .ans-note{padding:14px 20px;border-top:1px solid var(--paper-line);font-size:12.5px;
+    line-height:1.55;color:var(--ink-soft);}
+  .ans-note b{color:var(--ink);}
+  .ans-note .warn{display:block;margin-top:9px;padding:10px 12px;background:var(--amber-bg);
+    border-radius:8px;color:#7A4E06;}
+  .ans-sibs{padding:13px 20px;border-top:1px solid var(--paper-line);background:#FCFBF7;}
+  .sibchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;}
+  .sib{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;padding:4px 9px;
+    border-radius:6px;background:#fff;border:1px solid var(--paper-line);color:var(--ink-soft);cursor:pointer;}
+  .sib:hover{border-color:var(--ink);color:var(--ink);}
+
+  /* LEGEND */
+  .legend{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 0;}
+  .chip{border-radius:10px;padding:9px 10px;font-size:11.5px;font-weight:600;
+    display:flex;align-items:center;gap:7px;line-height:1.25;}
+  .badge{font-family:'IBM Plex Mono',monospace;font-size:9px;font-weight:600;letter-spacing:.05em;
+    padding:2px 6px;border-radius:4px;flex:0 0 auto;color:#fff;}
+  .chip.green{background:var(--green-bg);color:var(--green);} .chip.green .badge{background:var(--green);}
+  .chip.amber{background:var(--amber-bg);color:var(--amber);} .chip.amber .badge{background:var(--amber);}
+  .chip.blue{background:var(--blue-bg);color:var(--blue);}    .chip.blue  .badge{background:var(--blue);}
+  .chip.red{background:var(--red-bg);color:var(--red);}       .chip.red   .badge{background:var(--red);}
+
+  /* TIMELINE */
+  .timeline-card{margin:22px 0 0;background:#fff;border:1px solid var(--paper-line);
+    border-radius:14px;padding:15px 15px 14px;overflow-x:auto;}
+  .timeline-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14.5px;margin-bottom:12px;}
+  .tl-grid{display:grid;grid-template-columns:repeat(6,minmax(108px,1fr));gap:7px;min-width:680px;}
+  .tl-col{display:flex;flex-direction:column;gap:5px;}
+  .tl-day{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;color:var(--ink);
+    padding-bottom:6px;border-bottom:3px solid var(--ink);margin-bottom:3px;}
+  .tl-col:last-child .tl-day{border-bottom-color:var(--green);color:var(--green);}
+  .drugtag{font-size:10.5px;font-weight:600;padding:5px 7px;border-radius:6px;line-height:1.3;}
+  .drugtag small{display:block;font-weight:400;font-size:9.5px;opacity:.82;margin-top:1px;}
+  .t-red{background:var(--red-bg);color:var(--red);}
+  .t-amber{background:var(--amber-bg);color:var(--amber);}
+  .t-blue{background:var(--blue-bg);color:var(--blue);}
+  .t-green{background:var(--green-bg);color:var(--green);}
+  .t-violet{background:var(--violet-bg);color:var(--violet);}
+
+  h2.section-title{font-family:'Space Grotesk',sans-serif;font-size:18.5px;margin:34px 0 12px;
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  h2 .badge{font-size:9.5px;padding:3px 8px;}
+
+  .card{background:#fff;border-radius:14px;border:1px solid var(--paper-line);overflow:hidden;}
+  .card.green{border-top:5px solid var(--green);}
+  .card.amber{border-top:5px solid var(--amber);}
+  .card.blue{border-top:5px solid var(--blue);}
+  .card.red{border-top:5px solid var(--red);}
+
+  .row{display:grid;grid-template-columns:minmax(180px,1.25fr) 118px minmax(190px,1.5fr);
+    gap:12px;align-items:center;padding:11px 15px;border-bottom:1px solid var(--paper-line);}
+  .row:last-child{border-bottom:none;}
+  .row:hover{background:#FCFBF7;}
+  .grouphead{font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:600;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);
+    padding:10px 15px 6px;background:#FCFBF7;border-bottom:1px solid var(--paper-line);}
+
+  .cls{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:12.5px;color:var(--ink);
+    background:none;border:none;padding:0;text-align:left;cursor:pointer;line-height:1.35;
+    display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;}
+  .cls .caret{font-size:9px;color:var(--ink-soft);border:1px solid var(--paper-line);
+    border-radius:4px;padding:1px 4px;font-family:'Inter',sans-serif;font-weight:600;
+    letter-spacing:.03em;white-space:nowrap;}
+  .cls:hover{color:var(--blue);}
+  .cls:hover .caret{border-color:var(--blue);color:var(--blue);}
+  .cls:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:3px;}
+  .plain{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:12.5px;color:var(--ink);line-height:1.35;}
+  .plain small,.cls small{font-family:'Inter',sans-serif;font-weight:400;color:var(--ink-soft);font-size:11px;display:block;}
+
+  .act{font-size:10px;font-weight:700;padding:4px 9px;border-radius:20px;text-align:center;
+    letter-spacing:.02em;justify-self:start;white-space:nowrap;}
+  .a-green{background:var(--green-bg);color:var(--green);}
+  .a-amber{background:var(--amber-bg);color:var(--amber);}
+  .a-blue{background:var(--blue-bg);color:var(--blue);}
+  .a-red{background:var(--red-bg);color:var(--red);}
+  .say{font-size:12.5px;color:var(--ink-soft);line-height:1.45;}
+  .say b{color:var(--ink);font-weight:600;}
+
+  .callout{margin:34px 0 0;background:var(--violet-bg);border-radius:14px;padding:17px;
+    border:1px solid #DDCBEE;position:relative;}
+  .ribbon{position:absolute;top:-10px;left:16px;background:var(--violet);color:#fff;font-size:9.5px;
+    font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:20px;}
+  .callout h3{font-family:'Space Grotesk',sans-serif;margin:9px 0 10px;font-size:16.5px;color:var(--violet);}
+  .keyline{background:#fff;border-radius:9px;padding:11px 13px;margin:0 0 12px;
+    font-size:13px;line-height:1.5;border-left:4px solid var(--violet);}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:9px;}
+  .step{background:#fff;border-radius:9px;padding:11px 13px;font-size:12.5px;line-height:1.45;}
+  .step b{display:block;font-family:'Space Grotesk',sans-serif;font-size:12px;color:var(--violet);
+    margin-bottom:3px;letter-spacing:.02em;}
+
+  .table-card{background:#fff;border-radius:14px;padding:14px;margin:12px 0 0;overflow-x:auto;
+    border:1px solid var(--paper-line);}
+  table{border-collapse:collapse;width:100%;min-width:560px;}
+  th{font-family:'Space Grotesk',sans-serif;font-size:12px;text-align:left;padding:8px 10px;
+    border-bottom:2px solid var(--ink);color:var(--ink);}
+  td{font-size:12.5px;padding:10px;border-bottom:1px solid var(--paper-line);vertical-align:top;line-height:1.45;}
+  tr:last-child td{border-bottom:none;}
+  td .plain,td .cls{display:block;margin-bottom:2px;}
+  .daychip{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:11.5px;padding:2px 8px;
+    border-radius:6px;display:inline-block;white-space:nowrap;background:var(--blue-bg);color:var(--blue);}
+  .daychip.red{background:var(--red-bg);color:var(--red);}
+  .daychip.green{background:var(--green-bg);color:var(--green);}
+  .daychip.amber{background:var(--amber-bg);color:var(--amber);}
+
+  footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--paper-line);
+    font-size:11.5px;color:var(--ink-soft);line-height:1.6;}
+  footer b{color:var(--ink);}
+
+  @media (max-width:700px){
+    .legend{grid-template-columns:1fr 1fr;}
+    .row{grid-template-columns:1fr;gap:5px;padding:12px 14px;}
+    .act{justify-self:start;}
+    .ans-grid{grid-template-columns:1fr;}
+    .ans-cell{border-right:none;border-bottom:1px solid var(--paper-line);}
+  }
+  @media print{
+    body{background:#fff;} .searchbar,#ac,#ans{display:none!important;}
+    .card,.table-card,.timeline-card{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<!-- Added Aug 2026: the only change to this file. A link back to the knowledge base
+     hub. Delete these lines to restore the original byte-for-byte. -->
+<style>
+.kb-back{display:inline-flex;align-items:center;gap:6px;margin:18px 0 -6px 0;padding:6px 12px;
+  border:1px solid #E4E0D4;border-radius:999px;background:#fff;color:#4B5876;
+  font:600 13px/1 Inter,system-ui,sans-serif;text-decoration:none}
+.kb-back:hover{color:#16233D;border-color:#16233D}
+@media print{.kb-back{display:none}}
+</style>
+
+<div class="wrap">
+
+  <a class="kb-back" href="./index.html">← Knowledge base</a>
+
+  <header>
+    <div class="eyebrow">Perioperative quick reference · Australian practice</div>
+    <h1>Pre-Op Medication Guide</h1>
+    <p class="subtitle">What to tell the patient about each medication before elective surgery. Aligned to ANZCA, ADS and THANZ guidance.</p>
+  </header>
+
+  <div class="searchbar">
+    <span class="ico">⌕</span>
+    <input id="q" type="search" placeholder="Type a medication — perindopril, Jardiance, Ozempic, Xarelto, Plaquenil…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="ac">
+    <button id="clr" aria-label="Clear">×</button>
+    <div id="ac" role="listbox"></div>
+  </div>
+
+  <div id="ans" aria-live="polite"></div>
+
+  <div class="legend">
+    <div class="chip green"><span class="badge">CONTINUE</span>Take as normal</div>
+    <div class="chip amber"><span class="badge">HOLD</span>Skip morning dose</div>
+    <div class="chip blue"><span class="badge">CONSULT</span>Team decides timing</div>
+    <div class="chip red"><span class="badge">CEASE</span>Stop days ahead</div>
+  </div>
+
+  <div class="timeline-card">
+    <div class="timeline-title">Countdown — Day 0 is the day of surgery</div>
+    <div class="tl-grid">
+      <div class="tl-col">
+        <div class="tl-day">DAY −7</div>
+        <div class="drugtag t-red">Herbal supplements</div>
+        <div class="drugtag t-red">Vitamin E</div>
+        <div class="drugtag t-red">Long-acting NSAIDs</div>
+        <div class="drugtag t-blue">Prasugrel</div>
+      </div>
+      <div class="tl-col">
+        <div class="tl-day">DAY −5</div>
+        <div class="drugtag t-blue">Warfarin<small>INR on the day</small></div>
+        <div class="drugtag t-blue">Clopidogrel</div>
+        <div class="drugtag t-blue">Ticagrelor</div>
+      </div>
+      <div class="tl-col">
+        <div class="tl-day">DAY −3</div>
+        <div class="drugtag t-red">SGLT2 inhibitors<small>last dose</small></div>
+        <div class="drugtag t-blue">Dabigatran<small>if CrCl &lt;50</small></div>
+      </div>
+      <div class="tl-col">
+        <div class="tl-day">DAY −2</div>
+        <div class="drugtag t-blue">DOACs<small>high bleed risk</small></div>
+        <div class="drugtag t-red">Short-acting NSAIDs</div>
+      </div>
+      <div class="tl-col">
+        <div class="tl-day">DAY −1</div>
+        <div class="drugtag t-blue">DOACs<small>low bleed risk</small></div>
+        <div class="drugtag t-violet">GLP-1: start clear fluids<small>keep taking the drug</small></div>
+        <div class="drugtag t-red">PDE5 inhibitors</div>
+        <div class="drugtag t-amber">Last ACEi / ARB dose</div>
+      </div>
+      <div class="tl-col">
+        <div class="tl-day">DAY 0</div>
+        <div class="drugtag t-green">Take: basal insulin, heart, brain and lung meds</div>
+        <div class="drugtag t-amber">Skip: ACEi/ARB, diuretics</div>
+        <div class="drugtag t-amber">Skip: all diabetes tablets</div>
+        <div class="drugtag t-amber">Skip: mealtime insulin</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-title"><span class="badge" style="background:var(--green)">CONTINUE</span> Take as normal, including the morning of surgery</h2>
+  <div class="card green">
+    <div class="grouphead">Heart &amp; blood pressure</div>
+    <div class="row"><button class="cls" data-c="bb">Beta-blockers <span class="caret">−olol</span></button><span class="act a-green">continue</span><span class="say">Take with a sip of water. <b>Stopping risks rebound tachycardia.</b></span></div>
+    <div class="row"><button class="cls" data-c="ccb">Calcium channel blockers</button><span class="act a-green">continue</span><span class="say">Take with a sip of water.</span></div>
+    <div class="row"><button class="cls" data-c="nitrate">Nitrates</button><span class="act a-green">continue</span><span class="say">Bring the GTN spray to hospital.</span></div>
+    <div class="row"><button class="cls" data-c="statin">Statins <span class="caret">−statin</span></button><span class="act a-green">continue</span><span class="say">Take with a sip of water.</span></div>
+    <div class="row"><button class="cls" data-c="clon">Clonidine, amiodarone, digoxin</button><span class="act a-green">continue</span><span class="say">Never stop clonidine abruptly.</span></div>
+
+    <div class="grouphead">Brain &amp; mental health</div>
+    <div class="row"><button class="cls" data-c="aed">Anticonvulsants</button><span class="act a-green">continue</span><span class="say"><b>Never miss a dose</b> — seizure risk.</span></div>
+    <div class="row"><button class="cls" data-c="pd">Parkinson's medications</button><span class="act a-green">continue</span><span class="say">Take on time with a sip of water. Flag long fasting early.</span></div>
+    <div class="row"><button class="cls" data-c="ssri">Antidepressants <span class="caret">SSRI / SNRI</span></button><span class="act a-green">continue</span><span class="say">Take as normal.</span></div>
+    <div class="row"><button class="cls" data-c="apsy">Antipsychotics</button><span class="act a-green">continue</span><span class="say">Take as normal.</span></div>
+    <div class="row"><button class="cls" data-c="maoi">MAOIs</button><span class="act a-green">continue</span><span class="say"><b>Tell the anaesthetist</b> — changes drug choice.</span></div>
+    <div class="row"><button class="cls" data-c="benzo">Benzodiazepines</button><span class="act a-green">continue</span><span class="say">Take as normal.</span></div>
+
+    <div class="grouphead">Hormones, lungs, stomach &amp; eyes</div>
+    <div class="row"><button class="cls" data-c="steroid">Corticosteroids</button><span class="act a-green">continue</span><span class="say">Usual dose. Team decides if extra cover is needed.</span></div>
+    <div class="row"><button class="cls" data-c="thyroid">Levothyroxine</button><span class="act a-green">continue</span><span class="say">Take as normal.</span></div>
+    <div class="row"><button class="cls" data-c="arv">HIV antiretrovirals</button><span class="act a-green">never stop</span><span class="say">Bring supply to hospital.</span></div>
+    <div class="row"><button class="cls" data-c="inhaler">Inhalers</button><span class="act a-green">continue</span><span class="say"><b>Bring them to theatre.</b></span></div>
+    <div class="row"><button class="cls" data-c="ppi">PPIs &amp; H2 blockers</button><span class="act a-green">continue</span><span class="say">Take as normal.</span></div>
+    <div class="row"><button class="cls" data-c="eye">Glaucoma eye drops</button><span class="act a-green">continue</span><span class="say">Bring drops to hospital.</span></div>
+    <div class="row"><button class="cls" data-c="pop">Progestogen-only contraception</button><span class="act a-green">continue</span><span class="say">No need to stop — no added clot risk.</span></div>
+  </div>
+
+  <h2 class="section-title"><span class="badge" style="background:var(--amber)">HOLD</span> Take until the night before, then skip the morning dose</h2>
+  <div class="card amber">
+    <div class="row"><button class="cls" data-c="acei">ACE inhibitors <span class="caret">−pril</span></button><span class="act a-amber">usually skip</span><span class="say">Skip the morning dose. <b>Continue if taken for heart failure.</b></span></div>
+    <div class="row"><button class="cls" data-c="arb">ARBs <span class="caret">−sartan</span></button><span class="act a-amber">usually skip</span><span class="say">Skip the morning dose. <b>Continue if taken for heart failure.</b></span></div>
+    <div class="row"><button class="cls" data-c="diur">Diuretics</button><span class="act a-amber">skip AM</span><span class="say">Skip the morning dose.</span></div>
+    <div class="row"><button class="cls" data-c="met">Metformin</button><span class="act a-amber">skip AM</span><span class="say">Skip the morning dose.</span></div>
+    <div class="row"><button class="cls" data-c="su">Sulfonylureas</button><span class="act a-amber">skip AM</span><span class="say">Skip the morning dose — hypo risk while fasting.</span></div>
+    <div class="row"><button class="cls" data-c="dpp4">DPP-4 inhibitors <span class="caret">−gliptin</span></button><span class="act a-amber">skip AM</span><span class="say">Skip the morning dose.</span></div>
+    <div class="row"><button class="cls" data-c="bolus">Mealtime insulin</button><span class="act a-amber">skip while fasting</span><span class="say">Skip meal doses. Correction doses still allowed if BGL &gt;12.</span></div>
+    <div class="row"><button class="cls" data-c="antacid">Particulate antacids</button><span class="act a-amber">skip AM</span><span class="say">Skip on the morning.</span></div>
+    <div class="row"><button class="cls" data-c="iron">Oral iron</button><span class="act a-amber">skip AM</span><span class="say">Skip on the morning.</span></div>
+  </div>
+
+  <h2 class="section-title"><span class="badge" style="background:var(--blue)">CONSULT</span> Blood thinners — timing set by the treating team</h2>
+  <div class="table-card">
+    <table>
+      <tr><th>Drug</th><th>Stop before</th><th>What to tell the patient</th></tr>
+      <tr><td><button class="cls" data-c="asa">Aspirin</button></td><td><span class="daychip green">keep taking</span></td><td>Keep taking unless specifically told to stop. Essential if you have coronary stents.</td></tr>
+      <tr><td><button class="cls" data-c="p2y12">P2Y12 inhibitors</button></td><td><span class="daychip">3–7 days</span></td><td>Do not stop on your own if you have stents — cardiology must agree first.</td></tr>
+      <tr><td><button class="cls" data-c="warf">Warfarin</button></td><td><span class="daychip">5 days</span></td><td>Stop 5 days before. You will need a blood test (INR) on the morning of surgery.</td></tr>
+      <tr><td><button class="cls" data-c="doac">DOACs</button></td><td><span class="daychip">1–2 days</span></td><td>1 day for minor surgery, 2 days for major. Longer if kidney function is reduced. <b>No injections needed in between.</b></td></tr>
+      <tr><td><span class="plain">Restarting</span></td><td><span class="daychip green">48–72 h after</span></td><td>Your team will restart it once bleeding has settled.</td></tr>
+    </table>
+  </div>
+
+  <h2 class="section-title"><span class="badge" style="background:var(--red)">CEASE</span> Stop in advance</h2>
+  <div class="card red">
+    <div class="row"><button class="cls" data-c="sglt2">SGLT2 inhibitors <span class="caret">−gliflozin</span></button><span class="act a-red">3 days</span><span class="say">Skip the 2 days before <b>and</b> the day of surgery. Day-stay without bowel prep: day-of only.</span></div>
+    <div class="row"><button class="cls" data-c="nsaid_s">NSAIDs — short-acting</button><span class="act a-red">2 days</span><span class="say">Stop 2 days before. Paracetamol is fine.</span></div>
+    <div class="row"><button class="cls" data-c="nsaid_l">NSAIDs — long-acting</button><span class="act a-red">7 days</span><span class="say">Stop 7 days before. Paracetamol is fine.</span></div>
+    <div class="row"><button class="cls" data-c="herbal">Herbal supplements</button><span class="act a-red">7 days</span><span class="say">Stop all of them 7 days before — most increase bleeding.</span></div>
+    <div class="row"><button class="cls" data-c="pde5">PDE5 inhibitors</button><span class="act a-red">24–48 h</span><span class="say">Stop 24 h before (48 h for tadalafil) — risk of severe low blood pressure.</span></div>
+    <div class="row"><button class="cls" data-c="lith">Lithium</button><span class="act a-red">24 h</span><span class="say">Skip the day before major surgery. Blood level check needed.</span></div>
+    <div class="row"><button class="cls" data-c="coc">Combined pill &amp; oral HRT</button><span class="act a-red">4 weeks</span><span class="say">Stop 4 weeks before major surgery — clot risk. <b>Arrange other contraception.</b></span></div>
+  </div>
+
+  <div class="callout">
+    <span class="ribbon">Do not stop these</span>
+    <h3>GLP-1 and GLP-1/GIP agonists</h3>
+    <div class="keyline"><b>Keep taking them.</b> ADS/ANZCA/GESA/NACOS (April 2025) advise against stopping before surgery — it doesn't reliably empty the stomach and it costs glycaemic and weight control. Risk is managed by <b>diet and airway planning instead</b>. <button class="cls" data-c="glp1" style="margin-top:8px;">See the four agents <span class="caret">AU brands</span></button></div>
+    <div class="steps">
+      <div class="step"><b>Tell the patient</b>Clear fluids only for the 24 hours before, then the usual 6-hour fast. Water only from 6 h, nothing from 2 h.</div>
+      <div class="step"><b>Ask about</b>Gastroparesis, bowel dysmotility, Parkinson's. Absence of nausea does <i>not</i> mean an empty stomach.</div>
+      <div class="step"><b>If clear fluids weren't followed</b>Treat as a full stomach: gastric ultrasound, IV erythromycin 3 mg/kg (max 250 mg) 90–120 min prior, RSI, or defer.</div>
+      <div class="step"><b>Day of surgery</b>Weekly agents continue on schedule. A <i>daily</i> GLP-1 taken for diabetes is skipped that morning, like other diabetes drugs.</div>
+    </div>
+  </div>
+
+  <h2 class="section-title">Insulin</h2>
+  <div class="table-card">
+    <table>
+      <tr><th>Type</th><th>Night before</th><th>Morning of surgery</th></tr>
+      <tr><td><button class="cls" data-c="basal">Long-acting basal</button></td><td>Usual dose. Reduce 20% only if recent overnight hypos.</td><td><b>Take the usual dose</b> at the usual time.</td></tr>
+      <tr><td><button class="cls" data-c="nph">Intermediate basal</button></td><td>Usual dose. Reduce 20% only if recent overnight hypos.</td><td><b>Take the usual dose</b> at the usual time.</td></tr>
+      <tr><td><button class="cls" data-c="bolus">Mealtime</button></td><td>Usual meal doses.</td><td>Skip while fasting. Correction dose allowed if BGL &gt;12, not repeated within 3 h.</td></tr>
+      <tr><td><button class="cls" data-c="mixed">Pre-mixed</button></td><td>Usual evening dose. Reduce 20% if recent overnight hypos.</td><td><b>Half the usual morning dose.</b> Skip lunch dose. Resume that evening if eating.</td></tr>
+      <tr><td><button class="cls" data-c="pump">Insulin pump</button></td><td>Line and set change 24 h before.</td><td><b>Keep the basal rate running.</b> Bring a printout of pump settings. IV insulin if nil by mouth after surgery.</td></tr>
+    </table>
+  </div>
+
+  <h2 class="section-title">Immunosuppressants</h2>
+  <div class="table-card">
+    <table>
+      <tr><th>Class</th><th>Action</th><th>What to tell the patient</th></tr>
+      <tr><td><button class="cls" data-c="csdmard">Conventional DMARDs</button></td><td><span class="daychip green">continue</span></td><td>Keep taking — stopping risks a flare and doesn't reduce infection.</td></tr>
+      <tr><td><button class="cls" data-c="biologic">Biologic DMARDs</button></td><td><span class="daychip amber">time the cycle</span></td><td>Book surgery at the end of your dosing interval. Restart around 14 days if the wound is healing.</td></tr>
+      <tr><td><button class="cls" data-c="jak">JAK inhibitors <span class="caret">−tinib</span></button></td><td><span class="daychip red">stop 3 days</span></td><td>Stop 3 days before.</td></tr>
+      <tr><td><button class="cls" data-c="transplant">Transplant medications</button></td><td><span class="daychip green">never stop</span></td><td>Never stop. Transplant unit must be told about the surgery.</td></tr>
+    </table>
+  </div>
+
+  <footer>
+    <b>Working reference — not a protocol.</b> Timings vary with kidney function, bleeding risk and clot risk. Check your health service's pre-admission policy; confirm anticoagulant and insulin plans with the treating team.<br>
+    Sources: ADS/NACOS/GESA/ANZCA GLP-1 recommendations (Apr 2025) · ADS/ADEA/ANZCA/NZSSD SGLT2i alert · ADS–ANZCA Perioperative Diabetes Guidelines (Adults) · THANZ DOAC guidelines 2025 · ANZCA PG07 and PG47. In Australia, "ASA" means the Australian Society of Anaesthetists. Last structured August 2026.
+  </footer>
+</div>
+
+<script>
+const D={
+bb:{t:"Beta-blockers",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take with a sip of water on the morning of surgery.",n:"Abrupt withdrawal causes rebound tachycardia, hypertension and myocardial ischaemia.",f:"Do not start a beta-blocker within 24 hours of surgery — initiation this close increases stroke and mortality.",i:[["Metoprolol","Betaloc, Minax, Toprol-XL"],["Atenolol","Noten, Tenormin"],["Bisoprolol","Bicor"],["Carvedilol","Dilatrend, Kredex"],["Propranolol","Deralin, Inderal"],["Nebivolol","Nebilet"],["Sotalol","Sotacor"],["Labetalol","Trandate"]]},
+ccb:{t:"Calcium channel blockers",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take with a sip of water on the morning of surgery.",n:"Continue up to and including the day of surgery.",i:[["Amlodipine","Norvasc, Amlo"],["Felodipine","Plendil, Felo"],["Lercanidipine","Zanidip"],["Nifedipine","Adalat Oros"],["Diltiazem","Cardizem, Vasocordal"],["Verapamil","Isoptin"],["Nimodipine","Nimotop"]]},
+nitrate:{t:"Nitrates",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Keep patches on and bring your GTN spray to hospital.",n:"Continue. Patches stay on through surgery unless the anaesthetist removes them.",i:[["Glyceryl trinitrate","Anginine, Nitrolingual, Transiderm-Nitro"],["Isosorbide mononitrate","Duride, Imdur, Monodur"],["Isosorbide dinitrate","Isordil"]]},
+statin:{t:"Statins",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take with a sip of water on the morning of surgery.",n:"Perioperative continuation is associated with better cardiac outcomes.",i:[["Atorvastatin","Lipitor, Trovas"],["Rosuvastatin","Crestor, Rosuhexal"],["Simvastatin","Zocor, Lipex"],["Pravastatin","Pravachol"],["Fluvastatin","Lescol XL"]]},
+clon:{t:"Clonidine, amiodarone and digoxin",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal. Never stop clonidine abruptly.",n:"Clonidine withdrawal causes severe rebound hypertension. Amiodarone has a very long half-life and does not need interruption.",i:[["Clonidine","Catapres"],["Amiodarone","Cordarone X, Aratac"],["Digoxin","Lanoxin, Sigmaxin"]]},
+aed:{t:"Anticonvulsants",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Never miss a dose — take with a sip of water.",n:"A missed dose can precipitate a seizure.",f:"If a prolonged nil-by-mouth period is expected, arrange an IV or alternative route before the day of surgery.",i:[["Levetiracetam","Keppra, Levecetam"],["Sodium valproate","Epilim, Valpro"],["Carbamazepine","Tegretol"],["Lamotrigine","Lamictal, Logem"],["Phenytoin","Dilantin"],["Topiramate","Topamax"],["Pregabalin","Lyrica"],["Lacosamide","Vimpat"],["Oxcarbazepine","Trileptal"],["Perampanel","Fycompa"],["Clobazam","Frisium"],["Phenobarbitone","Phenobarb"],["Zonisamide","Zonegran"]]},
+pd:{t:"Parkinson's medications",a:"CONTINUE",k:"green",w:"Take on the morning of surgery, on time",s:"Take on your usual schedule with a sip of water — timing matters.",n:"Missed doses risk acute akinesia and a neuroleptic-malignant-like syndrome.",f:"For prolonged fasting, arrange conversion to a rotigotine patch with neurology before the day of surgery. Avoid metoclopramide and haloperidol as antiemetics.",i:[["Levodopa + carbidopa","Sinemet, Kinson"],["Levodopa + benserazide","Madopar"],["Levodopa + carbidopa + entacapone","Stalevo"],["Pramipexole","Sifrol"],["Rotigotine patch","Neupro"],["Entacapone","Comtan"]]},
+ssri:{t:"Antidepressants (SSRIs and SNRIs)",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Abrupt cessation causes a discontinuation syndrome; the small platelet effect rarely justifies stopping.",i:[["Sertraline","Zoloft, Setrona"],["Escitalopram","Lexapro, Esipram"],["Fluoxetine","Prozac, Lovan"],["Paroxetine","Aropax, Paxtine"],["Citalopram","Cipramil, Talam"],["Venlafaxine","Efexor XR"],["Desvenlafaxine","Pristiq"],["Duloxetine","Cymbalta, Andepra"]]},
+apsy:{t:"Antipsychotics",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Note QT prolongation and interaction with antiemetics.",f:"Clozapine requires particular care — inform the psychiatric team, and note the risk of ileus and neutropenia.",i:[["Olanzapine","Zyprexa, Ozin"],["Quetiapine","Seroquel, Delucon"],["Risperidone","Risperdal, Rispa"],["Aripiprazole","Abilify, Abyraz"],["Clozapine","Clozaril, Clopine"],["Haloperidol","Serenace"]]},
+maoi:{t:"MAOIs",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal — but make sure the anaesthetist knows.",n:"Continue. Modern practice avoids the old 2-week washout.",f:"Avoid pethidine and indirect sympathomimetics (ephedrine, metaraminol). Moclobemide is a reversible inhibitor with a lower risk profile.",i:[["Tranylcypromine","Parnate"],["Phenelzine","Nardil"],["Moclobemide","Aurorix, Amira"]]},
+benzo:{t:"Benzodiazepines",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Abrupt withdrawal in a chronic user risks agitation, delirium and seizures.",i:[["Diazepam","Valium, Antenex"],["Temazepam","Temaze, Normison"],["Oxazepam","Serepax, Alepam"],["Lorazepam","Ativan"],["Clonazepam","Rivotril, Paxam"],["Alprazolam","Xanax, Kalma"]]},
+steroid:{t:"Corticosteroids",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take your usual dose. The team decides if extra cover is needed.",n:"Extra perioperative hydrocortisone is decided on dose, duration and surgical severity — it is not automatic.",i:[["Prednisolone","Panafcort, Predsolone, Solone"],["Prednisone","Sone"],["Dexamethasone","Dexmethsone"],["Hydrocortisone","Hysone"],["Budesonide","Entocort"],["Fludrocortisone","Florinef"]]},
+thyroid:{t:"Levothyroxine",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Long half-life; a single missed dose is not harmful, but there is no reason to omit it.",i:[["Levothyroxine","Oroxine, Eutroxsig, Eltroxin"]]},
+arv:{t:"HIV antiretrovirals",a:"NEVER STOP",k:"green",w:"Take on the morning of surgery",s:"Never stop. Bring your own supply to hospital.",n:"Interruption risks rapid development of resistance.",i:[["Bictegravir/emtricitabine/TAF","Biktarvy"],["Dolutegravir/abacavir/lamivudine","Triumeq"],["Dolutegravir/lamivudine","Dovato"],["Elvitegravir combination","Genvoya"],["Emtricitabine/TAF","Descovy"],["Emtricitabine/tenofovir","Truvada"]]},
+inhaler:{t:"Inhalers and bronchodilators",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal and bring them to theatre.",n:"Often needed in recovery — they should travel with the patient.",i:[["Salbutamol","Ventolin, Asmol"],["Terbutaline","Bricanyl"],["Ipratropium","Atrovent"],["Tiotropium","Spiriva"],["Fluticasone/salmeterol","Seretide"],["Budesonide/formoterol","Symbicort"],["Fluticasone/vilanterol","Breo Ellipta"],["Glycopyrronium/indacaterol","Ultibro"]]},
+ppi:{t:"PPIs and H2 antagonists",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continuing reduces gastric volume and acidity.",f:"Ranitidine was withdrawn in Australia; famotidine is the available H2 antagonist.",i:[["Esomeprazole","Nexium"],["Pantoprazole","Somac"],["Omeprazole","Losec, Acimax"],["Rabeprazole","Pariet"],["Lansoprazole","Zoton FasTab"],["Famotidine","Pepcidine"]]},
+eye:{t:"Glaucoma eye drops",a:"CONTINUE",k:"green",w:"Use on the morning of surgery",s:"Keep using them and bring the drops to hospital.",n:"Omission risks a rise in intraocular pressure.",f:"Topical timolol is systemically absorbed and can contribute to bradycardia.",i:[["Latanoprost","Xalatan, Latanox"],["Timolol","Timoptol, Tenopt"],["Bimatoprost","Lumigan"],["Brimonidine","Alphagan"],["Dorzolamide/timolol","Cosopt"],["Brinzolamide","Azopt"]]},
+pop:{t:"Progestogen-only contraception",a:"CONTINUE",k:"green",w:"No change needed",s:"No need to stop — these do not raise clot risk.",n:"Unlike combined oestrogen products, progestogen-only methods carry no meaningful VTE risk.",i:[["Levonorgestrel IUD","Mirena, Kyleena"],["Etonogestrel implant","Implanon NXT"],["Medroxyprogesterone depot","Depo-Provera, Depo-Ralovera"],["Norethisterone","Noriday, Primolut N"],["Drospirenone","Slinda"],["Levonorgestrel tablet","Microlut"]]},
+acei:{t:"ACE inhibitors",a:"USUALLY SKIP",k:"amber",w:"Last dose the night before",s:"Skip the morning dose — unless you take it for heart failure.",n:"Withholding the morning dose limits intraoperative hypotension in controlled hypertension before major surgery.",f:"Continue if the indication is heart failure with reduced ejection fraction. Evidence for either approach is weak — follow local policy.",i:[["Perindopril","Coversyl, Perindo"],["Ramipril","Tritace, Ramace"],["Enalapril","Renitec, Amprace"],["Lisinopril","Zestril, Lisodur"],["Quinapril","Accupril"],["Trandolapril","Gopten"],["Fosinopril","Monopril"],["Captopril","Capoten"]]},
+arb:{t:"Angiotensin receptor blockers",a:"USUALLY SKIP",k:"amber",w:"Last dose the night before",s:"Skip the morning dose — unless you take it for heart failure.",n:"Withholding the morning dose limits intraoperative hypotension in controlled hypertension before major surgery.",f:"Continue if the indication is heart failure with reduced ejection fraction.",i:[["Irbesartan","Avapro, Karvea"],["Candesartan","Atacand, Candesar"],["Telmisartan","Micardis, Pritor"],["Valsartan","Diovan"],["Olmesartan","Olmetec"],["Losartan","Cozaar"]]},
+diur:{t:"Diuretics",a:"SKIP MORNING",k:"amber",w:"Last dose the night before",s:"Skip the morning dose.",n:"Reduces intraoperative hypotension and awkward bladder filling.",f:"Check electrolytes preoperatively, particularly potassium with loop diuretics and spironolactone.",i:[["Frusemide","Lasix, Urex"],["Hydrochlorothiazide","Dithiazide"],["Indapamide","Natrilix SR, Dapa-tabs"],["Chlorthalidone","Hygroton"],["Spironolactone","Aldactone, Spiractin"],["Eplerenone","Inspra"],["Amiloride","Midamor"],["Bumetanide","Burinex"]]},
+met:{t:"Metformin",a:"SKIP MORNING",k:"amber",w:"Last dose the night before",s:"Skip the morning dose.",n:"Withhold with all other non-insulin glucose-lowering agents on the day of surgery.",f:"Post-operatively, withhold if eGFR is below 45 (CKD stage 3B or worse) until renal function is confirmed.",i:[["Metformin","Diabex, Diaformin, Formet, Glucophage"],["Metformin XR","Diabex XR, Diaformin XR"]]},
+su:{t:"Sulfonylureas",a:"SKIP MORNING",k:"amber",w:"Last dose the night before",s:"Skip the morning dose — high risk of a hypo while fasting.",n:"Significant hypoglycaemia risk in a fasting patient.",i:[["Gliclazide","Diamicron MR, Glyade"],["Glimepiride","Amaryl, Diapride"],["Glipizide","Minidiab"],["Glibenclamide","Daonil, Glimel"]]},
+dpp4:{t:"DPP-4 inhibitors",a:"SKIP MORNING",k:"amber",w:"Last dose the night before",s:"Skip the morning dose.",n:"Withhold on the day with all other non-insulin agents.",f:"Combination products also contain metformin — Janumet, Galvumet, Trajentamet, Kombiglyze.",i:[["Sitagliptin","Januvia"],["Vildagliptin","Galvus"],["Saxagliptin","Onglyza"],["Linagliptin","Trajenta"],["Alogliptin","Nesina"]]},
+antacid:{t:"Particulate antacids",a:"SKIP MORNING",k:"amber",w:"Last dose the night before",s:"Skip on the morning of surgery.",n:"Particulate antacids worsen lung injury if aspirated. Sodium citrate is the non-particulate alternative used in theatre.",i:[["Aluminium/magnesium hydroxide","Mylanta, Gaviscon"],["Calcium carbonate","Quick-Eze, Gastrogel"],["Magnesium trisilicate","Mucaine"],["Alginate preparations","Gaviscon Dual Action"]]},
+iron:{t:"Oral iron",a:"SKIP MORNING",k:"amber",w:"Last dose the night before",s:"Skip on the morning of surgery.",n:"Iron infusions for preoperative anaemia are a separate pathway and should be completed well ahead of surgery.",i:[["Ferrous sulfate","Ferro-Gradumet, FGF"],["Ferrous fumarate","Ferro-tab"],["Ferrous gluconate","Fefol"],["Iron polymaltose","Maltofer"]]},
+asa:{t:"Aspirin",a:"USUALLY CONTINUE",k:"blue",w:"Keep taking unless told otherwise",s:"Keep taking unless specifically told to stop — essential if you have stents.",n:"Continue for secondary prevention and in stented patients.",f:"Cease only for procedures where bleeding would be catastrophic (intracranial, posterior eye, some spinal), or on cardiology advice.",i:[["Aspirin low dose","Cartia, Astrix, Cardiprin, Solprin"],["Aspirin + dipyridamole","Asasantin SR"]]},
+p2y12:{t:"P2Y12 inhibitors",a:"CONSULT",k:"blue",w:"3–7 days before, depending on agent",s:"Do not stop on your own if you have stents — cardiology must agree first.",n:"Clopidogrel 5–7 days, prasugrel 7 days, ticagrelor 3–5 days before surgery.",f:"Cardiology input is mandatory if coronary stents are present. Elective surgery is usually deferred until the mandatory dual antiplatelet period is complete.",i:[["Clopidogrel","Plavix, Iscover, Piax"],["Prasugrel","Effient"],["Ticagrelor","Brilinta"]]},
+warf:{t:"Warfarin",a:"CONSULT",k:"blue",w:"Stop 5 days before",s:"Stop 5 days before. You will need an INR blood test on the morning of surgery.",n:"Check INR on the morning of surgery.",f:"Bridging with LMWH is reserved for genuinely high thrombotic risk — mechanical valve, VTE within 3 months, prior thromboembolism on interruption. It is not routine.",i:[["Warfarin","Coumadin, Marevan"]]},
+doac:{t:"Direct oral anticoagulants",a:"CONSULT",k:"blue",w:"1 day (minor) or 2 days (major) before",s:"Stop 1 day before minor surgery, 2 days before major. No injections needed in between.",n:"Extend for renal impairment. Dabigatran is the most renally cleared — up to 4 days if CrCl below 50.",f:"THANZ 2025: no LMWH bridging is needed. Resume therapeutic dose 48–72 hours post-op, with thromboprophylaxis in the interim.",i:[["Apixaban","Eliquis"],["Rivaroxaban","Xarelto"],["Edoxaban","Lixiana"],["Dabigatran","Pradaxa"]]},
+sglt2:{t:"SGLT2 inhibitors",a:"CEASE 3 DAYS",k:"red",w:"Skip the 2 days before plus the day of surgery",s:"Skip for 3 days — the 2 days before and the day of surgery.",n:"Day-stay procedures without bowel prep: omit on the day only, and minimise fasting either side.",f:"Combination products withdraw a second drug at the same time — prescribe it separately or expect hyperglycaemia. Check fingerprick BLOOD ketones (not urine) on the day; above 1.0 mmol/L needs an urgent blood gas. Euglycaemic DKA occurs at a normal BGL. Restart only once eating and drinking normally.",i:[["Dapagliflozin","Forxiga"],["Empagliflozin","Jardiance"],["Ertugliflozin","Steglatro"],["Dapagliflozin + metformin","Xigduo XR"],["Empagliflozin + metformin","Jardiamet"],["Ertugliflozin + metformin","Segluromet"],["Empagliflozin + linagliptin","Glyxambi"],["Dapagliflozin + saxagliptin","Qtern"],["Ertugliflozin + sitagliptin","Steglujan"]]},
+nsaid_s:{t:"Short-acting NSAIDs",a:"CEASE 2 DAYS",k:"red",w:"Stop 2 days before",s:"Stop 2 days before. Paracetamol is fine to continue.",n:"Platelet effect resolves within about 48 hours for these agents.",f:"Celecoxib (Celebrex) is COX-2 selective with minimal platelet effect and can often be continued — confirm with the surgical team.",i:[["Ibuprofen","Nurofen, Brufen"],["Diclofenac","Voltaren, Fenac"],["Ketoprofen","Orudis"],["Indomethacin","Indocid"]]},
+nsaid_l:{t:"Long-acting NSAIDs",a:"CEASE 7 DAYS",k:"red",w:"Stop 7 days before",s:"Stop 7 days before. Paracetamol is fine to continue.",n:"Longer half-life means platelet effects persist well beyond 48 hours.",i:[["Naproxen","Naprosyn, Inza"],["Piroxicam","Feldene, Mobilis"],["Meloxicam","Mobic, Movalis"],["Tenoxicam","Tilcotil"]]},
+herbal:{t:"Herbal supplements",a:"CEASE 7 DAYS",k:"red",nb:1,w:"Stop 7 days before",s:"Stop all supplements 7 days before — most increase bleeding.",n:"Patients often do not consider these 'medications' — ask directly.",f:"St John's wort induces CYP3A4 and alters anaesthetic and analgesic metabolism. Kava and valerian potentiate sedation.",i:[["Ginkgo biloba","platelet inhibition"],["Garlic","platelet inhibition"],["Ginseng","platelet inhibition, hypoglycaemia"],["Fish oil / omega-3","platelet inhibition"],["St John's wort","CYP3A4 induction"],["Vitamin E","platelet inhibition"],["Turmeric / curcumin","platelet inhibition"],["Echinacea","immune modulation"],["Kava","sedation, hepatotoxicity"],["Valerian","sedation"]]},
+pde5:{t:"PDE5 inhibitors",a:"CEASE 24–48 H",k:"red",w:"Stop 24 h before, 48 h for tadalafil",s:"Stop 24 hours before — 48 hours for tadalafil.",n:"Risk of profound hypotension with anaesthetic agents and nitrates.",i:[["Sildenafil","Viagra, Vedafil"],["Tadalafil","Cialis"],["Vardenafil","Levitra"],["Avanafil","Spedra"]]},
+lith:{t:"Lithium",a:"WITHHOLD 24 H",k:"red",w:"Skip the day before major surgery",s:"Skip the day before major surgery. A blood level check is needed.",n:"For minor surgery it may reasonably be continued. Lithium prolongs neuromuscular blockade — flag to the anaesthetist either way.",i:[["Lithium carbonate","Lithicarb, Quilonum SR"]]},
+coc:{t:"Combined contraceptives and oral HRT",a:"CEASE 4 WEEKS",k:"red",w:"Stop 4 weeks before major surgery",s:"Stop 4 weeks before major surgery. Arrange alternative contraception now.",n:"Restart no earlier than 2 weeks after full mobilisation.",f:"Transdermal oestrogen (Estradot, Climara) carries lower VTE risk and is often continued. Tamoxifen decisions belong to the oncology team.",i:[["Ethinyloestradiol + levonorgestrel","Levlen, Microgynon, Monofeme"],["Ethinyloestradiol + norethisterone","Brevinor, Norimin"],["Ethinyloestradiol + drospirenone","Yaz, Yasmin"],["Ethinyloestradiol + desogestrel","Marvelon"],["Ethinyloestradiol + cyproterone","Diane-35, Brenda-35"],["Vaginal ring","NuvaRing"],["Oestradiol oral","Progynova, Estrofem"],["Conjugated oestrogens","Premarin"],["Tibolone","Livial"]]},
+glp1:{t:"GLP-1 and GLP-1/GIP agonists",a:"DO NOT STOP",k:"green",nb:1,w:"Keep taking — clear fluids for 24 h before",s:"Keep taking. Clear fluids only for the 24 hours before, then the usual 6-hour fast.",n:"ADS/ANZCA/GESA/NACOS (April 2025) advise against stopping. Manage aspiration risk with diet and airway planning, not cessation.",f:"A daily GLP-1 taken for diabetes is still skipped on the morning of surgery, like other diabetes drugs. If therapy has already lapsed for 4 or more half-lives, the effect on gastric emptying can be assumed gone.",i:[["Semaglutide","Ozempic, Wegovy — weekly, t½ 5.7–6.7 d"],["Dulaglutide","Trulicity — weekly, t½ 4.7–5.5 d"],["Tirzepatide","Mounjaro — weekly, t½ 4.2–6.1 d"],["Liraglutide","Victoza, Saxenda — daily, t½ 12.6–14.3 h"]]},
+basal:{t:"Long-acting basal insulin",a:"CONTINUE",k:"green",w:"Take the usual dose on the morning",s:"Take your usual dose at the usual time, including the morning of surgery.",n:"Reduce by 20% only if there has been recent overnight hypoglycaemia.",i:[["Glargine","Optisulin, Toujeo, Semglee"],["Detemir","Levemir"],["Degludec","Tresiba"]]},
+nph:{t:"Intermediate-acting basal insulin",a:"CONTINUE",k:"green",w:"Take the usual dose on the morning",s:"Take your usual dose at the usual time.",n:"Reduce by 20% only if there has been recent overnight hypoglycaemia.",i:[["Isophane (NPH)","Protaphane"],["Isophane (NPH)","Humulin NPH"]]},
+bolus:{t:"Mealtime insulin",a:"SKIP WHILE FASTING",k:"amber",w:"Skip meal doses while fasting",s:"Skip your meal doses while fasting.",n:"Correction doses may be given for BGL above 12 mmol/L using the usual sensitivity factor — not repeated within 3 hours.",i:[["Aspart","NovoRapid"],["Faster aspart","Fiasp"],["Lispro","Humalog"],["Glulisine","Apidra"]]},
+mixed:{t:"Pre-mixed insulin",a:"HALVE MORNING DOSE",k:"amber",w:"Half the usual morning dose",s:"Usual dose the night before. On the day, take half the morning dose and skip lunch.",n:"Resume the usual regimen from that evening if eating.",f:"Co-formulated degludec/aspart (Ryzodeg 70/30) is handled differently — delay the morning dose to lunchtime if able to eat, otherwise to the evening.",i:[["Aspart biphasic","NovoMix 30"],["Lispro biphasic","Humalog Mix25, Mix50"],["Human biphasic","Mixtard 30/70"],["Degludec/aspart","Ryzodeg 70/30"]]},
+pump:{t:"Insulin pump",a:"CONTINUE BASAL",k:"green",w:"Keep the basal rate running",s:"Keep the pump running. Bring a printout of your settings.",n:"Line and set change 24 hours before surgery. Continue the basal infusion throughout surgery.",f:"If the patient will remain nil by mouth post-operatively, an IV insulin–glucose infusion is recommended instead.",i:[["Insulin pump","Medtronic MiniMed, Tandem t:slim, Ypsomed mylife YpsoPump"]]},
+csdmard:{t:"Conventional synthetic DMARDs",a:"CONTINUE",k:"green",w:"No change needed",s:"Keep taking — stopping risks a flare and does not reduce infection.",n:"No increase in infection or wound complications when continued through surgery.",i:[["Methotrexate","Methoblastin, Trexate"],["Hydroxychloroquine","Plaquenil"],["Sulfasalazine","Salazopyrin"],["Leflunomide","Arava, Arabloc"],["Azathioprine","Imuran, Azapin"]]},
+biologic:{t:"Biologic DMARDs",a:"TIME THE CYCLE",k:"amber",w:"Book surgery at the end of the dosing interval",s:"Book surgery at the end of your dosing interval rather than stopping.",n:"Resume once the wound is healing and there is no infection, typically around 14 days.",i:[["Adalimumab","Humira, Amgevita, Hyrimoz"],["Etanercept","Enbrel, Brenzys"],["Infliximab","Remicade, Inflectra"],["Golimumab","Simponi"],["Certolizumab","Cimzia"],["Rituximab","Mabthera, Riximyo"],["Tocilizumab","Actemra"],["Ustekinumab","Stelara"],["Vedolizumab","Entyvio"],["Secukinumab","Cosentyx"],["Abatacept","Orencia"]]},
+jak:{t:"JAK inhibitors",a:"STOP 3 DAYS",k:"red",w:"Stop 3 days before",s:"Stop 3 days before surgery.",n:"Short half-life, so a brief interruption is sufficient.",i:[["Tofacitinib","Xeljanz"],["Baricitinib","Olumiant"],["Upadacitinib","Rinvoq"],["Filgotinib","Jyseleca"]]},
+transplant:{t:"Transplant immunosuppression",a:"NEVER STOP",k:"green",w:"No change without the transplant unit",s:"Never stop. The transplant unit must know about the surgery.",n:"Levels and IV substitution are planned before the day of surgery.",i:[["Tacrolimus","Prograf, Advagraf"],["Ciclosporin","Neoral, Sandimmun"],["Mycophenolate","CellCept, Myfortic"],["Sirolimus","Rapamune"],["Everolimus","Certican"]]},
+
+hydral:{t:"Direct vasodilators",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal with a sip of water.",n:"Continue. Reflex tachycardia is expected — the anaesthetist should know.",i:[["Hydralazine","Alphapress"],["Minoxidil","Loniten"]]},
+alpha:{t:"Alpha-blockers",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal — but tell the surgeon if you are having cataract surgery.",n:"Continue. Watch for intraoperative hypotension.",f:"Tamsulosin and related agents cause intraoperative floppy iris syndrome. The ophthalmic surgeon must be told even if the drug was stopped months ago.",i:[["Prazosin","Minipress"],["Terazosin","Hytrin"],["Doxazosin","Cardura"],["Tamsulosin","Flomaxtra"],["Silodosin","Urorec"],["Alfuzosin","Xatral SR"]]},
+centact:{t:"Centrally acting antihypertensives",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal. Never stop these abruptly.",n:"Abrupt withdrawal causes severe rebound hypertension.",i:[["Moxonidine","Physiotens"],["Methyldopa","Aldomet"],["Clonidine","Catapres"]]},
+arni:{t:"Sacubitril + valsartan (ARNI)",a:"USUALLY SKIP",k:"amber",w:"Last dose the night before",s:"Skip the morning dose.",n:"Withhold on the day like an ACE inhibitor or ARB — marked hypotension risk under anaesthesia.",f:"Must not be given within 36 hours of an ACE inhibitor.",i:[["Sacubitril + valsartan","Entresto"]]},
+ivab:{t:"Ivabradine",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue. Expect a low resting heart rate.",i:[["Ivabradine","Coralan"]]},
+antiarr:{t:"Class I antiarrhythmics",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue. Narrow therapeutic index — check electrolytes preoperatively.",i:[["Flecainide","Tambocor"],["Disopyramide","Rythmodan"],["Mexiletine","unbranded"]]},
+lipid:{t:"Other lipid-lowering agents",a:"NO ACTION",k:"green",w:"No change needed",s:"Take as normal. Nothing to do.",n:"No perioperative implications.",i:[["Ezetimibe","Ezetrol"],["Ezetimibe + simvastatin","Vytorin"],["Fenofibrate","Lipidil"],["Gemfibrozil","Lopid"],["Evolocumab","Repatha"],["Alirocumab","Praluent"],["Inclisiran","Leqvio"],["Colestyramine","Questran Lite"]]},
+pah:{t:"Pulmonary hypertension therapy",a:"NEVER STOP",k:"green",w:"Continue without interruption",s:"Never stop these, even for a day.",n:"Interruption can precipitate life-threatening rebound pulmonary hypertension.",f:"Sildenafil and tadalafil prescribed for pulmonary hypertension are CONTINUED. The 24–48 hour cessation rule applies only to erectile dysfunction use.",i:[["Bosentan","Tracleer"],["Macitentan","Opsumit"],["Ambrisentan","Volibris"],["Riociguat","Adempas"],["Sildenafil (PAH)","Revatio"],["Tadalafil (PAH)","Adcirca"],["Epoprostenol","Flolan"],["Treprostinil","Remodulin"],["Selexipag","Uptravi"]]},
+lmwh:{t:"Heparins and fondaparinux",a:"CONSULT",k:"blue",w:"Timing depends on dose and neuraxial plan",s:"Your team will tell you exactly when to stop.",n:"Prophylactic enoxaparin: 12 hours before a neuraxial block. Therapeutic dose: 24 hours.",f:"Fondaparinux has a longer offset — 36–42 hours for prophylactic dosing before neuraxial block. Follow ANZCA and ASRA neuraxial timing.",i:[["Enoxaparin","Clexane"],["Dalteparin","Fragmin"],["Fondaparinux","Arixtra"],["Unfractionated heparin","Heparin sodium"]]},
+txa:{t:"Tranexamic acid",a:"CONTINUE",k:"green",w:"No change needed",s:"Take as normal — this reduces bleeding.",n:"Frequently also given intraoperatively.",i:[["Tranexamic acid","Cyklokapron"]]},
+resp2:{t:"Other respiratory agents",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal and bring inhalers to theatre.",n:"Continue. Theophylline has a narrow therapeutic index.",i:[["Montelukast","Singulair"],["Theophylline","Nuelin SR"],["Omalizumab","Xolair"],["Mepolizumab","Nucala"],["Benralizumab","Fasenra"],["Dupilumab","Dupixent"],["Elexacaftor + tezacaftor + ivacaftor","Trikafta"]]},
+fibrosis:{t:"Antifibrotics",a:"CONSULT",k:"blue",w:"Withhold nintedanib before surgery",s:"Nintedanib must be stopped — it stops wounds healing.",n:"Nintedanib is antiangiogenic and impairs wound healing; withhold before elective surgery and restart once healed. Pirfenidone is generally continued.",i:[["Nintedanib","Ofev"],["Pirfenidone","Esbriet"]]},
+ms:{t:"Multiple sclerosis therapy",a:"CONTINUE",k:"green",w:"No change without neurology",s:"Keep taking. Tell the anaesthetist which agent you are on.",n:"Continue oral agents. Infusion agents are timed with the neurology team.",f:"Fingolimod causes bradycardia and lymphopenia — flag it to the anaesthetist.",i:[["Fingolimod","Gilenya"],["Dimethyl fumarate","Tecfidera"],["Teriflunomide","Aubagio"],["Natalizumab","Tysabri"],["Ocrelizumab","Ocrevus"],["Cladribine","Mavenclad"],["Glatiramer","Copaxone"],["Interferon beta","Avonex, Rebif, Betaferon"]]},
+myas:{t:"Myasthenia gravis therapy",a:"NEVER STOP",k:"green",w:"Continue, including the morning",s:"Never miss a dose. The anaesthetist must know you have myasthenia.",n:"Continue pyridostigmine. Myasthenic patients have unpredictable and prolonged responses to neuromuscular blockers.",f:"Sugammadex is preferred for reversal. Discuss well before the day of surgery.",i:[["Pyridostigmine","Mestinon"],["Neostigmine","unbranded"]]},
+dementia:{t:"Dementia medications",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue — cessation worsens confusion.",f:"Cholinesterase inhibitors prolong suxamethonium and antagonise non-depolarising blockers. Tell the anaesthetist.",i:[["Donepezil","Aricept"],["Rivastigmine","Exelon"],["Galantamine","Reminyl"],["Memantine","Ebixa"]]},
+migraine:{t:"Migraine therapy",a:"CONTINUE",k:"green",w:"No change needed",s:"Take as normal.",n:"Continue preventives and acute agents.",i:[["Sumatriptan","Imigran"],["Rizatriptan","Maxalt"],["Erenumab","Aimovig"],["Galcanezumab","Emgality"],["Fremanezumab","Ajovy"],["Pizotifen","Sandomigran"]]},
+spasm:{t:"Antispasticity agents",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Never stop, especially if you have a baclofen pump.",n:"Continue. These potentiate anaesthetic sedation.",f:"Intrathecal baclofen must NEVER be interrupted — abrupt withdrawal causes a life-threatening syndrome. Confirm the pump is functioning.",i:[["Baclofen","Lioresal, Clofen"],["Tizanidine","Sirdalud"],["Dantrolene","Dantrium"]]},
+antiemetic:{t:"Antiemetics and prokinetics",a:"CONTINUE",k:"green",w:"No change needed",s:"Take as normal.",n:"Continue.",f:"Avoid metoclopramide and prochlorperazine in Parkinson's disease.",i:[["Metoclopramide","Maxolon"],["Domperidone","Motilium"],["Ondansetron","Zofran"],["Prochlorperazine","Stemetil"],["Aprepitant","Emend"]]},
+tca:{t:"Tricyclic antidepressants",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue. Note anticholinergic effects, QT prolongation, and exaggerated response to sympathomimetics.",i:[["Amitriptyline","Endep"],["Nortriptyline","Allegron"],["Dothiepin","Dothep"],["Imipramine","Tofranil"],["Clomipramine","Anafranil"],["Doxepin","Deptran"]]},
+othad:{t:"Other antidepressants",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue.",i:[["Mirtazapine","Avanza, Mirtazon"],["Agomelatine","Valdoxan"],["Vortioxetine","Brintellix"],["Bupropion","Prexaton, Zyban"],["Reboxetine","Edronax"]]},
+depot:{t:"Depot antipsychotics",a:"CONTINUE",k:"green",w:"Keep the usual injection schedule",s:"Keep to your usual injection schedule.",n:"Continue. Note QT prolongation.",i:[["Paliperidone","Invega Sustenna, Trinza"],["Aripiprazole","Abilify Maintena"],["Risperidone","Risperdal Consta"],["Zuclopenthixol","Clopixol"],["Flupentixol","Fluanxol"],["Haloperidol decanoate","Haldol Decanoate"]]},
+adhd:{t:"ADHD stimulants",a:"SKIP MORNING",k:"amber",w:"Skip on the day of surgery",s:"Skip your dose on the morning of surgery.",n:"Sympathomimetic effects — hypertension, tachycardia and arrhythmia risk under anaesthesia.",f:"Atomoxetine and guanfacine are non-stimulants. Guanfacine causes rebound hypertension if stopped abruptly, so continue it.",i:[["Methylphenidate","Ritalin, Concerta"],["Lisdexamfetamine","Vyvanse"],["Dexamfetamine","dexamfetamine tablets"],["Atomoxetine","Strattera"],["Guanfacine","Intuniv"]]},
+naltrex:{t:"Naltrexone",a:"CEASE 72 H",k:"red",w:"Stop 72 hours before",s:"Stop 3 days before — it blocks pain relief after surgery.",n:"Naltrexone blocks opioid receptors and renders standard opioid analgesia ineffective.",f:"Also present in the weight-loss combination Contrave. Implants last far longer — involve the acute pain service early.",i:[["Naltrexone","ReVia"],["Naltrexone + bupropion","Contrave"]]},
+alcdep:{t:"Alcohol dependence therapy",a:"CONSULT",k:"blue",w:"Disulfiram needs stopping",s:"Disulfiram should be stopped before surgery. Acamprosate can continue.",n:"Disulfiram interacts with alcohol-containing preparations and causes hypotension; cease around 10 days before. Acamprosate needs no change.",i:[["Acamprosate","Campral"],["Disulfiram","Antabuse"]]},
+opioid:{t:"Opioid analgesics",a:"CONTINUE",k:"green",w:"Take as normal; patches stay on",s:"Keep taking your usual dose. Leave patches on.",n:"Abrupt cessation causes withdrawal and worse postoperative pain. Baseline requirements continue on top of surgical analgesia.",f:"Tell the anaesthetist the exact daily dose — tolerance substantially changes the postoperative plan.",i:[["Oxycodone","Endone, OxyContin, Targin"],["Morphine","MS Contin, Kapanol, Ordine"],["Hydromorphone","Jurnista, Dilaudid"],["Fentanyl patch","Durogesic"],["Buprenorphine patch","Norspan"],["Tapentadol","Palexia SR"],["Tramadol","Tramal, Zydol"],["Codeine","Panadeine Forte"]]},
+oud:{t:"Opioid dependence therapy",a:"NEVER STOP",k:"green",w:"Continue at the usual dose",s:"Do not stop. Bring your dosing details — the pain team will plan around it.",n:"Continue buprenorphine and methadone at the usual dose. Stopping worsens pain control and precipitates withdrawal.",f:"Long-acting depot buprenorphine cannot be reversed — the acute pain service must be involved before the day of surgery.",i:[["Buprenorphine + naloxone","Suboxone"],["Buprenorphine depot","Buvidal, Sublocade"],["Methadone","Biodone, Physeptone"]]},
+cannabis:{t:"Medicinal cannabis",a:"CONTINUE",k:"green",w:"No change, but disclose it",s:"Keep taking, but make sure the anaesthetist knows.",n:"Chronic use increases anaesthetic requirements and may worsen postoperative nausea and pain.",i:[["Cannabidiol (CBD)","Epidyolex, compounded oils"],["THC preparations","various"],["Nabiximols","Sativex"]]},
+gaba:{t:"Gabapentinoids",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue. Additive sedation with anaesthetic agents; abrupt cessation causes withdrawal.",i:[["Gabapentin","Neurontin, Nupentin"],["Pregabalin","Lyrica"]]},
+gout:{t:"Gout therapy",a:"CONTINUE",k:"green",w:"No change needed",s:"Keep taking — stopping can trigger an attack.",n:"Continue.",f:"Surgery itself commonly precipitates gout. Do not start or stop allopurinol around the operation.",i:[["Allopurinol","Progout, Zyloprim"],["Febuxostat","Adenuric"],["Colchicine","Colgout, Lengout"],["Probenecid","Pro-Cid"]]},
+bone:{t:"Osteoporosis therapy",a:"CONTINUE",k:"green",w:"No change needed",s:"Keep taking. Tell the team if jaw or dental surgery is planned.",n:"Relevant to jaw and dental surgery because of medication-related osteonecrosis of the jaw.",f:"Do not delay a denosumab dose — missed dosing causes rebound vertebral fractures. Coordinate timing with the prescriber.",i:[["Alendronate","Fosamax"],["Risedronate","Actonel"],["Zoledronic acid","Aclasta"],["Denosumab","Prolia, Xgeva"],["Teriparatide","Forteo"],["Romosozumab","Evenity"]]},
+ralox:{t:"Raloxifene",a:"CEASE 4 WEEKS",k:"red",w:"Stop 4 weeks before major surgery",s:"Stop 4 weeks before major surgery — clot risk.",n:"Selective oestrogen receptor modulator with VTE risk comparable to oral oestrogen.",i:[["Raloxifene","Evista"]]},
+ibd:{t:"IBD maintenance therapy",a:"CONTINUE",k:"green",w:"No change needed",s:"Keep taking — stopping risks a flare.",n:"Continue. Biologics for IBD are handled under biologic DMARDs.",i:[["Mesalazine","Mezavant, Pentasa, Salofalk"],["Sulfasalazine","Salazopyrin"],["Budesonide","Entocort"]]},
+giother:{t:"Other GI medicines",a:"NO ACTION",k:"green",w:"No change needed",s:"Take as normal. Nothing to do.",n:"No perioperative implications.",i:[["Loperamide","Imodium, Gastro-Stop"],["Macrogol","Movicol, Osmolax"],["Docusate + senna","Coloxyl with Senna"],["Lactulose","Actilax, Duphalac"],["Ursodeoxycholic acid","Ursofalk"],["Pancreatic enzymes","Creon"],["Octreotide","Sandostatin"]]},
+wtloss:{t:"Weight-loss medicines (non-GLP-1)",a:"CEASE",k:"red",w:"Stop at least 1 week before",s:"Stop before surgery.",n:"Phentermine is sympathomimetic — arrhythmia and hypertension risk; cease at least 1 week. Orlistat impairs absorption of fat-soluble vitamins including vitamin K.",f:"Contrave contains naltrexone, which blocks opioid analgesia — see the naltrexone entry.",i:[["Phentermine","Duromine, Metermine"],["Orlistat","Xenical"],["Naltrexone + bupropion","Contrave"]]},
+hepbc:{t:"Hepatitis B and C antivirals",a:"NEVER STOP",k:"green",w:"Continue without interruption",s:"Never stop — interrupting hepatitis B treatment can cause a dangerous flare.",n:"Continue throughout the perioperative period.",i:[["Entecavir","Baraclude"],["Tenofovir","Viread, Vemlidy"],["Glecaprevir + pibrentasvir","Maviret"],["Sofosbuvir + velpatasvir","Epclusa"]]},
+antithy:{t:"Antithyroid drugs",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Never stop — risk of thyroid storm.",n:"Continue carbimazole or propylthiouracil. Uncontrolled thyrotoxicosis is a reason to defer elective surgery.",i:[["Carbimazole","Neo-Mercazole"],["Propylthiouracil","PTU"]]},
+pituitary:{t:"Pituitary and adrenal agents",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue. Desmopressin needs careful fluid and sodium monitoring perioperatively.",i:[["Desmopressin","Minirin, DDAVP"],["Cabergoline","Dostinex"],["Bromocriptine","Parlodel"],["Somatropin","Genotropin, Norditropin"],["Fludrocortisone","Florinef"]]},
+testo:{t:"Testosterone",a:"CONTINUE",k:"green",w:"No change needed",s:"Take as normal.",n:"Continue. Note polycythaemia and possible increased VTE risk — check FBC.",i:[["Testosterone undecanoate","Reandron 1000"],["Testosterone enantate","Primoteston Depot"],["Testosterone gel","Testogel, Androforte"]]},
+hrtpatch:{t:"Transdermal oestrogen",a:"CONTINUE",k:"green",w:"Patches can usually stay on",s:"Patches can usually stay on — lower clot risk than tablets.",n:"Transdermal oestrogen avoids first-pass metabolism and carries substantially lower VTE risk than oral HRT.",i:[["Oestradiol patch","Estradot, Climara"],["Oestradiol gel","Sandrena"]]},
+renalmed:{t:"Renal and dialysis medicines",a:"CONTINUE",k:"green",w:"Skip phosphate binders while fasting",s:"Take as normal. Skip phosphate binders on the morning while you are fasting.",n:"Phosphate binders are taken with food, so they are simply omitted while fasting.",f:"Time surgery relative to dialysis. Check potassium on the day.",i:[["Sevelamer","Renagel, Renvela"],["Lanthanum","Fosrenol"],["Calcitriol","Rocaltrol"],["Cinacalcet","Sensipar"],["Epoetin","Eprex"],["Darbepoetin","Aranesp"],["Sodium zirconium","Lokelma"],["Sodium polystyrene","Resonium A"],["Tolvaptan","Jinarc"]]},
+haem:{t:"Haematology medicines",a:"CONSULT",k:"blue",w:"Confirm with haematology",s:"Check with your haematologist before surgery.",n:"Several cause cytopenias — check FBC preoperatively.",i:[["Hydroxycarbamide","Hydrea"],["Eltrombopag","Revolade"],["Romiplostim","Nplate"],["Deferasirox","Exjade, Jadenu"],["Danazol","Danocrine"]]},
+abx:{t:"Antibiotics",a:"NO ACTION",k:"green",w:"Finish the course as prescribed",s:"Finish your course as prescribed. Nothing to change.",n:"Continue. Tell the team what you are taking so surgical prophylaxis is chosen sensibly.",f:"Linezolid has monoamine oxidase inhibitor activity — flag it. Rifampicin is a potent CYP inducer and alters anaesthetic drug handling and warfarin control.",i:[["Amoxicillin","Amoxil"],["Amoxicillin + clavulanate","Augmentin Duo"],["Cefalexin","Keflex"],["Doxycycline","Vibramycin, Doryx"],["Azithromycin","Zithromax"],["Roxithromycin","Rulide"],["Trimethoprim","Alprim"],["Trimethoprim + sulfamethoxazole","Bactrim"],["Metronidazole","Flagyl"],["Ciprofloxacin","Ciproxin"],["Norfloxacin","Noroxin"],["Nitrofurantoin","Macrodantin"],["Clindamycin","Dalacin C"],["Flucloxacillin","Flopen"],["Linezolid","Zyvox"],["Rifampicin","Rifadin, Rimycin"]]},
+antifung:{t:"Antifungals",a:"NO ACTION",k:"green",w:"Finish the course as prescribed",s:"Take as normal. Nothing to change.",n:"Continue.",f:"Azoles are potent CYP3A4 inhibitors and prolong the effect of midazolam and some opioids.",i:[["Fluconazole","Diflucan"],["Itraconazole","Sporanox"],["Voriconazole","Vfend"],["Posaconazole","Noxafil"],["Terbinafine","Lamisil"],["Nystatin","Nilstat"]]},
+antivir:{t:"Antivirals",a:"NO ACTION",k:"green",w:"Finish the course as prescribed",s:"Take as normal. Nothing to change.",n:"Continue.",f:"Ritonavir-boosted combinations are strong CYP3A4 inhibitors — flag to the anaesthetist.",i:[["Valaciclovir","Valtrex"],["Aciclovir","Zovirax"],["Famciclovir","Famvir"],["Oseltamivir","Tamiflu"],["Nirmatrelvir + ritonavir","Paxlovid"]]},
+tbrx:{t:"Tuberculosis therapy",a:"NEVER STOP",k:"green",w:"Continue without interruption",s:"Never interrupt TB treatment.",n:"Continue the full regimen.",f:"Rifampicin is a potent enzyme inducer — it accelerates metabolism of many anaesthetic and analgesic drugs, and of warfarin and the combined pill.",i:[["Isoniazid","Isotamine"],["Rifampicin","Rifadin, Rimycin"],["Ethambutol","Myambutol"],["Pyrazinamide","Zinamide"],["Rifampicin combinations","Rifinah, Rifater"]]},
+chemo:{t:"Cytotoxic chemotherapy",a:"CONSULT",k:"blue",w:"Timing set by the oncology team",s:"Your oncologist and surgeon will time surgery around your cycle.",n:"Elective surgery is usually scheduled away from the neutrophil nadir, typically 10–14 days after a cycle. Check FBC before surgery.",i:[["Fluorouracil","5-FU"],["Capecitabine","Xeloda"],["Oxaliplatin","Eloxatin"],["Carboplatin","Paraplatin"],["Cisplatin","unbranded"],["Docetaxel","Taxotere"],["Paclitaxel","Taxol, Abraxane"],["Doxorubicin","Adriamycin"],["Cyclophosphamide","Endoxan"],["Gemcitabine","Gemzar"],["Irinotecan","Camptosar"]]},
+antiangio:{t:"Antiangiogenic cancer therapy",a:"CEASE",k:"red",w:"Withhold well before surgery",s:"These must be stopped before surgery — they stop wounds healing.",n:"Impaired wound healing, dehiscence, bleeding and bowel perforation. Bevacizumab needs 4–6 weeks before major surgery; oral TKIs typically 1–2 weeks depending on half-life.",f:"Restart only once the wound has fully healed. Oncology must set the interval.",i:[["Bevacizumab","Avastin, Mvasi"],["Sunitinib","Sutent"],["Sorafenib","Nexavar"],["Pazopanib","Votrient"],["Regorafenib","Stivarga"],["Lenvatinib","Lenvima"],["Axitinib","Inlyta"],["Cabozantinib","Cabometyx"],["Ramucirumab","Cyramza"]]},
+btk:{t:"BTK inhibitors",a:"CEASE 3–7 DAYS",k:"red",w:"Withhold 3–7 days before",s:"Stop 3–7 days before — these cause significant bleeding.",n:"BTK inhibitors cause platelet dysfunction and clinically significant surgical bleeding. Withhold 3 days for minor and up to 7 days for major surgery.",i:[["Ibrutinib","Imbruvica"],["Acalabrutinib","Calquence"],["Zanubrutinib","Brukinsa"]]},
+checkpoint:{t:"Checkpoint inhibitors",a:"CONSULT",k:"blue",w:"Usually continued",s:"Usually continued — but tell the team, as these can affect your adrenal glands and thyroid.",n:"Screen for immune-related adverse events. Hypophysitis and adrenal insufficiency change perioperative steroid needs; also consider colitis, pneumonitis and thyroiditis.",i:[["Pembrolizumab","Keytruda"],["Nivolumab","Opdivo"],["Atezolizumab","Tecentriq"],["Durvalumab","Imfinzi"],["Ipilimumab","Yervoy"]]},
+hormca:{t:"Hormonal cancer therapy",a:"CONSULT",k:"blue",w:"Oncology decides",s:"Do not stop on your own — your oncologist decides.",n:"Tamoxifen raises VTE risk; whether to interrupt for major surgery is an oncology decision balanced against cancer risk. Aromatase inhibitors and androgen deprivation are continued.",f:"Abiraterone is given with prednisolone — do not omit the steroid.",i:[["Tamoxifen","Nolvadex, Genox"],["Anastrozole","Arimidex"],["Letrozole","Femara"],["Exemestane","Aromasin"],["Goserelin","Zoladex"],["Leuprorelin","Lucrin, Eligard"],["Degarelix","Firmagon"],["Abiraterone","Zytiga"],["Enzalutamide","Xtandi"],["Bicalutamide","Cosudex"]]},
+targeted:{t:"Targeted oral cancer therapy",a:"CONSULT",k:"blue",w:"Oncology decides",s:"Do not stop on your own — check with your oncologist.",n:"Most kinase inhibitors are continued, but many cause myelosuppression, QT prolongation or bleeding. Oncology should confirm for each agent.",f:"Dasatinib causes platelet dysfunction. CDK4/6 inhibitors cause neutropenia — check FBC.",i:[["Osimertinib","Tagrisso"],["Erlotinib","Tarceva"],["Alectinib","Alecensa"],["Imatinib","Glivec"],["Dasatinib","Sprycel"],["Nilotinib","Tasigna"],["Palbociclib","Ibrance"],["Ribociclib","Kisqali"],["Abemaciclib","Verzenio"],["Olaparib","Lynparza"],["Venetoclax","Venclexta"]]},
+imid:{t:"Immunomodulatory agents (IMiDs)",a:"CEASE",k:"red",w:"Withhold before surgery",s:"Stop before surgery — very high clot risk.",n:"Very high VTE risk, particularly combined with surgical immobility. Withhold perioperatively and ensure thromboprophylaxis.",i:[["Lenalidomide","Revlimid"],["Thalidomide","Thalomid"],["Pomalidomide","Pomalyst"]]},
+isotret:{t:"Isotretinoin",a:"CEASE",k:"red",w:"Stop well before elective skin surgery",s:"Stop well before any planned skin surgery — it affects healing and scarring.",n:"Associated with atypical scarring and delayed re-epithelialisation. Traditionally 6 months before elective dermatological or laser procedures, though the evidence for this interval is debated.",i:[["Isotretinoin","Roaccutane, Oratane"]]},
+urol:{t:"Urological medicines",a:"CONTINUE",k:"green",w:"Take on the morning of surgery",s:"Take as normal.",n:"Continue.",f:"Anticholinergic bladder agents add to postoperative delirium and urinary retention risk in older patients.",i:[["Finasteride","Proscar, Propecia"],["Dutasteride","Avodart"],["Oxybutynin","Ditropan"],["Solifenacin","Vesicare"],["Mirabegron","Betmiga"],["Desmopressin","Minirin"]]},
+antihist:{t:"Antihistamines",a:"NO ACTION",k:"green",w:"No change needed",s:"Take as normal. Nothing to do.",n:"No perioperative implications. Sedating agents add to postoperative drowsiness.",i:[["Cetirizine","Zyrtec"],["Loratadine","Claratyne"],["Fexofenadine","Telfast"],["Desloratadine","Aerius"],["Promethazine","Phenergan"]]},
+simple:{t:"Simple analgesics",a:"NO ACTION",k:"green",w:"Continue right up to surgery",s:"Paracetamol is fine to continue right up to surgery.",n:"Paracetamol needs no interruption.",f:"Celecoxib is COX-2 selective with minimal platelet effect and can often be continued — confirm with the surgical team.",i:[["Paracetamol","Panadol, Panamax"],["Paracetamol + codeine","Panadeine Forte"],["Celecoxib","Celebrex"]]},
+vits:{t:"Vitamins and minerals",a:"NO ACTION",k:"green",w:"No change needed",s:"Take as normal — except vitamin E and fish oil, which stop 7 days before.",n:"Most supplements need no action.",f:"Vitamin E and fish oil inhibit platelets — see the herbal supplements entry. High-dose vitamin K alters warfarin control.",i:[["Multivitamins","Centrum, Blackmores"],["Vitamin D","Ostelin, Cal-D-Forte"],["Calcium carbonate","Caltrate"],["Folic acid","Megafol"],["Vitamin B12","Neo-B12"],["Magnesium","various"],["Melatonin","Circadin"]]},
+topical:{t:"Topical preparations",a:"NO ACTION",k:"green",w:"No change needed",s:"Continue, but do not apply creams to the operative site on the day.",n:"No perioperative implications.",i:[["Topical corticosteroids","Elocon, Diprosone"],["Emollients","QV, Dermeze"],["Topical antifungals","Lamisil cream"],["Topical NSAIDs","Voltaren Emulgel"]]},
+nrt:{t:"Smoking cessation therapy",a:"CONTINUE",k:"green",w:"No change needed",s:"Keep using patches or gum — quitting before surgery genuinely improves healing.",n:"Continue nicotine replacement and varenicline.",i:[["Nicotine patch","Nicabate, Nicorette"],["Varenicline","Champix"],["Bupropion","Zyban"]]}
+};
+
+const C={green:["var(--green-bg)","var(--green)"],amber:["var(--amber-bg)","var(--amber)"],
+blue:["var(--blue-bg)","var(--blue)"],red:["var(--red-bg)","var(--red)"]};
+
+const IDX=[];
+for(const key in D){
+  const d=D[key];
+  d.i.forEach(function(pair,n){
+    IDX.push({q:pair[0].toLowerCase(),label:pair[0],sub:pair[1],key:key,n:n});
+    if(!d.nb){
+      pair[1].split(/,\s*/).forEach(function(b){
+        b=b.trim(); if(!b) return;
+        IDX.push({q:b.toLowerCase(),label:b,sub:pair[0]+" · "+d.t,key:key,n:n,brand:1});
+      });
+    }
+  });
+  IDX.push({q:d.t.toLowerCase(),label:d.t,sub:d.i.length+" medicines in this class",key:key,n:-1,cls:1});
+}
+
+const q=document.getElementById('q'),ac=document.getElementById('ac'),
+      ans=document.getElementById('ans'),clr=document.getElementById('clr');
+let hits=[],sel=-1;
+
+function esc(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+function hl(text,term){
+  const p=text.toLowerCase().indexOf(term);
+  if(p<0) return esc(text);
+  return esc(text.slice(0,p))+'<mark>'+esc(text.slice(p,p+term.length))+'</mark>'+esc(text.slice(p+term.length));
+}
+
+function search(v){
+  const seen={},out=[];
+  IDX.forEach(function(e){
+    const p=e.q.indexOf(v);
+    if(p<0) return;
+    const id=e.key+'|'+e.label.toLowerCase();
+    if(seen[id]) return; seen[id]=1;
+    out.push({e:e,rank:(p===0?0:1)+(e.cls?0.4:0)});
+  });
+  out.sort(function(a,b){return a.rank-b.rank||a.e.label.length-b.e.label.length;});
+  return out.slice(0,9).map(function(o){return o.e;});
+}
+
+function draw(v){
+  if(!hits.length){ac.innerHTML='<div class="noopt">No match for “'+esc(v)+'”. Try the generic name, or browse the sections below.</div>';ac.classList.add('on');return;}
+  ac.innerHTML=hits.map(function(e,n){
+    const d=D[e.key];
+    return '<div class="opt'+(n===sel?' sel':'')+'" data-n="'+n+'" role="option">'+
+      '<div><div class="nm">'+hl(e.label,v)+'</div><div class="sub">'+esc(e.sub)+'</div></div>'+
+      '<span class="pill" style="background:'+C[d.k][0]+';color:'+C[d.k][1]+'">'+d.a+'</span></div>';
+  }).join('');
+  ac.classList.add('on');
+  q.setAttribute('aria-expanded','true');
+}
+
+function show(key,n){
+  const d=D[key];
+  const pair=(n!=null&&n>=0)?d.i[n]:null;
+  const title=pair?pair[0]:d.t;
+  const meta=pair?
+      (d.nb?'':'<b>'+esc(pair[1])+'</b> · ')+esc(d.t)
+    : d.i.length+' medicines in this class';
+  const sibs=d.i.filter(function(x,j){return j!==n;}).map(function(x,j){
+    const realIndex=d.i.indexOf(x);
+    return '<button class="sib" data-k="'+key+'" data-n="'+realIndex+'">'+esc(x[0])+'</button>';
+  }).join('');
+  ans.innerHTML=
+    '<div class="ans-top">'+
+      '<span class="ans-badge" style="background:'+C[d.k][0]+';color:'+C[d.k][1]+'">'+d.a+'</span>'+
+      '<h3 class="ans-name">'+esc(title)+'</h3>'+
+      '<div class="ans-meta">'+meta+(pair&&d.nb?' — '+esc(pair[1]):'')+'</div>'+
+    '</div>'+
+    '<div class="ans-grid">'+
+      '<div class="ans-cell"><div class="ans-lab">What to tell the patient</div><div class="ans-val">'+esc(d.s)+'</div></div>'+
+      '<div class="ans-cell"><div class="ans-lab">Timing</div><div class="ans-val">'+esc(d.w)+'</div></div>'+
+    '</div>'+
+    '<div class="ans-note">'+esc(d.n)+(d.f?'<span class="warn">'+esc(d.f)+'</span>':'')+'</div>'+
+    (sibs?'<div class="ans-sibs"><div class="ans-lab">Also in this class</div><div class="sibchips">'+sibs+'</div></div>':'');
+  ans.classList.add('on');
+  ac.classList.remove('on');
+  q.setAttribute('aria-expanded','false');
+  clr.style.display='block';
+}
+
+q.addEventListener('input',function(){
+  const v=q.value.trim().toLowerCase();
+  clr.style.display=v?'block':'none';
+  if(v.length<2){ac.classList.remove('on');return;}
+  hits=search(v);sel=hits.length?0:-1;draw(v);
+});
+q.addEventListener('keydown',function(e){
+  if(!ac.classList.contains('on'))return;
+  if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,hits.length-1);draw(q.value.trim().toLowerCase());}
+  else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);draw(q.value.trim().toLowerCase());}
+  else if(e.key==='Enter'&&sel>=0&&hits[sel]){e.preventDefault();const h=hits[sel];q.value=h.label;show(h.key,h.n);}
+  else if(e.key==='Escape'){ac.classList.remove('on');}
+});
+clr.addEventListener('click',function(){
+  q.value='';ac.classList.remove('on');ans.classList.remove('on');
+  clr.style.display='none';q.focus();
+});
+
+document.addEventListener('click',function(e){
+  const o=e.target.closest('.opt');
+  if(o){const h=hits[+o.dataset.n];q.value=h.label;show(h.key,h.n);return;}
+  const s=e.target.closest('.sib');
+  if(s){const d=D[s.dataset.k];q.value=d.i[+s.dataset.n][0];show(s.dataset.k,+s.dataset.n);
+    ans.scrollIntoView({behavior:'smooth',block:'start'});return;}
+  const b=e.target.closest('.cls');
+  if(b){q.value=D[b.dataset.c].t;show(b.dataset.c,-1);
+    ans.scrollIntoView({behavior:'smooth',block:'center'});return;}
+  if(!e.target.closest('.searchbar'))ac.classList.remove('on');
+});
+</script>
+</body>
+</html>

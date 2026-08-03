@@ -1,7 +1,7 @@
 /* Medical Knowledge Base — engine.
    You should not normally need to edit this file. Content lives in data/*.json. */
 
-const S = { subjects: [], views: [], entries: [], byId: {}, index: [], hits: [], sel: -1, loaded: false };
+const S = { subjects: [], views: [], pages: [], entries: [], byId: {}, index: [], hits: [], sel: -1, loaded: false };
 
 const $  = (s, r) => (r || document).querySelector(s);
 const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
@@ -42,6 +42,7 @@ async function boot() {
       });
     });
   });
+  S.pages = manifest.pages || [];
   buildViews(manifest.views || []);
   buildIndex();
   S.loaded = true;
@@ -175,6 +176,17 @@ function renderHome() {
      it stays out of the grid until its first entry is tagged into it */
   const shown = S.views.filter(v => v.sections.length)
     .concat(S.subjects.filter(s => !s.hidden));
+
+  /* "pages" in index.json are standalone HTML files that live alongside the app
+     and are simply linked from the grid. They have their own CSS, their own
+     script and their own data, so nothing here can affect them and nothing in
+     them can affect this. Used for the pre-op guide. */
+  const pages = (S.pages || []).map(p =>
+    '<a class="subj" style="border-top-color:var(--' + (p.tone || 'blue') + ')" href="' + esc(p.href) + '">' +
+      '<h3>' + esc(p.title) + '</h3>' +
+      '<p>' + esc(p.blurb || '') + '</p>' +
+      '<div class="meta">' + esc(p.meta || 'Standalone page') + '</div></a>').join('');
+
   const cards = shown.map(sub => {
     const n = (sub.sections || []).reduce((a, s) => a + (s.entries || []).length, 0);
     return '<button class="subj" style="border-top-color:var(--' + (sub.tone || 'blue') + ')" ' +
@@ -183,8 +195,8 @@ function renderHome() {
       '<p>' + esc(sub.blurb || '') + '</p>' +
       '<div class="meta">' + (sub.sections || []).length + ' sections · ' + n + ' entries</div></button>';
   }).join('');
-  $('#view').innerHTML = shown.length
-    ? '<div class="grid">' + cards + '</div>'
+  $('#view').innerHTML = (shown.length || pages)
+    ? '<div class="grid">' + cards + pages + '</div>'
     : '<div class="empty">No subjects yet. Add a file to <b>data/</b> and list it in <b>data/index.json</b>.</div>';
 }
 

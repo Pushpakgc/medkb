@@ -1,8 +1,8 @@
-const VERSION = 'medkb-v6';
+const VERSION = 'medkb-v7';
 const SHELL = VERSION + '-shell';
 const FONTS = VERSION + '-fonts';
 const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest',
-  './icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon.png','./data/index.json'];
+  './icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon.png','./data/index.json','./preop.html'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL)

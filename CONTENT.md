@@ -30,20 +30,49 @@ entries by tag and groups them into sections by a second tag:
 "title": "Cardiovascular" }` when the tag is an abbreviation. Groups not named in
 `order` are appended alphabetically, so content is never silently dropped.
 
-### Pre-op is sealed off — do not re-entangle it
+### Pre-op is a separate page — not part of the knowledge base at all
 
-`preop-au.json` is a **normal, visible subject** with its own card, and it is
-deliberately isolated from everything else. It mirrors the standalone Preop site:
-ten grouped entries following that site's own sections, not one card per drug.
+`preop.html` is **Pushpak's original standalone HTML guide, dropped in verbatim.**
+It has its own CSS, its own JavaScript and its own data baked into the file. The
+engine does not read it, render it, index it or know anything about its contents.
 
-**The rule, decided August 2026 and not to be quietly reversed:**
+This is deliberate and it is the strongest possible separation: there is no shared
+code path, so neither side can break or restyle the other. It also means the layout
+Pushpak likes — the horizontal day-column countdown, the badge legend row, the drug
+rows with status pills — is preserved exactly, rather than approximated by the
+engine's card system.
+
+**How it is wired in.** `data/index.json` gained a `pages` array, and `renderHome`
+renders each entry as an ordinary-looking card that is really just a link:
+
+```json
+"pages": [
+  { "id": "preop", "title": "Pre-op medications", "tone": "amber",
+    "href": "./preop.html", "meta": "Standalone guide · own page" }
+]
+```
+
+`sw.js` caches `./preop.html` so it works offline like everything else.
+
+**The one modification to the original file** is a small "← Knowledge base" link
+above the header, with a comment marking it. Delete those lines to restore the file
+byte-for-byte.
+
+**The rules:**
 
 | | |
 |---|---|
-| Tags | `disc:perioperative` only. **No `sys:` tags** — pre-op must not appear in any system view. |
-| Links | Pre-op entries link only to other pre-op entries. No pharmacology entry links to a pre-op entry, and vice versa. |
-| System views | Their `order` arrays contain no Perioperative section. |
+| Editing pre-op | Edit `preop.html` directly. Nothing in `data/` affects it. |
+| Editing the knowledge base | Edit `data/*.json`. Nothing there affects `preop.html`. |
+| Search | Pre-op content is **not** in the global index. Searching `warfarin` returns pharmacology only. That is intended. |
 | Prose | Pharmacology entries carry **no pre-op instructions**. |
+
+Earlier attempts ported pre-op into the schema — first as ten grouped entries, then
+as 51 per-drug cards tagged into the system views. Both were reverted. The schema
+could hold the content but not the layout, and tagging it into the system views
+meant pre-op advice surfaced next to the pharmacology, which is exactly what was
+not wanted. If a future session is tempted to "bring pre-op into the knowledge base
+properly" — that has been tried twice. Don't.
 
 **Where the line falls inside a drug entry.** Keep facts that are true of the drug
 regardless of surgery; remove the instruction about what to do before an operation.

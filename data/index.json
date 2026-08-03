@@ -3,7 +3,6 @@
   "eyebrow": "Personal reference · exam & daily use",
   "footer": "**Personal working reference — not a protocol.** Always confirm against current guidance and local policy.",
   "subjects": [
-    "preop-au.json",
     "pharm-general.json",
     "pharm-ans.json",
     "pharm-cvs.json",
@@ -11,6 +10,16 @@
     "pharm-git.json",
     "pharm-cns.json",
     "pharm-endo.json"
+  ],
+  "pages": [
+    {
+      "id": "preop",
+      "title": "Pre-op medications",
+      "blurb": "What to tell the patient about each medication before elective surgery.",
+      "tone": "amber",
+      "href": "./preop.html",
+      "meta": "Standalone guide · own page"
+    }
   ],
   "views": [
     {

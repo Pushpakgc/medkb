@@ -85,12 +85,18 @@ const ok = (cond, msg) => { console.log(`  ${cond ? '✓' : '✗'} ${msg}`); if 
 
   /* views route */
   console.log('\n  ROUTING\n');
-  for (const id of ['pharmacology', 'sys-cardiovascular', 'sys-autonomic', 'preop-au']) {
+  for (const id of ['pharmacology', 'sys-cardiovascular', 'sys-autonomic', 'sys-gastrointestinal']) {
     window.location.hash = '#/subject/' + id;
     window.dispatchEvent(new window.Event('hashchange'));
     const rows = (view().match(/class="row"/g) || []).length;
     ok(rows > 0, `#/subject/${id} renders ${rows} rows`);
   }
+  window.location.hash = '#/';
+  window.dispatchEvent(new window.Event('hashchange'));
+  const pageCard = doc.querySelector('a.subj[href="./preop.html"]');
+  ok(!!pageCard, 'pre-op renders as a link to its own standalone page, not a routed subject');
+  ok(!S.byId['preop-countdown'], 'no pre-op entries are loaded into the knowledge base index');
+
   window.location.hash = '#/tag/high-yield';
   window.dispatchEvent(new window.Event('hashchange'));
   ok((view().match(/class="row"/g) || []).length > 0, '#/tag/high-yield renders');
@@ -102,7 +108,7 @@ const ok = (cond, msg) => { console.log(`  ${cond ? '✓' : '✗'} ${msg}`); if 
     ['gerota', null, 'a term with no entry returns nothing (control)'],
     ['dumbbells', 'muscarinic-actions', 'mnemonic via aka'],
     ['epinephrine', 'adrenaline', 'synonym via aka'],
-    ['ozempic', 'preop-glp1', 'brand name via aka'],
+    ['ozempic', 'glp1-agonists', 'brand name via aka'],
     ['cockcroft', 'creatinine-clearance', 'eponym via aka'],
     ['hoffman', 'hofmann-elimination', 'common misspelling captured in aka'],
     ['xanthopsia', 'digoxin', 'distinctive clinical sign, added to aka'],
