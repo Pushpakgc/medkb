@@ -1,7 +1,7 @@
 {
   "id": "pharm-cvs",
   "title": "Pharmacology · Cardiovascular",
-  "blurb": "Antihypertensives, antianginals and inotropes.",
+  "blurb": "Antihypertensives, antianginals, antithrombotics, antiarrhythmics and inotropes.",
   "tone": "red",
   "hidden": true,
   "reviewed": "2026-08",
@@ -16,7 +16,10 @@
           "aka": [
             "antihypertensives",
             "blood pressure drugs",
-            "drugs for hypertension"
+            "drugs for hypertension",
+            "PRIL",
+            "CHLOR",
+            "ABCD"
           ],
           "status": {
             "label": "OVERVIEW",
@@ -75,6 +78,10 @@
             {
               "label": "The first-dose problem",
               "value": "ACE inhibitors and α₁-blockers can both cause a marked first-dose fall in pressure — worst in the volume-depleted or diuretic-treated patient."
+            },
+            {
+              "label": "Mnemonics",
+              "value": "**PRIL** — the ACE inhibitors share the suffix: **P**erindopril, **R**amipril, **I**midapril, **L**isinopril, and also enalapril and captopril. **CHLOR** — the thiazides and thiazide-likes: **CH**lorothiazide, hydroch**LOR**othiazide, ch**LOR**thalidone, metolazone. **ABCD** — the first-line classes: **A**CE inhibitor or ARB, **B**eta-blocker, **C**alcium channel blocker, **D**iuretic."
             }
           ],
           "tags": [
@@ -96,7 +103,8 @@
           "aka": [
             "beta blocker",
             "b-blocker",
-            "beta-adrenoceptor antagonist"
+            "beta-adrenoceptor antagonist",
+            "cardioselective"
           ],
           "status": {
             "label": "CLASS",
@@ -135,6 +143,10 @@
             {
               "label": "Why they are contraindicated in variant angina",
               "value": "Blocking β₂-mediated coronary vasodilation leaves α₁-mediated vasoconstriction unopposed, which can worsen coronary spasm."
+            },
+            {
+              "label": "Mnemonic — the cardioselective agents",
+              "value": "**ACE** — **A**tenolol, **C**ardioselective metoprolol, **E**smolol. A weak mnemonic, and easily confused with ACE inhibitors, but it is the one the revision material uses. Bisoprolol and nebivolol are also cardioselective and are not in it."
             }
           ],
           "itemsLabel": "Agents",
@@ -702,7 +714,8 @@
             "glyceryl trinitrate",
             "nitroglycerin",
             "isosorbide mononitrate",
-            "nitrates"
+            "nitrates",
+            "3 N's"
           ],
           "status": {
             "label": "CLASS",
@@ -729,6 +742,10 @@
             {
               "label": "Adverse effects",
               "value": "Throbbing headache (most common, often limits use), flushing, postural hypotension, reflex tachycardia, methaemoglobinaemia at very high dose."
+            },
+            {
+              "label": "Mnemonic — the three nitrates",
+              "value": "**3 N's** — **N**itroglycerin (glyceryl trinitrate), isosorbide di**N**itrate, isosorbide mono**N**itrate."
             }
           ],
           "warning": "Nitrates with a **PDE-5 inhibitor** — sildenafil, tadalafil, vardenafil — cause profound, refractory hypotension. Both raise cGMP by different routes. Allow 24 hours after sildenafil or vardenafil and 48 hours after tadalafil. Ask about it explicitly before giving GTN to a man with chest pain; he will not volunteer it. Also avoid nitrates in severe aortic stenosis, hypertrophic obstructive cardiomyopathy and right ventricular infarction, where cardiac output depends on preload.",
@@ -810,6 +827,827 @@
             "beta-blockers",
             "creatinine-clearance",
             "volume-of-distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Antithrombotics",
+      "entries": [
+        {
+          "id": "antiplatelets",
+          "title": "Antiplatelet drugs",
+          "subtitle": "aspirin · P2Y12 inhibitors · GPIIb/IIIa",
+          "aka": [
+            "antiplatelet",
+            "antiplatelets",
+            "aspirin",
+            "acetylsalicylic acid",
+            "clopidogrel",
+            "Plavix",
+            "Iscover",
+            "ticagrelor",
+            "Brilinta",
+            "prasugrel",
+            "Effient",
+            "dipyridamole",
+            "Persantin",
+            "Asasantin",
+            "abciximab",
+            "eptifibatide",
+            "tirofiban",
+            "GPIIb/IIIa inhibitor",
+            "dual antiplatelet therapy",
+            "DAPT",
+            "thromboxane A2",
+            "COX-1",
+            "P2Y12",
+            "A Big C",
+            "CYP2C19",
+            "clopidogrel resistance"
+          ],
+          "status": {
+            "label": "DRUG CLASS",
+            "tone": "violet"
+          },
+          "summary": "Block platelet activation. Effect outlasts the drug for irreversible agents.",
+          "facts": [
+            {
+              "label": "Where each acts in platelet activation",
+              "value": "**Aspirin** blocks thromboxane A2 generation. **P2Y12 inhibitors** block ADP-mediated activation. **GPIIb/IIIa inhibitors** block the final common pathway — fibrinogen cross-linking of adjacent platelets. Blocking two different pathways is why dual antiplatelet therapy is more than additive."
+            },
+            {
+              "label": "Why low-dose aspirin",
+              "value": "Aspirin **irreversibly** acetylates COX-1. The platelet has no nucleus and cannot resynthesise the enzyme, so the effect lasts the platelet's **7–10 day lifespan**. Low doses (75–150 mg) inhibit platelet COX-1 while largely sparing endothelial COX-2 and its prostacyclin — higher doses lose that selectivity without gaining benefit."
+            },
+            {
+              "label": "Clopidogrel is a prodrug, and that matters",
+              "value": "It requires **two-step hepatic activation, largely by CYP2C19**. Around 2–14% of people are poor metabolisers depending on ancestry, and get little antiplatelet effect. Omeprazole and esomeprazole inhibit CYP2C19 and blunt it further — pantoprazole is preferred when a proton pump inhibitor is needed alongside."
+            },
+            {
+              "label": "Ticagrelor is different",
+              "value": "**Not a prodrug and reversibly bound.** Faster onset, more consistent effect, and superior to clopidogrel in acute coronary syndrome (PLATO). Costs: **twice-daily dosing**, a characteristic **dyspnoea** in around 15% that is not cardiac and usually settles, ventricular pauses, and a requirement that concurrent **aspirin be kept at or below 100 mg** — higher doses abolish its benefit."
+            },
+            {
+              "label": "Prasugrel",
+              "value": "A prodrug but activated in a single step, so more potent and more predictable than clopidogrel. More bleeding. **Contraindicated after prior stroke or TIA**, and dose-reduced or avoided over 75 years or under 60 kg."
+            },
+            {
+              "label": "Dipyridamole",
+              "value": "Inhibits phosphodiesterase and adenosine reuptake. Weak alone; used with aspirin in **secondary stroke prevention**. Headache is common and dose-limiting. Being a vasodilator, it is also used as a pharmacological stress agent — and it potentiates adenosine."
+            },
+            {
+              "label": "Reversal — there essentially isn't one",
+              "value": "No specific antidote. **Platelet transfusion** helps to a degree for aspirin and clopidogrel, because the transfused platelets are unaffected by drug already bound irreversibly. It is **much less effective for ticagrelor**, which is reversibly bound and circulates freely, inhibiting transfused platelets as well. Tranexamic acid and desmopressin are adjuncts."
+            },
+            {
+              "label": "Mnemonic — the two-drug core of DAPT",
+              "value": "**A BIG C** — **A**spirin plus a **BIG C**lopidogrel-class agent (clopidogrel, ticagrelor or prasugrel). One COX inhibitor plus one P2Y12 inhibitor is the standard pairing."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Drug",
+              "Target",
+              "Reversible?",
+              "Note"
+            ],
+            "rows": [
+              [
+                "**Aspirin**",
+                "COX-1 → thromboxane A2",
+                "**No**",
+                "Effect lasts the platelet lifespan; the cornerstone agent"
+              ],
+              [
+                "Clopidogrel",
+                "P2Y12",
+                "No",
+                "Prodrug, CYP2C19-dependent, variable response"
+              ],
+              [
+                "**Ticagrelor**",
+                "P2Y12",
+                "**Yes**",
+                "Preferred in ACS; BD dosing; dyspnoea; cap aspirin at 100 mg"
+              ],
+              [
+                "Prasugrel",
+                "P2Y12",
+                "No",
+                "Most potent; contraindicated after stroke or TIA"
+              ],
+              [
+                "Dipyridamole",
+                "PDE and adenosine reuptake",
+                "Yes",
+                "Secondary stroke prevention; headache"
+              ],
+              [
+                "GPIIb/IIIa inhibitors",
+                "Fibrinogen receptor",
+                "Varies",
+                "IV only, in the catheter laboratory; abciximab is the longest acting"
+              ]
+            ]
+          },
+          "warning": "Bleeding risk rises steeply with combinations. Adding an anticoagulant to dual antiplatelet therapy — so-called triple therapy — carries a **major bleeding rate several times that of any single agent**, and current practice is to keep any such period as short as the indication allows. Note also that the antiplatelet effect of the irreversible agents is a property of the **platelet pool, not the plasma drug level**: stopping the drug does nothing until new platelets are made, at roughly 10% of the pool per day.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "anticoagulants",
+            "thrombolytics",
+            "myocardial-infarction",
+            "atrial-fibrillation",
+            "ppis",
+            "cyp450",
+            "drug-interactions"
+          ]
+        },
+        {
+          "id": "anticoagulants",
+          "title": "Anticoagulants",
+          "subtitle": "heparins · warfarin · direct oral anticoagulants",
+          "aka": [
+            "anticoagulant",
+            "anticoagulants",
+            "heparin",
+            "unfractionated heparin",
+            "UFH",
+            "low molecular weight heparin",
+            "LMWH",
+            "enoxaparin",
+            "Clexane",
+            "dalteparin",
+            "fondaparinux",
+            "warfarin",
+            "Coumadin",
+            "Marevan",
+            "INR",
+            "vitamin K antagonist",
+            "DOAC",
+            "NOAC",
+            "dabigatran",
+            "Pradaxa",
+            "rivaroxaban",
+            "Xarelto",
+            "apixaban",
+            "Eliquis",
+            "edoxaban",
+            "protamine",
+            "idarucizumab",
+            "Praxbind",
+            "andexanet alfa",
+            "prothrombinex",
+            "HIT",
+            "heparin induced thrombocytopenia",
+            "warfarin skin necrosis",
+            "antithrombin"
+          ],
+          "status": {
+            "label": "DRUG CLASS",
+            "tone": "violet"
+          },
+          "summary": "Act on the coagulation cascade, not platelets. Each has its own reversal problem.",
+          "facts": [
+            {
+              "label": "The distinction that matters first",
+              "value": "Anticoagulants act on **clotting factors**; antiplatelets act on **platelets**. Arterial thrombus is platelet-rich and white — treated with antiplatelets. Venous thrombus is fibrin-rich and red — treated with anticoagulants. **Atrial fibrillation is the exception that catches people out**: the stasis-generated clot in the left atrium is fibrin-rich, so it needs anticoagulation, and aspirin is inadequate."
+            },
+            {
+              "label": "Heparin's mechanism",
+              "value": "Heparin does not itself inactivate anything — it **binds antithrombin and accelerates it roughly a thousand-fold**. Unfractionated heparin is long enough to bridge antithrombin to thrombin, so it inhibits **factor IIa and Xa about equally**. Low molecular weight heparin is too short to bridge, so it acts **predominantly on Xa**."
+            },
+            {
+              "label": "Why that changes the monitoring",
+              "value": "Because UFH inhibits thrombin, it prolongs the **APTT** and can be titrated against it. LMWH barely affects the APTT, so it is given by weight without routine monitoring — **anti-Xa levels** are used only in pregnancy, renal impairment, extremes of weight, or in children."
+            },
+            {
+              "label": "Renal clearance separates them",
+              "value": "**LMWH is renally cleared and accumulates in renal impairment**; UFH is not, which is why UFH remains the agent of choice when renal function is poor or unstable. Its short half-life of about an hour and its full reversibility are the other reasons."
+            },
+            {
+              "label": "Warfarin's delayed onset",
+              "value": "Warfarin inhibits **vitamin K epoxide reductase**, depleting factors **II, VII, IX and X** and proteins C and S. Factor VII has the shortest half-life at about 6 hours, so **the INR rises within a day** — but factor II (prothrombin) has a half-life of 60–72 hours, so **true antithrombotic effect takes 3–5 days**. A therapeutic INR on day two does not mean the patient is anticoagulated."
+            },
+            {
+              "label": "The early procoagulant window",
+              "value": "**Protein C has the shortest half-life of all** the vitamin K dependent proteins, at about 8 hours. So the first effect of warfarin is loss of an anticoagulant, producing a **transient procoagulant state** — the mechanism of **warfarin-induced skin necrosis**, and the reason a rapidly acting agent is overlapped at initiation in acute thrombosis."
+            },
+            {
+              "label": "Reversal — know these pairs",
+              "value": "**UFH → protamine**, complete. **LMWH → protamine**, only partial, around 60%. **Fondaparinux → no effective reversal.** **Warfarin → vitamin K plus prothrombinex** (factor concentrate) for serious bleeding; vitamin K alone takes 6–12 hours. **Dabigatran → idarucizumab**, a monoclonal antibody fragment, rapid and complete. **Factor Xa inhibitors → andexanet alfa** where available; prothrombinex is used in practice."
+            },
+            {
+              "label": "Heparin-induced thrombocytopenia",
+              "value": "Type II is an **immune, IgG-mediated reaction to platelet factor 4–heparin complexes**, appearing at **5–10 days**, with a platelet fall of over 50%. The paradox is that it causes **thrombosis, not bleeding**. Commoner with UFH than LMWH. Management is to **stop all heparin — including flushes and coated lines — and start a non-heparin anticoagulant. Do not give platelets**, and do not start warfarin alone, which can precipitate venous limb gangrene."
+            },
+            {
+              "label": "Why warfarin is difficult and DOACs are not",
+              "value": "Warfarin has a **narrow therapeutic index, extensive CYP2C9 and CYP3A4 interactions, high protein binding, and a diet-dependent effect** through dietary vitamin K. DOACs have fixed dosing, few interactions and need no monitoring — but they are **renally cleared to varying degrees** (dabigatran about 80%) and are not interchangeable in severe renal impairment. Warfarin remains the agent for **mechanical heart valves and significant mitral stenosis**, where DOACs are inferior or contraindicated."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Agent",
+              "Target",
+              "Monitoring",
+              "Reversal",
+              "Renal clearance"
+            ],
+            "rows": [
+              [
+                "**Unfractionated heparin**",
+                "Antithrombin → IIa = Xa",
+                "**APTT**",
+                "**Protamine — complete**",
+                "Minimal — usable in renal failure"
+              ],
+              [
+                "**LMWH (enoxaparin)**",
+                "Antithrombin → Xa > IIa",
+                "None routinely; anti-Xa if needed",
+                "Protamine — partial (~60%)",
+                "**Yes — accumulates**"
+              ],
+              [
+                "Fondaparinux",
+                "Antithrombin → Xa only",
+                "None",
+                "**None effective**",
+                "Yes"
+              ],
+              [
+                "**Warfarin**",
+                "Vitamin K epoxide reductase (II, VII, IX, X)",
+                "**INR**",
+                "Vitamin K + prothrombinex",
+                "No — hepatic"
+              ],
+              [
+                "Dabigatran",
+                "Direct thrombin (IIa)",
+                "None routinely",
+                "**Idarucizumab**",
+                "**~80% — the most renally dependent**"
+              ],
+              [
+                "Rivaroxaban, apixaban, edoxaban",
+                "Direct factor Xa",
+                "None routinely",
+                "Andexanet alfa; prothrombinex in practice",
+                "Partial"
+              ]
+            ]
+          },
+          "warning": "Three recurring errors. **Warfarin's INR and its antithrombotic effect are not the same thing** — the INR reflects factor VII, the protection reflects factor II, and they separate by several days. **LMWH accumulates silently in renal impairment**, and a creatinine that looks acceptable in an elderly, low-muscle-mass patient can conceal a substantially reduced clearance — estimate it rather than reading the creatinine alone. And **any unexplained platelet fall between days 5 and 10 of heparin is HIT until proven otherwise**; continuing the heparin while waiting for the assay is the error that costs a limb.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "antiplatelets",
+            "thrombolytics",
+            "atrial-fibrillation",
+            "valvular-heart-disease",
+            "creatinine-clearance",
+            "cyp450",
+            "drug-interactions",
+            "plasma-protein-binding"
+          ]
+        },
+        {
+          "id": "thrombolytics",
+          "title": "Thrombolytic drugs",
+          "subtitle": "fibrinolytics · streptokinase and the plasminogen activators",
+          "aka": [
+            "thrombolytic",
+            "thrombolytics",
+            "fibrinolytic",
+            "fibrinolysis",
+            "streptokinase",
+            "alteplase",
+            "tPA",
+            "tissue plasminogen activator",
+            "Actilyse",
+            "reteplase",
+            "tenecteplase",
+            "Metalyse",
+            "urokinase",
+            "plasminogen",
+            "plasmin",
+            "clot buster",
+            "door to needle"
+          ],
+          "status": {
+            "label": "DRUG CLASS",
+            "tone": "violet"
+          },
+          "summary": "Convert plasminogen to plasmin and dissolve formed clot. Bleeding is the price.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "All of them convert **plasminogen to plasmin**, which digests fibrin and dissolves clot that has already formed. This is what separates them from anticoagulants and antiplatelets, which only prevent clot from forming or extending — **thrombolytics are the only class that removes existing thrombus pharmacologically.**"
+            },
+            {
+              "label": "Fibrin specificity",
+              "value": "**Streptokinase is not fibrin-specific** — it activates circulating plasminogen indiscriminately, producing a systemic lytic state with fibrinogen depletion. **Alteplase, reteplase and tenecteplase preferentially activate plasminogen already bound to fibrin**, concentrating the effect at the clot. Tenecteplase is the most fibrin-specific."
+            },
+            {
+              "label": "Streptokinase's particular problems",
+              "value": "It is a **bacterial protein from Streptococcus**, so it is **antigenic**. Hypotension and allergic reactions are common, and neutralising antibodies persist — it **cannot be given again after about four days and for at least a year**, and prior streptococcal infection can also render it ineffective. Largely superseded, but still encountered where cost dominates."
+            },
+            {
+              "label": "Tenecteplase in practice",
+              "value": "Genetically modified alteplase with a **longer half-life, greater fibrin specificity and resistance to PAI-1**. Given as a **single weight-adjusted bolus** rather than an infusion, which is why it is the agent of choice for pre-hospital and retrieval thrombolysis."
+            },
+            {
+              "label": "Where they are used",
+              "value": "**STEMI** when primary PCI cannot be delivered within the target time — the benefit falls sharply with delay from symptom onset. **Acute ischaemic stroke** within the licensed window, with strict imaging and blood pressure criteria. **Massive pulmonary embolism** with haemodynamic compromise. Occasionally catheter-directed for limb-threatening arterial or extensive iliofemoral venous thrombosis."
+            },
+            {
+              "label": "The absolute contraindications",
+              "value": "**Any prior intracranial haemorrhage** · ischaemic stroke within 3 months · known intracranial neoplasm, aneurysm or arteriovenous malformation · **suspected aortic dissection** · active internal bleeding or a known bleeding diathesis · significant closed head or facial trauma within 3 months · recent intracranial or intraspinal surgery."
+            },
+            {
+              "label": "Reversal",
+              "value": "**Tranexamic acid** is the specific antifibrinolytic. Cryoprecipitate replaces fibrinogen, and fresh frozen plasma replaces consumed factors. There is no true antidote, and the half-lives are short enough that the problem is usually the bleed already caused rather than ongoing drug effect."
+            }
+          ],
+          "warning": "**Intracranial haemorrhage occurs in about 1% of patients given thrombolysis for myocardial infarction**, and it is frequently fatal. The risk is highest in the elderly, in low body weight, in women, and with uncontrolled hypertension. Two errors are specific: **thrombolysing an aortic dissection mistaken for infarction is catastrophic** — which is why a blood pressure difference between arms, tearing pain radiating to the back, or a widened mediastinum must be considered before the drug is given; and thrombolysis is a **substitute for primary PCI, not an alternative to it** — where PCI is available in time, it is the better treatment.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "antiplatelets",
+            "anticoagulants",
+            "myocardial-infarction",
+            "mi-ecg-evolution",
+            "mi-biomarkers"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lipid-lowering",
+      "entries": [
+        {
+          "id": "lipid-lowering-drugs",
+          "title": "Lipid-lowering drugs",
+          "subtitle": "statins · ezetimibe · fibrates · PCSK9 inhibitors",
+          "aka": [
+            "statin",
+            "statins",
+            "HMG-CoA reductase inhibitor",
+            "atorvastatin",
+            "Lipitor",
+            "rosuvastatin",
+            "Crestor",
+            "simvastatin",
+            "Zocor",
+            "pravastatin",
+            "ezetimibe",
+            "Ezetrol",
+            "fibrate",
+            "fenofibrate",
+            "gemfibrozil",
+            "PCSK9 inhibitor",
+            "evolocumab",
+            "Repatha",
+            "alirocumab",
+            "Praluent",
+            "inclisiran",
+            "cholestyramine",
+            "bile acid sequestrant",
+            "icosapent ethyl",
+            "omega-3",
+            "rhabdomyolysis",
+            "statin myopathy",
+            "LDL",
+            "dyslipidaemia",
+            "CHLOR",
+            "plaque stabilisation"
+          ],
+          "status": {
+            "label": "DRUG CLASS",
+            "tone": "violet"
+          },
+          "summary": "Statins do more than lower LDL. The others are add-ons to them.",
+          "facts": [
+            {
+              "label": "How statins work",
+              "value": "They inhibit **HMG-CoA reductase**, the rate-limiting enzyme of hepatic cholesterol synthesis. The fall in intracellular cholesterol **upregulates hepatic LDL receptors**, which clear LDL from the plasma. Most of the LDL lowering comes from that receptor upregulation rather than from reduced synthesis directly."
+            },
+            {
+              "label": "The pleiotropic effects",
+              "value": "Statins improve outcomes faster and further than the LDL fall alone predicts. They **stabilise plaque** — reducing lipid core and inflammation and thickening the fibrous cap — improve endothelial function and reduce thrombogenicity. **This is why a high-intensity statin is started after infarction regardless of the baseline cholesterol**, and why the benefit appears within weeks."
+            },
+            {
+              "label": "High versus moderate intensity",
+              "value": "**High intensity** — atorvastatin 40–80 mg or rosuvastatin 20–40 mg, roughly a 50% LDL reduction. **Moderate** — atorvastatin 10–20 mg, rosuvastatin 5–10 mg, simvastatin 20–40 mg, pravastatin 40 mg. Intensity is chosen by absolute cardiovascular risk, not by the cholesterol number alone."
+            },
+            {
+              "label": "Muscle toxicity",
+              "value": "Myalgia is common and usually tolerable; **rhabdomyolysis is rare but is the reason for the class's caution**. Risk rises with high dose, advanced age, low body mass, hypothyroidism, renal impairment, and interacting drugs. **Gemfibrozil is the worst fibrate to combine with a statin** — fenofibrate is much safer. Simvastatin and atorvastatin are CYP3A4 substrates, so macrolides, azoles, diltiazem, verapamil and grapefruit juice raise their levels; **rosuvastatin and pravastatin are largely not CYP3A4-dependent** and are the usual substitutes."
+            },
+            {
+              "label": "Other statin effects",
+              "value": "Transaminase rise, usually transient and rarely requiring cessation. A small increase in **new-onset type 2 diabetes**, outweighed by cardiovascular benefit in those with an indication. Statins are **contraindicated in pregnancy**."
+            },
+            {
+              "label": "Ezetimibe",
+              "value": "Blocks **NPC1L1**, the intestinal cholesterol transporter, reducing absorption of both dietary and biliary cholesterol. About 15–20% further LDL reduction on top of a statin, with proven added outcome benefit (IMPROVE-IT). Well tolerated, and the usual first add-on."
+            },
+            {
+              "label": "Fibrates",
+              "value": "**PPAR-alpha agonists.** Their main effect is on **triglycerides**, which they lower by 30–50%, with a modest HDL rise. The principal indication is severe hypertriglyceridaemia, largely to **prevent pancreatitis** rather than to prevent cardiovascular events."
+            },
+            {
+              "label": "PCSK9 inhibitors",
+              "value": "**Evolocumab and alirocumab are monoclonal antibodies against PCSK9**, the protein that marks hepatic LDL receptors for degradation. Blocking it means receptors are recycled rather than destroyed, giving a further **50–60% LDL reduction** on top of a statin. Subcutaneous, expensive, and reserved for familial hypercholesterolaemia and very high risk. **Inclisiran** achieves the same target by siRNA, dosed twice yearly."
+            },
+            {
+              "label": "Mnemonic — the thiazides you will see alongside these",
+              "value": "**CHLOR** — **C**hlorothiazide, **H**ydrochlorothiazide, ch**L**orthalidone, **O**ther, **R**elated (metolazone). Kept here because lipid and blood pressure management travel together in the same clinic and the same patient."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Class",
+              "Mechanism",
+              "Mainly lowers",
+              "Chief concern"
+            ],
+            "rows": [
+              [
+                "**Statins**",
+                "HMG-CoA reductase → LDL receptor upregulation",
+                "**LDL (~30–50%)**",
+                "Myopathy, rhabdomyolysis; CYP3A4 interactions for simvastatin and atorvastatin"
+              ],
+              [
+                "Ezetimibe",
+                "NPC1L1 — intestinal absorption",
+                "LDL (~15–20% added)",
+                "Very few; first-line add-on"
+              ],
+              [
+                "Fibrates",
+                "PPAR-alpha agonism",
+                "**Triglycerides (30–50%)**",
+                "Myopathy with statins — gemfibrozil worst; renal impairment"
+              ],
+              [
+                "**PCSK9 inhibitors**",
+                "Monoclonal antibody — prevents LDL receptor degradation",
+                "**LDL (50–60% added)**",
+                "Cost; injection site reactions"
+              ],
+              [
+                "Bile acid sequestrants",
+                "Bind bile acids in gut",
+                "LDL",
+                "**Raise triglycerides**; impair absorption of other drugs and fat-soluble vitamins"
+              ],
+              [
+                "Icosapent ethyl / omega-3",
+                "Reduces hepatic VLDL production",
+                "Triglycerides",
+                "Atrial fibrillation signal at high dose"
+              ]
+            ]
+          },
+          "warning": "Muscle symptoms on a statin are common and **most are not the drug**. Check a **creatine kinase** before stopping: a normal CK with myalgia usually tolerates rechallenge, a switch to rosuvastatin or pravastatin, or alternate-day dosing. Reserve outright cessation for CK above roughly ten times the upper limit, or any suspicion of rhabdomyolysis. **Statins are stopped far too readily**, and the cardiovascular cost of unnecessary discontinuation is real and measurable.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "myocardial-infarction",
+            "hypertension",
+            "antihypertensive-classes",
+            "cyp450",
+            "drug-interactions",
+            "adverse-drug-reactions"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rhythm and contractility",
+      "entries": [
+        {
+          "id": "antiarrhythmics",
+          "title": "Antiarrhythmic drugs",
+          "subtitle": "the Vaughan Williams classes, and what each is actually for",
+          "aka": [
+            "antiarrhythmic",
+            "antiarrhythmics",
+            "Vaughan Williams",
+            "class I",
+            "class II",
+            "class III",
+            "class IV",
+            "quinidine",
+            "procainamide",
+            "disopyramide",
+            "lignocaine",
+            "lidocaine",
+            "mexiletine",
+            "flecainide",
+            "propafenone",
+            "amiodarone",
+            "Cordarone",
+            "sotalol",
+            "dofetilide",
+            "ibutilide",
+            "adenosine",
+            "verapamil",
+            "diltiazem",
+            "magnesium sulfate",
+            "torsades de pointes",
+            "proarrhythmia",
+            "CAST trial",
+            "I Need Big Cars",
+            "rate control",
+            "rhythm control"
+          ],
+          "status": {
+            "label": "DRUG CLASS",
+            "tone": "violet"
+          },
+          "summary": "Four classes by channel. Every one of them can also cause arrhythmia.",
+          "facts": [
+            {
+              "label": "Mnemonic — the four classes in order",
+              "value": "**I NEED BIG CARS** — **I** = sodium channel blockers, **NE**ed = **B**eta blockers (class II), **B**IG = potassium channel blockers (class III), **CARS** = **CA**lcium channel blockers (class IV). Sodium, Beta, Potassium, Calcium."
+            },
+            {
+              "label": "Class I — sodium channel blockers",
+              "value": "All slow phase 0 depolarisation and therefore conduction velocity, but they differ in how much and in what they do to the action potential. **Ia** (quinidine, procainamide, disopyramide) — moderate block, **prolongs** the action potential. **Ib** (lignocaine, mexiletine) — weak block, **shortens** it, and binds preferentially to depolarised or ischaemic tissue, which is why lignocaine works on ventricular arrhythmia in ischaemia. **Ic** (flecainide, propafenone) — strong block, **no change** in action potential duration."
+            },
+            {
+              "label": "Class II — beta-blockers",
+              "value": "Reduce sympathetic drive at the sinoatrial and atrioventricular nodes, slowing rate and AV conduction and reducing automaticity. **The only antiarrhythmic class with a clear mortality benefit after infarction and in heart failure** — a point worth holding, because most of the others reduce arrhythmia without improving survival."
+            },
+            {
+              "label": "Class III — potassium channel blockers",
+              "value": "Block repolarising potassium current, **prolonging the action potential and the refractory period**. Amiodarone, sotalol, dofetilide, ibutilide. The mechanism is inseparable from the risk: prolonging repolarisation prolongs the **QT interval** and predisposes to **torsades de pointes**."
+            },
+            {
+              "label": "Class IV — non-dihydropyridine calcium channel blockers",
+              "value": "Verapamil and diltiazem slow **AV nodal conduction**, giving rate control in atrial fibrillation and flutter and terminating AV nodal re-entrant tachycardia. The dihydropyridines — amlodipine, nifedipine — act on vascular smooth muscle and have **no antiarrhythmic effect at all**."
+            },
+            {
+              "label": "Amiodarone is all four classes at once",
+              "value": "It blocks sodium, potassium and calcium channels and antagonises beta receptors — which is why it is effective across atrial and ventricular arrhythmia, and why it is the agent reached for when the diagnosis is uncertain. It is also **structurally iodine-rich, extremely lipophilic, with a volume of distribution of around 60 L/kg and a half-life of about 50 days.**"
+            },
+            {
+              "label": "Amiodarone toxicity — the reason it is not first line",
+              "value": "**Thyroid** — both hypo- and hyperthyroidism, from the iodine load. **Pulmonary fibrosis**, the most feared, and often insidious. **Hepatitis.** **Corneal microdeposits** in nearly everyone, usually asymptomatic. **Slate-grey photosensitive skin discolouration.** **Peripheral neuropathy.** It also **raises digoxin and warfarin levels substantially** — both need dose reduction when it is started."
+            },
+            {
+              "label": "Adenosine",
+              "value": "Transient complete AV block through A1 receptors, with a **half-life under 10 seconds**. Given as a **rapid bolus into a large proximal vein with an immediate saline flush**, or it is metabolised before it arrives. Causes an alarming but brief flushing, chest tightness and sense of impending doom — warn the patient. **Theophylline and caffeine block it; dipyridamole potentiates it. Avoid in asthma.** It is both treatment for AV nodal re-entrant tachycardia and a diagnostic tool, by unmasking atrial activity in a fast regular rhythm."
+            },
+            {
+              "label": "Flecainide and the CAST trial",
+              "value": "The Cardiac Arrhythmia Suppression Trial gave class Ic drugs to suppress ventricular ectopy after infarction and found **increased mortality**. It is the defining cautionary result of the field: **suppressing an arrhythmia on the monitor is not the same as helping the patient.** Flecainide is therefore **contraindicated in structural or ischaemic heart disease**, and is used in the structurally normal heart."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Class",
+              "Channel",
+              "Examples",
+              "Action potential",
+              "Chiefly used for"
+            ],
+            "rows": [
+              [
+                "**Ia**",
+                "Sodium — moderate",
+                "Quinidine, procainamide, disopyramide",
+                "**Prolonged**",
+                "Rarely used now; procainamide in pre-excited AF"
+              ],
+              [
+                "**Ib**",
+                "Sodium — weak",
+                "Lignocaine, mexiletine",
+                "**Shortened**",
+                "Ventricular arrhythmia in ischaemia"
+              ],
+              [
+                "**Ic**",
+                "Sodium — strong",
+                "Flecainide, propafenone",
+                "Unchanged",
+                "AF in the **structurally normal** heart"
+              ],
+              [
+                "**II**",
+                "Beta receptors",
+                "Metoprolol, esmolol, propranolol",
+                "—",
+                "Rate control; **post-MI mortality benefit**"
+              ],
+              [
+                "**III**",
+                "Potassium",
+                "Amiodarone, sotalol, dofetilide",
+                "**Prolonged**",
+                "AF, VT, life-threatening arrhythmia"
+              ],
+              [
+                "**IV**",
+                "Calcium — non-DHP",
+                "Verapamil, diltiazem",
+                "—",
+                "Rate control; AV nodal re-entry"
+              ],
+              [
+                "Others",
+                "Various",
+                "Adenosine, digoxin, magnesium, atropine",
+                "—",
+                "SVT termination; rate control; torsades; bradycardia"
+              ]
+            ]
+          },
+          "warning": "**Every antiarrhythmic is also proarrhythmic** — that is the class's defining hazard, not an incidental side effect. Three specific traps. **Verapamil given to a broad-complex tachycardia that is actually ventricular tachycardia causes profound hypotension and can be fatal** — treat a broad-complex tachycardia as VT until proven otherwise. **Verapamil or diltiazem combined with a beta-blocker** risks severe bradycardia and asystole. And **AV nodal blocking drugs — adenosine, verapamil, diltiazem, digoxin, beta-blockers — are dangerous in pre-excited atrial fibrillation** (Wolff–Parkinson–White), because blocking the node preferentially drives conduction down the accessory pathway and can precipitate ventricular fibrillation.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "beta-blockers",
+            "calcium-channel-blockers",
+            "digoxin",
+            "atrial-fibrillation",
+            "cardiac-ecg-basics",
+            "volume-of-distribution",
+            "drug-interactions"
+          ]
+        },
+        {
+          "id": "inotropes-vasopressors",
+          "title": "Inotropes and vasopressors",
+          "subtitle": "squeeze versus tone · and why the distinction decides the drug",
+          "aka": [
+            "inotrope",
+            "inotropes",
+            "vasopressor",
+            "vasopressors",
+            "dobutamine",
+            "milrinone",
+            "levosimendan",
+            "vasopressin",
+            "metaraminol",
+            "phenylephrine",
+            "PDE-3 inhibitor",
+            "inodilator",
+            "calcium sensitiser",
+            "phentolamine",
+            "extravasation",
+            "SOAP II",
+            "vasoplegia",
+            "contractility",
+            "systemic vascular resistance"
+          ],
+          "status": {
+            "label": "DRUG CLASS",
+            "tone": "violet"
+          },
+          "summary": "Inotropes add squeeze, vasopressors add tone. Confusing them harms patients.",
+          "facts": [
+            {
+              "label": "The distinction",
+              "value": "An **inotrope increases myocardial contractility** — it makes the pump squeeze harder. A **vasopressor increases systemic vascular resistance** — it makes the pipes narrower. Some drugs do both, dose-dependently. **The question to answer before choosing is whether the problem is the pump or the tone**, and bedside echocardiography answers it faster than any drug trial."
+            },
+            {
+              "label": "Noradrenaline",
+              "value": "Predominantly **alpha-1 with some beta-1**. The **first-line vasopressor in most shock states**, including cardiogenic and septic. SOAP II showed **less arrhythmia and lower mortality in cardiogenic shock than dopamine**. It raises perfusion pressure with relatively little increase in myocardial oxygen demand or heart rate."
+            },
+            {
+              "label": "Adrenaline",
+              "value": "**Beta effects dominate at low dose, alpha at high dose.** The agent of anaphylaxis and of cardiac arrest. In shock it is effective but less selective — it raises lactate through beta-2 mediated glycolysis, which can be mistaken for worsening hypoperfusion, and it is more arrhythmogenic."
+            },
+            {
+              "label": "Dobutamine",
+              "value": "A relatively **selective beta-1 agonist** — a true inotrope, with mild beta-2 mediated vasodilation. It increases cardiac output and can **lower blood pressure**, so it is added once perfusion pressure has been restored, not used to restore it. Also the pharmacological stress agent for stress echocardiography."
+            },
+            {
+              "label": "Milrinone — the inodilator",
+              "value": "A **phosphodiesterase-3 inhibitor**. It raises intracellular cAMP **without acting on the beta receptor**, so it still works when receptors are downregulated or the patient is beta-blocked. It is both inotrope and vasodilator, including **pulmonary vasodilation**, which makes it useful in **right ventricular failure and pulmonary hypertension**. It is renally cleared with a long half-life, and hypotension is the limiting effect."
+            },
+            {
+              "label": "Levosimendan",
+              "value": "A **calcium sensitiser** — it increases the sensitivity of troponin C to calcium rather than raising intracellular calcium. That improves contractility **without the increase in myocardial oxygen demand and arrhythmia** that characterises the catecholamines. It also opens ATP-sensitive potassium channels, causing vasodilation, and has active metabolites lasting days."
+            },
+            {
+              "label": "Vasopressin",
+              "value": "Acts on **V1 receptors**, entirely outside the adrenergic system. That makes it valuable in **vasoplegia and in acidosis**, where catecholamine receptors respond poorly. Used as a catecholamine-sparing second agent at a fixed low dose rather than titrated."
+            },
+            {
+              "label": "Pure alpha agonists",
+              "value": "**Metaraminol and phenylephrine** raise vascular tone with no inotropy, and produce a **reflex bradycardia** through baroreceptor activation. Useful for short-lived hypotension with a preserved cardiac output — anaesthetic vasodilation, spinal block — and unsuitable when the pump itself is failing."
+            },
+            {
+              "label": "The precondition everyone forgets",
+              "value": "**Vasopressors do not correct hypovolaemia and cannot compensate for an unaddressed rhythm.** Pushing a vasopressor into an underfilled circulation raises the blood pressure reading while reducing organ perfusion — the number improves and the patient does not. Fill, fix the rhythm, then vasoconstrict."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Drug",
+              "Receptor or mechanism",
+              "Effect on contractility",
+              "Effect on SVR",
+              "Best suited to"
+            ],
+            "rows": [
+              [
+                "**Noradrenaline**",
+                "α1 >> β1",
+                "Mild increase",
+                "**Marked increase**",
+                "First-line vasopressor in most shock"
+              ],
+              [
+                "Adrenaline",
+                "β at low dose, α at high",
+                "Marked increase",
+                "Increase at higher dose",
+                "Anaphylaxis; cardiac arrest"
+              ],
+              [
+                "Dopamine",
+                "Dose-dependent D, β1, α1",
+                "Increase",
+                "Increase at high dose",
+                "Largely superseded — more arrhythmia"
+              ],
+              [
+                "**Dobutamine**",
+                "β1 agonist",
+                "**Marked increase**",
+                "**Slight fall**",
+                "Low cardiac output with adequate pressure"
+              ],
+              [
+                "**Milrinone**",
+                "PDE-3 inhibition",
+                "Increase",
+                "**Fall — including pulmonary**",
+                "**RV failure; the beta-blocked patient**"
+              ],
+              [
+                "Levosimendan",
+                "Calcium sensitiser",
+                "Increase",
+                "Fall",
+                "Low output without added oxygen demand"
+              ],
+              [
+                "**Vasopressin**",
+                "V1 receptor",
+                "None",
+                "**Marked increase**",
+                "**Vasoplegia; acidosis; catecholamine sparing**"
+              ],
+              [
+                "Metaraminol, phenylephrine",
+                "α1 agonist",
+                "None",
+                "Increase",
+                "Transient hypotension with a good heart"
+              ]
+            ]
+          },
+          "warning": "Two practical hazards. **Extravasation of a peripherally infused vasopressor causes tissue necrosis** — the antidote is local infiltration with **phentolamine**, and these agents belong in a central line as soon as one can be placed. And **beta-blockers must not be started in a patient who is currently in cardiogenic shock**; they are begun after stabilisation. Conversely, in a patient already established on a beta-blocker whose receptors are occupied, **milrinone or levosimendan will work where dobutamine will not**, because neither depends on the beta receptor.",
+          "tags": [
+            "disc:pharmacology",
+            "sys:cardiovascular",
+            "sys:autonomic",
+            "high-yield"
+          ],
+          "links": [
+            "adrenaline",
+            "noradrenaline",
+            "dopamine",
+            "adrenergic-receptors",
+            "cardiogenic-shock",
+            "heart-failure",
+            "beta-blockers"
           ]
         }
       ]

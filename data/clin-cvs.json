@@ -13,72 +13,274 @@
           "id": "heart-sounds",
           "title": "Heart sounds and murmurs",
           "subtitle": "timing first, then character",
-          "aka": ["heart sounds", "murmur", "S1", "S2", "S3", "S4", "systolic murmur", "diastolic murmur", "gallop", "auscultation"],
-          "status": { "label": "CLINICAL", "tone": "teal" },
+          "aka": [
+            "heart sounds",
+            "murmur",
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "systolic murmur",
+            "diastolic murmur",
+            "gallop",
+            "auscultation"
+          ],
+          "status": {
+            "label": "CLINICAL",
+            "tone": "teal"
+          },
           "summary": "Time it against the carotid first — everything else follows.",
           "facts": [
-            { "label": "The single most useful manoeuvre", "value": "**Palpate the carotid while you listen.** A murmur synchronous with the carotid upstroke is systolic; one that is not is diastolic. Get that right and the differential halves." },
-            { "label": "S3", "value": "Early diastole, low-pitched, best with the bell at the apex. Rapid ventricular filling into a **dilated, volume-overloaded** ventricle. Normal under 40 and in pregnancy; pathological after that — think heart failure or mitral regurgitation." },
-            { "label": "S4", "value": "Late diastole, immediately before S1. Atrial contraction against a **stiff, non-compliant** ventricle — hypertension, aortic stenosis, hypertrophic cardiomyopathy, ischaemia. **Never present in atrial fibrillation**, because there is no organised atrial contraction." },
-            { "label": "The four areas", "value": "Aortic — right 2nd intercostal space. Pulmonary — left 2nd. Tricuspid — left lower sternal edge. Mitral — 5th space, mid-clavicular line (apex)." },
-            { "label": "Dynamic manoeuvres", "value": "**Right-sided murmurs louder on inspiration** (increased venous return) — RILE: Right Inspiration, Left Expiration. Squatting increases preload and afterload; Valsalva and standing reduce preload." },
-            { "label": "The hypertrophic cardiomyopathy exception", "value": "Almost every murmur gets **quieter** with Valsalva. HOCM and mitral valve prolapse get **louder** — less filling means a smaller cavity and worse outflow obstruction. That reversal is the diagnostic clue." }
+            {
+              "label": "The single most useful manoeuvre",
+              "value": "**Palpate the carotid while you listen.** A murmur synchronous with the carotid upstroke is systolic; one that is not is diastolic. Get that right and the differential halves."
+            },
+            {
+              "label": "S3",
+              "value": "Early diastole, low-pitched, best with the bell at the apex. Rapid ventricular filling into a **dilated, volume-overloaded** ventricle. Normal under 40 and in pregnancy; pathological after that — think heart failure or mitral regurgitation."
+            },
+            {
+              "label": "S4",
+              "value": "Late diastole, immediately before S1. Atrial contraction against a **stiff, non-compliant** ventricle — hypertension, aortic stenosis, hypertrophic cardiomyopathy, ischaemia. **Never present in atrial fibrillation**, because there is no organised atrial contraction."
+            },
+            {
+              "label": "The four areas",
+              "value": "Aortic — right 2nd intercostal space. Pulmonary — left 2nd. Tricuspid — left lower sternal edge. Mitral — 5th space, mid-clavicular line (apex)."
+            },
+            {
+              "label": "Dynamic manoeuvres",
+              "value": "**Right-sided murmurs louder on inspiration** (increased venous return) — RILE: Right Inspiration, Left Expiration. Squatting increases preload and afterload; Valsalva and standing reduce preload."
+            },
+            {
+              "label": "The hypertrophic cardiomyopathy exception",
+              "value": "Almost every murmur gets **quieter** with Valsalva. HOCM and mitral valve prolapse get **louder** — less filling means a smaller cavity and worse outflow obstruction. That reversal is the diagnostic clue."
+            }
           ],
           "table": {
-            "cols": ["Murmur", "Timing", "Best heard", "Radiates to", "Clue"],
+            "cols": [
+              "Murmur",
+              "Timing",
+              "Best heard",
+              "Radiates to",
+              "Clue"
+            ],
             "rows": [
-              ["**Aortic stenosis**", "Ejection systolic, crescendo–decrescendo", "Right 2nd space", "**Carotids**", "Slow-rising pulse, narrow pulse pressure, soft S2"],
-              ["**Mitral regurgitation**", "Pansystolic", "Apex", "**Axilla**", "Soft S1, may have S3, displaced apex"],
-              ["Tricuspid regurgitation", "Pansystolic", "Left sternal edge", "—", "**Louder on inspiration**, giant v waves in JVP"],
-              ["VSD", "Pansystolic, harsh", "Left sternal edge", "—", "The smaller the defect, the louder the murmur"],
-              ["**Aortic regurgitation**", "Early diastolic, decrescendo", "Left sternal edge, sitting forward in expiration", "—", "**Collapsing pulse, wide pulse pressure**"],
-              ["**Mitral stenosis**", "Mid-diastolic, rumbling, opening snap", "Apex, left lateral, bell", "—", "Malar flush, tapping apex, often AF"],
-              ["HOCM", "Ejection systolic", "Left sternal edge", "Not to carotids", "**Louder on Valsalva**, jerky pulse"]
+              [
+                "**Aortic stenosis**",
+                "Ejection systolic, crescendo–decrescendo",
+                "Right 2nd space",
+                "**Carotids**",
+                "Slow-rising pulse, narrow pulse pressure, soft S2"
+              ],
+              [
+                "**Mitral regurgitation**",
+                "Pansystolic",
+                "Apex",
+                "**Axilla**",
+                "Soft S1, may have S3, displaced apex"
+              ],
+              [
+                "Tricuspid regurgitation",
+                "Pansystolic",
+                "Left sternal edge",
+                "—",
+                "**Louder on inspiration**, giant v waves in JVP"
+              ],
+              [
+                "VSD",
+                "Pansystolic, harsh",
+                "Left sternal edge",
+                "—",
+                "The smaller the defect, the louder the murmur"
+              ],
+              [
+                "**Aortic regurgitation**",
+                "Early diastolic, decrescendo",
+                "Left sternal edge, sitting forward in expiration",
+                "—",
+                "**Collapsing pulse, wide pulse pressure**"
+              ],
+              [
+                "**Mitral stenosis**",
+                "Mid-diastolic, rumbling, opening snap",
+                "Apex, left lateral, bell",
+                "—",
+                "Malar flush, tapping apex, often AF"
+              ],
+              [
+                "HOCM",
+                "Ejection systolic",
+                "Left sternal edge",
+                "Not to carotids",
+                "**Louder on Valsalva**, jerky pulse"
+              ]
             ]
           },
           "warning": "Aortic stenosis with the triad of angina, syncope and dyspnoea carries a poor prognosis — historically around two years from syncope once symptomatic. A soft or absent S2 with a slow-rising pulse indicates severe disease even when the murmur is quiet, because a failing ventricle cannot generate a loud one. Murmur intensity is a poor guide to severity.",
-          "tags": ["disc:clinical", "sys:cardiovascular", "high-yield"],
-          "links": ["cardiac-cycle", "heart-failure", "cardiac-ecg-basics"]
+          "tags": [
+            "disc:clinical",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "cardiac-cycle",
+            "heart-failure",
+            "cardiac-ecg-basics"
+          ]
         },
         {
           "id": "cardiac-ecg-basics",
           "title": "ECG interpretation",
           "subtitle": "a system that works every time",
-          "aka": ["ECG", "EKG", "electrocardiogram", "ECG interpretation", "PR interval", "QT", "QRS", "axis", "rate calculation"],
-          "status": { "label": "CLINICAL", "tone": "teal" },
+          "aka": [
+            "ECG",
+            "EKG",
+            "electrocardiogram",
+            "ECG interpretation",
+            "PR interval",
+            "QT",
+            "QRS",
+            "axis",
+            "rate calculation",
+            "BAD CAT",
+            "VTACH",
+            "Quick Rats Sprint",
+            "PR prolongs QRS drops"
+          ],
+          "status": {
+            "label": "CLINICAL",
+            "tone": "teal"
+          },
           "summary": "Rate, rhythm, axis, intervals, then chambers, then ST and T.",
           "flowLabel": "Read it in this order, every time",
           "flow": [
-            { "step": "1", "title": "Rate", "tone": "blue", "detail": "Regular rhythm: **300 ÷ number of large squares** between R waves. Irregular: count QRS complexes on the rhythm strip and **× 6** (a standard strip is 10 seconds). Normal 60–100." },
-            { "step": "2", "title": "Rhythm", "tone": "blue", "detail": "Regular or irregular? Is there a **P wave before every QRS** and a QRS after every P? Irregularly irregular with absent P waves is **atrial fibrillation**." },
-            { "step": "3", "title": "Axis", "tone": "teal", "detail": "Look at leads I and aVF. Both positive = normal. I positive, aVF negative = **left axis deviation**. I negative, aVF positive = **right axis deviation**. Both negative = extreme axis." },
-            { "step": "4", "title": "Intervals", "tone": "amber",
+            {
+              "step": "1",
+              "title": "Rate",
+              "tone": "blue",
+              "detail": "Regular rhythm: **300 ÷ number of large squares** between R waves. Irregular: count QRS complexes on the rhythm strip and **× 6** (a standard strip is 10 seconds). Normal 60–100."
+            },
+            {
+              "step": "2",
+              "title": "Rhythm",
+              "tone": "blue",
+              "detail": "Regular or irregular? Is there a **P wave before every QRS** and a QRS after every P? Irregularly irregular with absent P waves is **atrial fibrillation**."
+            },
+            {
+              "step": "3",
+              "title": "Axis",
+              "tone": "teal",
+              "detail": "Look at leads I and aVF. Both positive = normal. I positive, aVF negative = **left axis deviation**. I negative, aVF positive = **right axis deviation**. Both negative = extreme axis."
+            },
+            {
+              "step": "4",
+              "title": "Intervals",
+              "tone": "amber",
               "detail": "At 25 mm/s, one small square = **0.04 s**, one large square = **0.2 s**.",
               "children": [
-                { "step": "4a", "title": "PR — 0.12 to 0.20 s", "detail": "Long = first-degree block. Short with a delta wave = **pre-excitation (WPW)**." },
-                { "step": "4b", "title": "QRS — under 0.12 s", "detail": "Broad means bundle branch block, ventricular origin, hyperkalaemia or sodium-channel blockade." },
-                { "step": "4c", "title": "QT — corrected, under 440 ms (M) / 460 ms (F)", "detail": "Prolonged by hypokalaemia, hypomagnesaemia, hypocalcaemia and many drugs — **risk of torsades de pointes**." }
-              ] },
-            { "step": "5", "title": "P wave and chamber size", "tone": "teal", "detail": "**P mitrale** — bifid P in II, left atrial enlargement. **P pulmonale** — tall peaked P in II, right atrial enlargement. Voltage criteria suggest ventricular hypertrophy." },
-            { "step": "6", "title": "QRS morphology", "tone": "violet", "detail": "**Pathological Q waves** mean old infarct. **WiLLiaM MaRRoW** — W in V1 and M in V6 is LBBB; M in V1 and W in V6 is RBBB." },
-            { "step": "7", "title": "ST segment and T waves", "tone": "red", "detail": "Elevation, depression, T inversion, or tall peaked T waves. **Always ask which territory** — the leads tell you which artery." }
+                {
+                  "step": "4a",
+                  "title": "PR — 0.12 to 0.20 s",
+                  "detail": "Long = first-degree block. Short with a delta wave = **pre-excitation (WPW)**."
+                },
+                {
+                  "step": "4b",
+                  "title": "QRS — under 0.12 s",
+                  "detail": "Broad means bundle branch block, ventricular origin, hyperkalaemia or sodium-channel blockade."
+                },
+                {
+                  "step": "4c",
+                  "title": "QT — corrected, under 440 ms (M) / 460 ms (F)",
+                  "detail": "Prolonged by hypokalaemia, hypomagnesaemia, hypocalcaemia and many drugs — **risk of torsades de pointes**."
+                }
+              ]
+            },
+            {
+              "step": "5",
+              "title": "P wave and chamber size",
+              "tone": "teal",
+              "detail": "**P mitrale** — bifid P in II, left atrial enlargement. **P pulmonale** — tall peaked P in II, right atrial enlargement. Voltage criteria suggest ventricular hypertrophy."
+            },
+            {
+              "step": "6",
+              "title": "QRS morphology",
+              "tone": "violet",
+              "detail": "**Pathological Q waves** mean old infarct. **WiLLiaM MaRRoW** — W in V1 and M in V6 is LBBB; M in V1 and W in V6 is RBBB."
+            },
+            {
+              "step": "7",
+              "title": "ST segment and T waves",
+              "tone": "red",
+              "detail": "Elevation, depression, T inversion, or tall peaked T waves. **Always ask which territory** — the leads tell you which artery."
+            }
           ],
           "table": {
-            "cols": ["Pattern", "Leads", "Suggests"],
+            "cols": [
+              "Pattern",
+              "Leads",
+              "Suggests"
+            ],
             "rows": [
-              ["ST elevation", "V1–V4", "**Anterior** — LAD"],
-              ["ST elevation", "II, III, aVF", "**Inferior** — RCA; check a right-sided ECG for RV infarct"],
-              ["ST elevation", "I, aVL, V5–V6", "**Lateral** — circumflex"],
-              ["Tall R + ST depression", "V1–V3", "**Posterior** infarct — a STEMI equivalent, easily missed"],
-              ["Widespread saddle ST elevation with PR depression", "Most leads", "**Pericarditis** — no reciprocal change"],
-              ["Tall tented T, broad QRS, flat P", "All", "**Hyperkalaemia**"],
-              ["Long QT, U waves, flat T", "All", "**Hypokalaemia**"],
-              ["S1 Q3 T3", "I, III", "Classic for PE — but present in under 20% and non-specific"]
+              [
+                "ST elevation",
+                "V1–V4",
+                "**Anterior** — LAD"
+              ],
+              [
+                "ST elevation",
+                "II, III, aVF",
+                "**Inferior** — RCA; check a right-sided ECG for RV infarct"
+              ],
+              [
+                "ST elevation",
+                "I, aVL, V5–V6",
+                "**Lateral** — circumflex"
+              ],
+              [
+                "Tall R + ST depression",
+                "V1–V3",
+                "**Posterior** infarct — a STEMI equivalent, easily missed"
+              ],
+              [
+                "Widespread saddle ST elevation with PR depression",
+                "Most leads",
+                "**Pericarditis** — no reciprocal change"
+              ],
+              [
+                "Tall tented T, broad QRS, flat P",
+                "All",
+                "**Hyperkalaemia**"
+              ],
+              [
+                "Long QT, U waves, flat T",
+                "All",
+                "**Hypokalaemia**"
+              ],
+              [
+                "S1 Q3 T3",
+                "I, III",
+                "Classic for PE — but present in under 20% and non-specific"
+              ]
             ]
           },
           "warning": "Never read an ECG without the clinical context and, wherever possible, an old one. Comparison with a previous tracing settles more questions than any single criterion — new left bundle branch block with chest pain is treated as an infarct, whereas the same pattern known to be old is not.",
-          "tags": ["disc:clinical", "sys:cardiovascular", "high-yield"],
-          "links": ["mi-ecg-evolution", "myocardial-infarction", "atrial-fibrillation", "heart-sounds"]
+          "tags": [
+            "disc:clinical",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "mi-ecg-evolution",
+            "myocardial-infarction",
+            "atrial-fibrillation",
+            "heart-sounds"
+          ],
+          "facts": [
+            {
+              "label": "Mnemonics",
+              "value": "**PR prolongs, QRS drops** — the AV blocks in order: **first degree**, PR over 0.20 s and every beat conducted; **Mobitz I**, PR lengthens progressively then a QRS drops; **Mobitz II**, PR constant then a QRS drops suddenly; **third degree**, no relationship between P and QRS. **BAD CAT** — causes of a wide QRS: **B**undle branch block, **A**berrancy, **D**rug toxicity (sodium channel blockers), **C**ardiomyopathy or hyperkalaemia, **A**ccessory pathway, **T**achycardia (VT). **VTACH** — causes of wide-complex tachycardia: **V**entricular tachycardia, **T**oxic (tricyclics, hyperkalaemia), **A**berrancy, **C** SVT with pre-excitation, **H**yperkalaemia. **Quick Rats Sprint** — the QRS components: **Q** first negative deflection, **R** first positive deflection, **S** negative deflection after R."
+            }
+          ]
         }
       ]
     }

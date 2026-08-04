@@ -142,7 +142,14 @@ The engine indexes **titles, `aka`, `items[].name`, comma-separated brands insid
 
 So: if a distinctive term lives only inside a fact — `xanthopsia`, `floppy iris`,
 `euglycaemic ketoacidosis` — it is unfindable. **Put it in `aka`.** This was caught
-by `tools/render-test.js` and is now a standing rule. Set `"noIndex": true` on an
+by `tools/render-test.js` and is now a standing rule.
+
+**Mnemonics follow the same rule, plus one.** Put the mnemonic string in `aka` so
+search finds it, and write it **in bold** inside a fact whose `label` states what it
+is for — `"Mnemonic — stroke risk scoring"`, not `"Mnemonic"`. The label survives
+exam mode while the expansion is blurred, which turns every mnemonic into a prompt.
+Mnemonics do not get their own entries; a poster that is nothing but mnemonics is
+harvested into the entries that already exist. Set `"noIndex": true` on an
 item whose `detail` is prose rather than a brand list, or the index fills with
 sentence fragments.
 

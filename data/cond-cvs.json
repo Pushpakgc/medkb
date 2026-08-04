@@ -13,128 +13,415 @@
           "id": "myocardial-infarction",
           "title": "Myocardial infarction",
           "subtitle": "STEMI · NSTEMI · acute coronary syndrome",
-          "aka": ["MI", "heart attack", "STEMI", "NSTEMI", "acute coronary syndrome", "ACS", "myocardial infarction", "troponin rise", "door to balloon"],
-          "status": { "label": "CONDITION", "tone": "red" },
-          "summary": "Necrosis from prolonged ischaemia. Time is muscle — reperfuse early.",
-
-          "facts": [
-            { "label": "Definition", "value": "Myocardial necrosis due to prolonged ischaemia, most often from **acute atherothrombotic occlusion** of a coronary artery." },
-            { "label": "Non-modifiable risk factors", "value": "Increasing age, male sex, family history, genetic factors." },
-            { "label": "Modifiable risk factors", "value": "**Smoking**, hypertension, dyslipidaemia, diabetes, obesity, sedentary lifestyle." },
-            { "label": "Clinical features", "value": "Severe central chest pain or heaviness lasting **over 20 minutes**, radiating to left arm, jaw, neck, back or epigastrium. Breathlessness, cold sweat, nausea, vomiting, and a sense of impending doom." },
-            { "label": "When to suspect it — red flags", "value": "Chest pain over 20 minutes **not relieved by rest**, associated sweating, nausea or dyspnoea, risk factors present, abnormal ECG or raised troponin." },
-            { "label": "Atypical presentations", "value": "Elderly, diabetic and female patients more often present without chest pain — with breathlessness, collapse, confusion or epigastric discomfort alone." }
+          "aka": [
+            "MI",
+            "heart attack",
+            "STEMI",
+            "NSTEMI",
+            "acute coronary syndrome",
+            "ACS",
+            "myocardial infarction",
+            "troponin rise",
+            "door to balloon",
+            "MONA-B",
+            "MONA",
+            "5 R's",
+            "4 P's",
+            "Framingham"
           ],
-
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Necrosis from prolonged ischaemia. Time is muscle — reperfuse early.",
+          "facts": [
+            {
+              "label": "Definition",
+              "value": "Myocardial necrosis due to prolonged ischaemia, most often from **acute atherothrombotic occlusion** of a coronary artery."
+            },
+            {
+              "label": "Non-modifiable risk factors",
+              "value": "Increasing age, male sex, family history, genetic factors."
+            },
+            {
+              "label": "Modifiable risk factors",
+              "value": "**Smoking**, hypertension, dyslipidaemia, diabetes, obesity, sedentary lifestyle."
+            },
+            {
+              "label": "Clinical features",
+              "value": "Severe central chest pain or heaviness lasting **over 20 minutes**, radiating to left arm, jaw, neck, back or epigastrium. Breathlessness, cold sweat, nausea, vomiting, and a sense of impending doom."
+            },
+            {
+              "label": "When to suspect it — red flags",
+              "value": "Chest pain over 20 minutes **not relieved by rest**, associated sweating, nausea or dyspnoea, risk factors present, abnormal ECG or raised troponin."
+            },
+            {
+              "label": "Atypical presentations",
+              "value": "Elderly, diabetic and female patients more often present without chest pain — with breathlessness, collapse, confusion or epigastric discomfort alone."
+            },
+            {
+              "label": "Mnemonics",
+              "value": "**MONA-B** — initial management of ACS: **M**orphine (only if pain persists), **O**xygen (only if SpO₂ is under 90%), **N**itroglycerin, **A**spirin 300 mg chewed, **B**eta-blocker. Read it alongside the warning above — the M and the O are both now heavily qualified. **5 R's** — modifiable risk factors: **R**emove smoking, **R**educe weight, **R**egular exercise, **R**ight diet, **R**educe stress. **4 P's** — the non-cardiac chest pain to exclude: **P**ulmonary (PE, pneumonia), **P**ericardial, **P**leural, **P**sychiatric (panic)."
+            }
+          ],
           "flowLabel": "Pathophysiology — tap a step",
           "flow": [
-            { "step": "1", "title": "Plaque rupture or erosion", "tone": "amber", "detail": "An atherosclerotic plaque with a thin fibrous cap ruptures, exposing thrombogenic lipid core and collagen to flowing blood." },
-            { "step": "2", "title": "Platelet aggregation and thrombus", "tone": "red", "detail": "Platelets adhere, activate and aggregate; the coagulation cascade generates fibrin. **This is the step aspirin and P2Y12 inhibitors interrupt.**" },
-            { "step": "3", "title": "Acute coronary occlusion", "tone": "red", "detail": "Complete occlusion produces transmural ischaemia and **ST elevation**. Partial or intermittent occlusion produces subendocardial ischaemia — ST depression or T inversion." },
-            { "step": "4", "title": "Ischaemia", "tone": "amber", "detail": "Reduced blood flow means the myocyte switches to anaerobic metabolism. Still reversible at this point." },
-            { "step": "5", "title": "Necrosis after 20–30 minutes", "tone": "red", "detail": "Beyond roughly 20–30 minutes of complete occlusion the injury becomes **irreversible**, spreading from subendocardium outwards. This is why the whole management is a race." }
+            {
+              "step": "1",
+              "title": "Plaque rupture or erosion",
+              "tone": "amber",
+              "detail": "An atherosclerotic plaque with a thin fibrous cap ruptures, exposing thrombogenic lipid core and collagen to flowing blood."
+            },
+            {
+              "step": "2",
+              "title": "Platelet aggregation and thrombus",
+              "tone": "red",
+              "detail": "Platelets adhere, activate and aggregate; the coagulation cascade generates fibrin. **This is the step aspirin and P2Y12 inhibitors interrupt.**"
+            },
+            {
+              "step": "3",
+              "title": "Acute coronary occlusion",
+              "tone": "red",
+              "detail": "Complete occlusion produces transmural ischaemia and **ST elevation**. Partial or intermittent occlusion produces subendocardial ischaemia — ST depression or T inversion."
+            },
+            {
+              "step": "4",
+              "title": "Ischaemia",
+              "tone": "amber",
+              "detail": "Reduced blood flow means the myocyte switches to anaerobic metabolism. Still reversible at this point."
+            },
+            {
+              "step": "5",
+              "title": "Necrosis after 20–30 minutes",
+              "tone": "red",
+              "detail": "Beyond roughly 20–30 minutes of complete occlusion the injury becomes **irreversible**, spreading from subendocardium outwards. This is why the whole management is a race."
+            }
           ],
-
           "table": {
-            "cols": ["Artery", "Territory", "Leads", "Watch for"],
+            "cols": [
+              "Artery",
+              "Territory",
+              "Leads",
+              "Watch for"
+            ],
             "rows": [
-              ["**LAD**", "Anterior wall, anterior septum, apex", "V1–V4", "Largest infarcts; LV failure, VSD, LV aneurysm"],
-              ["**LCx**", "Lateral wall of left ventricle", "I, aVL, V5–V6", "Often electrically silent"],
-              ["**RCA**", "Inferior wall, inferior septum, right ventricle", "II, III, aVF", "**Bradyarrhythmia and heart block** (supplies SA and AV node in most); RV infarct"]
+              [
+                "**LAD**",
+                "Anterior wall, anterior septum, apex",
+                "V1–V4",
+                "Largest infarcts; LV failure, VSD, LV aneurysm"
+              ],
+              [
+                "**LCx**",
+                "Lateral wall of left ventricle",
+                "I, aVL, V5–V6",
+                "Often electrically silent"
+              ],
+              [
+                "**RCA**",
+                "Inferior wall, inferior septum, right ventricle",
+                "II, III, aVF",
+                "**Bradyarrhythmia and heart block** (supplies SA and AV node in most); RV infarct"
+              ]
             ]
           },
-
           "itemsLabel": "Drugs used in acute MI — tap through for full pharmacology",
           "items": [
-            { "name": "Aspirin", "detail": "300 mg chewed immediately. Irreversible COX-1 inhibition blocks thromboxane A2 and platelet aggregation for the platelet's 10-day lifespan", "noIndex": true },
-            { "name": "P2Y12 inhibitor", "detail": "Ticagrelor or prasugrel preferred over clopidogrel in ACS; loading dose then maintenance. Blocks ADP-mediated platelet activation", "noIndex": true },
-            { "name": "Anticoagulant", "detail": "Enoxaparin or unfractionated heparin; bivalirudin in some PCI protocols. Prevents thrombus propagation", "noIndex": true },
-            { "name": "Nitrates", "detail": "Sublingual or IV GTN for ongoing pain. Venodilation reduces preload and wall tension. Avoid in RV infarct, hypotension, or recent PDE5 inhibitor", "noIndex": true },
-            { "name": "Beta-blocker", "detail": "Reduces rate, contractility and oxygen demand; limits infarct size and prevents arrhythmia. Start within 24 h once stable, not in cardiogenic shock", "noIndex": true },
-            { "name": "High-intensity statin", "detail": "Atorvastatin 80 mg or rosuvastatin 40 mg, started regardless of baseline cholesterol — plaque stabilisation, not just lipid lowering", "noIndex": true },
-            { "name": "ACE inhibitor or ARB", "detail": "Started within 24 h, especially with anterior infarct, LV dysfunction or diabetes. Limits adverse ventricular remodelling", "noIndex": true },
-            { "name": "Oxygen", "detail": "**Only if SpO₂ below 90%.** Routine oxygen in the normoxic patient increases infarct size", "noIndex": true },
-            { "name": "Morphine", "detail": "For refractory pain only — see warning. Delays P2Y12 absorption and is associated with worse outcomes", "noIndex": true }
+            {
+              "name": "Aspirin",
+              "detail": "300 mg chewed immediately. Irreversible COX-1 inhibition blocks thromboxane A2 and platelet aggregation for the platelet's 10-day lifespan",
+              "noIndex": true
+            },
+            {
+              "name": "P2Y12 inhibitor",
+              "detail": "Ticagrelor or prasugrel preferred over clopidogrel in ACS; loading dose then maintenance. Blocks ADP-mediated platelet activation",
+              "noIndex": true
+            },
+            {
+              "name": "Anticoagulant",
+              "detail": "Enoxaparin or unfractionated heparin; bivalirudin in some PCI protocols. Prevents thrombus propagation",
+              "noIndex": true
+            },
+            {
+              "name": "Nitrates",
+              "detail": "Sublingual or IV GTN for ongoing pain. Venodilation reduces preload and wall tension. Avoid in RV infarct, hypotension, or recent PDE5 inhibitor",
+              "noIndex": true
+            },
+            {
+              "name": "Beta-blocker",
+              "detail": "Reduces rate, contractility and oxygen demand; limits infarct size and prevents arrhythmia. Start within 24 h once stable, not in cardiogenic shock",
+              "noIndex": true
+            },
+            {
+              "name": "High-intensity statin",
+              "detail": "Atorvastatin 80 mg or rosuvastatin 40 mg, started regardless of baseline cholesterol — plaque stabilisation, not just lipid lowering",
+              "noIndex": true
+            },
+            {
+              "name": "ACE inhibitor or ARB",
+              "detail": "Started within 24 h, especially with anterior infarct, LV dysfunction or diabetes. Limits adverse ventricular remodelling",
+              "noIndex": true
+            },
+            {
+              "name": "Oxygen",
+              "detail": "**Only if SpO₂ below 90%.** Routine oxygen in the normoxic patient increases infarct size",
+              "noIndex": true
+            },
+            {
+              "name": "Morphine",
+              "detail": "For refractory pain only — see warning. Delays P2Y12 absorption and is associated with worse outcomes",
+              "noIndex": true
+            }
           ],
-
           "calc": {
             "label": "Time-to-reperfusion check",
             "formula": "onset + door",
             "unit": "min",
             "decimals": 0,
             "inputs": [
-              { "id": "onset", "label": "Symptom onset to first medical contact", "type": "number", "unit": "min", "placeholder": "e.g. 90" },
-              { "id": "door", "label": "First medical contact to planned reperfusion", "type": "number", "unit": "min", "placeholder": "e.g. 60" }
+              {
+                "id": "onset",
+                "label": "Symptom onset to first medical contact",
+                "type": "number",
+                "unit": "min",
+                "placeholder": "e.g. 90"
+              },
+              {
+                "id": "door",
+                "label": "First medical contact to planned reperfusion",
+                "type": "number",
+                "unit": "min",
+                "placeholder": "e.g. 60"
+              }
             ],
             "bands": [
-              { "max": 120, "label": "Golden period — myocardium salvageable, greatest mortality benefit", "tone": "green" },
-              { "max": 360, "label": "Reperfusion still clearly beneficial", "tone": "amber" },
-              { "max": 720, "label": "Diminishing benefit — reperfuse if ongoing ischaemia or instability", "tone": "amber" },
-              { "label": "Beyond 12 h — routine reperfusion of a completed infarct is not beneficial", "tone": "red" }
+              {
+                "max": 120,
+                "label": "Golden period — myocardium salvageable, greatest mortality benefit",
+                "tone": "green"
+              },
+              {
+                "max": 360,
+                "label": "Reperfusion still clearly beneficial",
+                "tone": "amber"
+              },
+              {
+                "max": 720,
+                "label": "Diminishing benefit — reperfuse if ongoing ischaemia or instability",
+                "tone": "amber"
+              },
+              {
+                "label": "Beyond 12 h — routine reperfusion of a completed infarct is not beneficial",
+                "tone": "red"
+              }
             ],
             "note": "Total ischaemic time from symptom onset, not from arrival. Targets: **primary PCI within 90 minutes** of first medical contact (120 minutes if transfer needed); **thrombolysis within 30 minutes** if PCI is not available in time. Bands reflect the mortality benefit curve, which is steepest in the first two hours."
           },
-
           "warning": "The source poster teaches **MONA** — Morphine, Oxygen, Nitrates, Aspirin. Two parts of that are now wrong. **Morphine** is associated with worse outcomes in ACS and delays absorption of oral P2Y12 inhibitors; it is for refractory pain, not routine. **Routine oxygen** in a patient with SpO₂ at or above 90% increases infarct size (DETO2X-AMI, AVOID) and is not given. The mnemonic also buries the two interventions that actually change mortality: **antiplatelet therapy and reperfusion**. Learn the sequence, not the acronym.",
-
           "body": "**Management sequence.** Aspirin 300 mg chewed and a P2Y12 inhibitor immediately; 12-lead ECG within 10 minutes of arrival; then the branch point. **STEMI** → primary PCI within 90 minutes of first medical contact, or thrombolysis within 30 minutes if PCI cannot be delivered in time. **NSTEMI** → anticoagulation and risk stratification (GRACE), with angiography timing set by risk — within 2 hours if unstable, within 24 hours if high risk. Secondary prevention starts in hospital: dual antiplatelet therapy, high-intensity statin, ACE inhibitor and beta-blocker, plus cardiac rehabilitation and modification of every reversible risk factor.\n\n**Complications.** Early, within days: arrhythmia (VT, VF, AV block), cardiogenic shock, myocardial rupture (free wall, septal or papillary muscle), early pericarditis, acute LV failure and pulmonary oedema. Late, after days to weeks: Dressler syndrome (autoimmune pericarditis), LV aneurysm, mural thrombus and systemic embolism, chronic heart failure, recurrent angina and reinfarction, sudden cardiac death.",
-
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "emergency", "source-corrected"],
-          "links": ["mi-biomarkers", "mi-ecg-evolution", "beta-blockers", "nitrates", "antihypertensive-classes", "calcium-channel-blockers"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield",
+            "emergency",
+            "source-corrected"
+          ],
+          "links": [
+            "mi-biomarkers",
+            "mi-ecg-evolution",
+            "beta-blockers",
+            "nitrates",
+            "antihypertensive-classes",
+            "calcium-channel-blockers"
+          ]
         },
         {
           "id": "mi-ecg-evolution",
           "title": "ECG evolution in MI",
           "subtitle": "hyperacute to chronic",
-          "aka": ["ECG changes MI", "hyperacute T waves", "Q waves", "ST elevation", "ECG evolution", "reciprocal changes"],
-          "status": { "label": "CLINICAL", "tone": "blue" },
+          "aka": [
+            "ECG changes MI",
+            "hyperacute T waves",
+            "Q waves",
+            "ST elevation",
+            "ECG evolution",
+            "reciprocal changes",
+            "IMPORT"
+          ],
+          "status": {
+            "label": "CLINICAL",
+            "tone": "blue"
+          },
           "summary": "T waves peak, ST elevates, Q waves form, T inverts, Q waves persist.",
           "table": {
-            "cols": ["Phase", "Timing", "ECG", "Meaning"],
+            "cols": [
+              "Phase",
+              "Timing",
+              "ECG",
+              "Meaning"
+            ],
             "rows": [
-              ["Hyperacute", "Minutes", "**Tall peaked T waves**", "Earliest change; easily missed and often already passed on arrival"],
-              ["Acute", "Hours", "**ST elevation**, Q waves start forming", "Transmural injury — this is the window for reperfusion"],
-              ["Subacute", "Days", "ST returns to baseline, **T wave inversion**", "Evolving necrosis"],
-              ["Chronic", "Weeks", "T normalises, **pathological Q wave persists**", "Established scar — permanent electrical signature"]
+              [
+                "Hyperacute",
+                "Minutes",
+                "**Tall peaked T waves**",
+                "Earliest change; easily missed and often already passed on arrival"
+              ],
+              [
+                "Acute",
+                "Hours",
+                "**ST elevation**, Q waves start forming",
+                "Transmural injury — this is the window for reperfusion"
+              ],
+              [
+                "Subacute",
+                "Days",
+                "ST returns to baseline, **T wave inversion**",
+                "Evolving necrosis"
+              ],
+              [
+                "Chronic",
+                "Weeks",
+                "T normalises, **pathological Q wave persists**",
+                "Established scar — permanent electrical signature"
+              ]
             ]
           },
           "facts": [
-            { "label": "STEMI criteria", "value": "ST elevation in **two or more contiguous leads**. Transmural infarction." },
-            { "label": "NSTEMI", "value": "ST depression or T inversion with a troponin rise. Subendocardial infarction." },
-            { "label": "Pathological Q wave", "value": "Over 40 ms wide or more than 25% of the R wave height. Indicates established full-thickness scar." },
-            { "label": "Reciprocal change", "value": "ST depression in leads opposite the infarct territory. Its presence makes the diagnosis much more certain and helps distinguish MI from pericarditis." },
-            { "label": "The trap", "value": "**New left bundle branch block** with a compatible history is treated as a STEMI equivalent. So is posterior infarction — tall R and ST depression in V1–V3, which needs posterior leads to see directly." }
+            {
+              "label": "STEMI criteria",
+              "value": "ST elevation in **two or more contiguous leads**. Transmural infarction."
+            },
+            {
+              "label": "NSTEMI",
+              "value": "ST depression or T inversion with a troponin rise. Subendocardial infarction."
+            },
+            {
+              "label": "Pathological Q wave",
+              "value": "Over 40 ms wide or more than 25% of the R wave height. Indicates established full-thickness scar."
+            },
+            {
+              "label": "Reciprocal change",
+              "value": "ST depression in leads opposite the infarct territory. Its presence makes the diagnosis much more certain and helps distinguish MI from pericarditis."
+            },
+            {
+              "label": "The trap",
+              "value": "**New left bundle branch block** with a compatible history is treated as a STEMI equivalent. So is posterior infarction — tall R and ST depression in V1–V3, which needs posterior leads to see directly."
+            },
+            {
+              "label": "Mnemonic — STEMI territory by leads",
+              "value": "**IMPORT** — a sequence aid rather than a true initialism; the letters mark order, not the words. **I** inferior (II, III, aVF) · **M** anterior (V3–V4) · **P** posterior (V7–V9) · **O** lateral (I, aVL, V5–V6) · **R** right ventricular (V3R–V4R) · **T** true posterior, confirming STEMI."
+            }
           ],
           "warning": "ST elevation is not always infarction. Pericarditis gives widespread saddle-shaped elevation with PR depression and no reciprocal change; benign early repolarisation, LV aneurysm, Brugada and hyperkalaemia all mimic it. The history and the reciprocal changes carry the diagnosis, not the ST segment alone.",
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
-          "links": ["myocardial-infarction", "mi-biomarkers"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "myocardial-infarction",
+            "mi-biomarkers"
+          ]
         },
         {
           "id": "mi-biomarkers",
           "title": "Cardiac biomarkers",
           "subtitle": "troponin and the obsolete ones",
-          "aka": ["troponin", "cardiac markers", "CK-MB", "hs-troponin", "myoglobin", "biomarkers MI", "high sensitivity troponin"],
-          "status": { "label": "INVESTIGATION", "tone": "teal" },
+          "aka": [
+            "troponin",
+            "cardiac markers",
+            "CK-MB",
+            "hs-troponin",
+            "myoglobin",
+            "biomarkers MI",
+            "high sensitivity troponin",
+            "MY CAT BARK LOUD"
+          ],
+          "status": {
+            "label": "INVESTIGATION",
+            "tone": "teal"
+          },
           "summary": "High-sensitivity troponin is the test. The rest are of historical interest.",
           "table": {
-            "cols": ["Marker", "Rises", "Peaks", "Normalises", "Current role"],
+            "cols": [
+              "Marker",
+              "Rises",
+              "Peaks",
+              "Normalises",
+              "Current role"
+            ],
             "rows": [
-              ["**hs-Troponin I/T**", "1–3 h", "24–48 h", "7–14 days", "**The test.** Most sensitive and specific"],
-              ["Conventional troponin", "3–6 h", "24–48 h", "7–14 days", "Superseded by high-sensitivity assays"],
-              ["CK-MB", "3–6 h", "18–24 h", "48–72 h", "Historical; was used for reinfarction before hs-troponin"],
-              ["Myoglobin", "1–2 h", "6–9 h", "24 h", "Obsolete — early but not cardiac-specific"],
-              ["LDH", "12–24 h", "48–72 h", "7–10 days", "Obsolete"]
+              [
+                "**hs-Troponin I/T**",
+                "1–3 h",
+                "24–48 h",
+                "7–14 days",
+                "**The test.** Most sensitive and specific"
+              ],
+              [
+                "Conventional troponin",
+                "3–6 h",
+                "24–48 h",
+                "7–14 days",
+                "Superseded by high-sensitivity assays"
+              ],
+              [
+                "CK-MB",
+                "3–6 h",
+                "18–24 h",
+                "48–72 h",
+                "Historical; was used for reinfarction before hs-troponin"
+              ],
+              [
+                "Myoglobin",
+                "1–2 h",
+                "6–9 h",
+                "24 h",
+                "Obsolete — early but not cardiac-specific"
+              ],
+              [
+                "LDH",
+                "12–24 h",
+                "48–72 h",
+                "7–10 days",
+                "Obsolete"
+              ]
             ]
           },
           "facts": [
-            { "label": "How high-sensitivity troponin is used", "value": "A **serial pair** — presentation and 1 to 3 hours later. It is the *delta*, the change between them, that distinguishes acute infarction from a chronically raised level." },
-            { "label": "Why a single troponin is not enough", "value": "A single raised value proves myocardial injury, not infarction, and a single normal value very early does not exclude it." },
-            { "label": "Raised troponin without MI", "value": "Common and important. Pulmonary embolism, sepsis, **chronic kidney disease**, heart failure, myocarditis, tachyarrhythmia, aortic dissection, subarachnoid haemorrhage, and after strenuous exercise." },
-            { "label": "The distinction that matters", "value": "**Type 1 MI** is plaque rupture with thrombus — treat with antiplatelets and reperfusion. **Type 2 MI** is supply–demand mismatch from sepsis, anaemia, tachycardia or hypotension — treat the underlying cause. Anticoagulating a type 2 MI causes bleeding without benefit." }
+            {
+              "label": "How high-sensitivity troponin is used",
+              "value": "A **serial pair** — presentation and 1 to 3 hours later. It is the *delta*, the change between them, that distinguishes acute infarction from a chronically raised level."
+            },
+            {
+              "label": "Why a single troponin is not enough",
+              "value": "A single raised value proves myocardial injury, not infarction, and a single normal value very early does not exclude it."
+            },
+            {
+              "label": "Raised troponin without MI",
+              "value": "Common and important. Pulmonary embolism, sepsis, **chronic kidney disease**, heart failure, myocarditis, tachyarrhythmia, aortic dissection, subarachnoid haemorrhage, and after strenuous exercise."
+            },
+            {
+              "label": "The distinction that matters",
+              "value": "**Type 1 MI** is plaque rupture with thrombus — treat with antiplatelets and reperfusion. **Type 2 MI** is supply–demand mismatch from sepsis, anaemia, tachycardia or hypotension — treat the underlying cause. Anticoagulating a type 2 MI causes bleeding without benefit."
+            },
+            {
+              "label": "Mnemonic — the biomarkers in order of use",
+              "value": "**MY CAT BARK LOUD** — **MY**oglobin (earliest to rise, not cardiac-specific), **C**K-MB (best for reinfarction), **T**roponin (the gold standard for infarction), **B**NP (heart failure, not infarction), **L**DH (obsolete), **O**thers such as hs-CRP."
+            }
           ],
           "warning": "The source poster lists myoglobin, CK-MB and LDH alongside troponin as if all were in current use. They are not. In Australian practice high-sensitivity troponin has replaced all of them, and the older markers appear in exams only as history. The poster's troponin timings are for conventional assays — hs-troponin is detectable from 1 hour.",
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
-          "links": ["myocardial-infarction", "mi-ecg-evolution", "creatinine-clearance"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "myocardial-infarction",
+            "mi-ecg-evolution",
+            "creatinine-clearance"
+          ]
         }
       ]
     },
@@ -145,66 +432,216 @@
           "id": "heart-failure",
           "title": "Heart failure",
           "subtitle": "HFrEF · HFpEF · the four pillars",
-          "aka": ["heart failure", "HF", "HFrEF", "HFpEF", "congestive cardiac failure", "CCF", "cardiac failure", "ejection fraction", "NYHA"],
-          "status": { "label": "CONDITION", "tone": "red" },
-          "summary": "The heart cannot meet metabolic demand. A syndrome, not a diagnosis.",
-
-          "facts": [
-            { "label": "Definition", "value": "A **clinical syndrome** of typical symptoms (breathlessness, fatigue) and signs (oedema, crackles) caused by a structural or functional cardiac abnormality that impairs filling or ejection." },
-            { "label": "Why 'syndrome, not diagnosis' matters", "value": "Heart failure is never the end of the workup. Every case needs a cause identified — ischaemia, hypertension, valve disease, arrhythmia, cardiomyopathy — because treating the cause changes the outcome." },
-            { "label": "Commonest cause", "value": "**Ischaemic heart disease**, then hypertension. Together they account for the majority." },
-            { "label": "Other causes", "value": "Valvular disease, cardiomyopathy (dilated, hypertrophic, restrictive), arrhythmia (AF, tachycardia-induced), congenital disease, myocarditis, pericardial disease, thyroid disease, alcohol, and **anthracyclines and trastuzumab**." },
-            { "label": "Left-sided signs", "value": "Tachypnoea, bibasal crackles, **S3 gallop**, displaced apex beat. Symptoms: exertional dyspnoea → orthopnoea → paroxysmal nocturnal dyspnoea." },
-            { "label": "Right-sided signs", "value": "**Raised JVP**, hepatomegaly, ascites, pedal oedema." },
-            { "label": "S3 versus S4", "value": "**S3** = volume overload, a rapidly filling dilated ventricle. **S4** = a stiff, non-compliant ventricle resisting atrial contraction. S3 fits HFrEF; S4 fits HFpEF and hypertensive hypertrophy." },
-            { "label": "Natriuretic peptides", "value": "BNP and NT-proBNP are best used to **rule out** — a normal level in an untreated breathless patient makes heart failure unlikely. Raised in AF, renal impairment, sepsis and age; lowered by obesity." },
-            { "label": "The single most useful test", "value": "**Echocardiography** — it gives ejection fraction, valve status, wall motion and chamber size in one study, and separates HFrEF from HFpEF, which are treated differently." }
+          "aka": [
+            "heart failure",
+            "HF",
+            "HFrEF",
+            "HFpEF",
+            "congestive cardiac failure",
+            "CCF",
+            "cardiac failure",
+            "ejection fraction",
+            "NYHA",
+            "3 D's",
+            "L-VED"
           ],
-
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "The heart cannot meet metabolic demand. A syndrome, not a diagnosis.",
+          "facts": [
+            {
+              "label": "Definition",
+              "value": "A **clinical syndrome** of typical symptoms (breathlessness, fatigue) and signs (oedema, crackles) caused by a structural or functional cardiac abnormality that impairs filling or ejection."
+            },
+            {
+              "label": "Why 'syndrome, not diagnosis' matters",
+              "value": "Heart failure is never the end of the workup. Every case needs a cause identified — ischaemia, hypertension, valve disease, arrhythmia, cardiomyopathy — because treating the cause changes the outcome."
+            },
+            {
+              "label": "Commonest cause",
+              "value": "**Ischaemic heart disease**, then hypertension. Together they account for the majority."
+            },
+            {
+              "label": "Other causes",
+              "value": "Valvular disease, cardiomyopathy (dilated, hypertrophic, restrictive), arrhythmia (AF, tachycardia-induced), congenital disease, myocarditis, pericardial disease, thyroid disease, alcohol, and **anthracyclines and trastuzumab**."
+            },
+            {
+              "label": "Left-sided signs",
+              "value": "Tachypnoea, bibasal crackles, **S3 gallop**, displaced apex beat. Symptoms: exertional dyspnoea → orthopnoea → paroxysmal nocturnal dyspnoea."
+            },
+            {
+              "label": "Right-sided signs",
+              "value": "**Raised JVP**, hepatomegaly, ascites, pedal oedema."
+            },
+            {
+              "label": "S3 versus S4",
+              "value": "**S3** = volume overload, a rapidly filling dilated ventricle. **S4** = a stiff, non-compliant ventricle resisting atrial contraction. S3 fits HFrEF; S4 fits HFpEF and hypertensive hypertrophy."
+            },
+            {
+              "label": "Natriuretic peptides",
+              "value": "BNP and NT-proBNP are best used to **rule out** — a normal level in an untreated breathless patient makes heart failure unlikely. Raised in AF, renal impairment, sepsis and age; lowered by obesity."
+            },
+            {
+              "label": "The single most useful test",
+              "value": "**Echocardiography** — it gives ejection fraction, valve status, wall motion and chamber size in one study, and separates HFrEF from HFpEF, which are treated differently."
+            },
+            {
+              "label": "Mnemonics",
+              "value": "**3 D's** — the cardinal symptoms: **D**yspnoea, **D**ecreased exercise tolerance, **D**ependent oedema. **L-VED** — management of acute pulmonary oedema: **L**ash oxygen (high flow), **V** intravenous access and vital signs, **E**CG and evaluate the cause, **D**rugs (diuretic, nitrate, and treat the precipitant)."
+            }
+          ],
           "table": {
-            "cols": ["Classification", "Category", "Definition", "Treatment implication"],
+            "cols": [
+              "Classification",
+              "Category",
+              "Definition",
+              "Treatment implication"
+            ],
             "rows": [
-              ["By ejection fraction", "**HFrEF**", "EF under 40% — systolic dysfunction", "The four pillars all have mortality evidence here"],
-              ["", "HFmrEF", "EF 41–49% — mildly reduced", "Treat broadly as HFrEF"],
-              ["", "**HFpEF**", "EF 50% or more — diastolic dysfunction", "Only **SGLT2 inhibitors** have clear mortality benefit; otherwise treat comorbidity and congestion"],
-              ["By onset", "Acute", "Sudden and severe", "Oxygen, upright posture, IV diuretic, GTN; consider NIV"],
-              ["", "Chronic", "Gradual and progressive", "Disease-modifying therapy, uptitrated"],
-              ["NYHA class", "I → IV", "I no limitation · II slight · III marked · IV symptoms at rest", "Class guides prognosis and device eligibility"]
+              [
+                "By ejection fraction",
+                "**HFrEF**",
+                "EF under 40% — systolic dysfunction",
+                "The four pillars all have mortality evidence here"
+              ],
+              [
+                "",
+                "HFmrEF",
+                "EF 41–49% — mildly reduced",
+                "Treat broadly as HFrEF"
+              ],
+              [
+                "",
+                "**HFpEF**",
+                "EF 50% or more — diastolic dysfunction",
+                "Only **SGLT2 inhibitors** have clear mortality benefit; otherwise treat comorbidity and congestion"
+              ],
+              [
+                "By onset",
+                "Acute",
+                "Sudden and severe",
+                "Oxygen, upright posture, IV diuretic, GTN; consider NIV"
+              ],
+              [
+                "",
+                "Chronic",
+                "Gradual and progressive",
+                "Disease-modifying therapy, uptitrated"
+              ],
+              [
+                "NYHA class",
+                "I → IV",
+                "I no limitation · II slight · III marked · IV symptoms at rest",
+                "Class guides prognosis and device eligibility"
+              ]
             ]
           },
-
           "flowLabel": "Pathophysiology — the compensation that becomes the disease",
           "flow": [
-            { "step": "1", "title": "Cardiac output falls", "tone": "amber", "detail": "Whatever the initial insult, stroke volume drops and perfusion pressure falls." },
-            { "step": "2", "title": "Neurohormonal activation", "tone": "amber",
+            {
+              "step": "1",
+              "title": "Cardiac output falls",
+              "tone": "amber",
+              "detail": "Whatever the initial insult, stroke volume drops and perfusion pressure falls."
+            },
+            {
+              "step": "2",
+              "title": "Neurohormonal activation",
+              "tone": "amber",
               "detail": "The body responds as though the problem were **haemorrhage**: sympathetic nervous system, renin–angiotensin–aldosterone, and ADH all switch on.",
               "children": [
-                { "step": "2a", "title": "SNS", "detail": "↑ heart rate and contractility, and vasoconstriction. Short-term gain, long-term myocyte toxicity and arrhythmia — **this is what beta-blockers interrupt**." },
-                { "step": "2b", "title": "RAAS", "detail": "Angiotensin II vasoconstricts and drives aldosterone; sodium and water retention follow — **this is what ACE inhibitors, ARBs and MRAs interrupt**." }
-              ] },
-            { "step": "3", "title": "Preload and afterload both rise", "tone": "red", "detail": "Fluid retention raises preload; vasoconstriction raises afterload. The failing ventricle now faces a harder job than before it compensated." },
-            { "step": "4", "title": "Remodelling", "tone": "red", "detail": "Hypertrophy and chamber dilatation, with interstitial fibrosis and myocyte apoptosis. Progressive and largely irreversible." },
-            { "step": "5", "title": "Progressive pump failure", "tone": "red", "detail": "The compensatory response is itself the mechanism of deterioration. **Modern therapy works by blocking compensation, not by stimulating the heart** — which is why inotropes do not improve survival and beta-blockers do." }
+                {
+                  "step": "2a",
+                  "title": "SNS",
+                  "detail": "↑ heart rate and contractility, and vasoconstriction. Short-term gain, long-term myocyte toxicity and arrhythmia — **this is what beta-blockers interrupt**."
+                },
+                {
+                  "step": "2b",
+                  "title": "RAAS",
+                  "detail": "Angiotensin II vasoconstricts and drives aldosterone; sodium and water retention follow — **this is what ACE inhibitors, ARBs and MRAs interrupt**."
+                }
+              ]
+            },
+            {
+              "step": "3",
+              "title": "Preload and afterload both rise",
+              "tone": "red",
+              "detail": "Fluid retention raises preload; vasoconstriction raises afterload. The failing ventricle now faces a harder job than before it compensated."
+            },
+            {
+              "step": "4",
+              "title": "Remodelling",
+              "tone": "red",
+              "detail": "Hypertrophy and chamber dilatation, with interstitial fibrosis and myocyte apoptosis. Progressive and largely irreversible."
+            },
+            {
+              "step": "5",
+              "title": "Progressive pump failure",
+              "tone": "red",
+              "detail": "The compensatory response is itself the mechanism of deterioration. **Modern therapy works by blocking compensation, not by stimulating the heart** — which is why inotropes do not improve survival and beta-blockers do."
+            }
           ],
-
           "itemsLabel": "The four pillars of HFrEF — each has independent mortality benefit",
           "items": [
-            { "name": "1. ARNI, or ACE inhibitor / ARB", "detail": "Sacubitril–valsartan is superior to enalapril (PARADIGM-HF) and is now preferred. Blocks RAAS; ARNI additionally raises natriuretic peptides. Watch potassium and renal function; 36-hour washout when switching from an ACE inhibitor", "noIndex": true },
-            { "name": "2. Beta-blocker", "detail": "Bisoprolol, carvedilol or metoprolol succinate only. Blocks chronic sympathetic drive. **Start low, go slow, and only when euvolaemic** — starting during decompensation worsens it", "noIndex": true },
-            { "name": "3. MRA", "detail": "Spironolactone or eplerenone. Blocks aldosterone-driven fibrosis and sodium retention. Monitor potassium closely, especially alongside an ACE inhibitor or ARB", "noIndex": true },
-            { "name": "4. SGLT2 inhibitor", "detail": "Dapagliflozin or empagliflozin. **Benefit is independent of diabetes** — give it to non-diabetic patients too (DAPA-HF, EMPEROR-Reduced). The only pillar with clear benefit in HFpEF as well", "noIndex": true },
-            { "name": "Loop diuretic", "detail": "Frusemide. Relieves congestion and symptoms — **not a pillar**, no mortality benefit. Use the lowest dose that keeps the patient dry", "noIndex": true },
-            { "name": "Ivabradine", "detail": "Add if sinus rhythm and heart rate remains 70 or above on a maximally tolerated beta-blocker", "noIndex": true },
-            { "name": "Digoxin", "detail": "Reduces hospitalisation, not mortality. Useful with coexisting AF", "noIndex": true },
-            { "name": "Devices", "detail": "ICD for EF 35% or less despite optimal therapy; CRT if QRS is broad with LBBB morphology", "noIndex": true }
+            {
+              "name": "1. ARNI, or ACE inhibitor / ARB",
+              "detail": "Sacubitril–valsartan is superior to enalapril (PARADIGM-HF) and is now preferred. Blocks RAAS; ARNI additionally raises natriuretic peptides. Watch potassium and renal function; 36-hour washout when switching from an ACE inhibitor",
+              "noIndex": true
+            },
+            {
+              "name": "2. Beta-blocker",
+              "detail": "Bisoprolol, carvedilol or metoprolol succinate only. Blocks chronic sympathetic drive. **Start low, go slow, and only when euvolaemic** — starting during decompensation worsens it",
+              "noIndex": true
+            },
+            {
+              "name": "3. MRA",
+              "detail": "Spironolactone or eplerenone. Blocks aldosterone-driven fibrosis and sodium retention. Monitor potassium closely, especially alongside an ACE inhibitor or ARB",
+              "noIndex": true
+            },
+            {
+              "name": "4. SGLT2 inhibitor",
+              "detail": "Dapagliflozin or empagliflozin. **Benefit is independent of diabetes** — give it to non-diabetic patients too (DAPA-HF, EMPEROR-Reduced). The only pillar with clear benefit in HFpEF as well",
+              "noIndex": true
+            },
+            {
+              "name": "Loop diuretic",
+              "detail": "Frusemide. Relieves congestion and symptoms — **not a pillar**, no mortality benefit. Use the lowest dose that keeps the patient dry",
+              "noIndex": true
+            },
+            {
+              "name": "Ivabradine",
+              "detail": "Add if sinus rhythm and heart rate remains 70 or above on a maximally tolerated beta-blocker",
+              "noIndex": true
+            },
+            {
+              "name": "Digoxin",
+              "detail": "Reduces hospitalisation, not mortality. Useful with coexisting AF",
+              "noIndex": true
+            },
+            {
+              "name": "Devices",
+              "detail": "ICD for EF 35% or less despite optimal therapy; CRT if QRS is broad with LBBB morphology",
+              "noIndex": true
+            }
           ],
-
           "warning": "The source poster gives the four pillars as **ACE inhibitor/ARB, beta-blocker, diuretic and MRA**. That is out of date in two ways. **Diuretics are not a pillar** — they relieve symptoms and have never shown a mortality benefit. The fourth pillar is now the **SGLT2 inhibitor**, whose benefit is independent of diabetic status. **ARNI** (sacubitril–valsartan) has also largely replaced the plain ACE inhibitor as first pillar. Learn it as ARNI, beta-blocker, MRA, SGLT2 — with a diuretic alongside for congestion.",
-
           "body": "**Non-pharmacological management.** Salt restriction, fluid restriction to 1.5–2 L daily in advanced disease, daily weights, and regular exercise or formal cardiac rehabilitation. **A gain of more than 2 kg over three days signals decompensation** and should trigger a diuretic adjustment before the patient becomes breathless — this is the single most useful thing to teach a patient.\n\n**Complications.** Acute pulmonary oedema, cardiogenic shock, arrhythmia (AF and ventricular tachycardia), thromboembolism, cardiorenal syndrome, cardiac cachexia, and refractory end-stage failure requiring inotrope support, mechanical support or transplantation.\n\n**Surgical relevance.** Heart failure is among the strongest predictors of perioperative cardiac morbidity, and matters more than the ejection fraction number alone. Decompensated failure is a reason to defer non-urgent surgery.",
-
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "source-corrected"],
-          "links": ["myocardial-infarction", "beta-blockers", "antihypertensive-classes", "sglt2-inhibitors", "digoxin", "nitrates"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "myocardial-infarction",
+            "beta-blockers",
+            "antihypertensive-classes",
+            "sglt2-inhibitors",
+            "digoxin",
+            "nitrates"
+          ]
         }
       ]
     },
@@ -215,55 +652,170 @@
           "id": "hypertension",
           "title": "Hypertension",
           "subtitle": "the silent killer",
-          "aka": ["hypertension", "high blood pressure", "HTN", "essential hypertension", "secondary hypertension", "blood pressure"],
-          "status": { "label": "CONDITION", "tone": "red" },
-          "summary": "Usually asymptomatic; damage accrues silently in five target organs.",
-
-          "facts": [
-            { "label": "Definition", "value": "Persistent elevation of arterial pressure, conventionally **140/90 mmHg or above** on repeated clinic measurement in Australian practice." },
-            { "label": "Primary (essential) hypertension", "value": "**90–95%** of cases. No single identifiable cause — polygenic predisposition plus salt intake, obesity, alcohol, inactivity and age." },
-            { "label": "When to suspect secondary hypertension", "value": "Onset **under 30 or over 55**, resistant to three drugs including a diuretic, sudden loss of previously good control, hypokalaemia, or any suggestive clinical clue." },
-            { "label": "Secondary causes", "value": "Renal parenchymal disease and **renal artery stenosis**; primary aldosteronism (Conn); phaeochromocytoma; Cushing; thyroid disease; coarctation; obstructive sleep apnoea; drugs — NSAIDs, corticosteroids, the combined pill, decongestants, ciclosporin, liquorice." },
-            { "label": "The commonest surgically relevant secondary cause", "value": "**Primary aldosteronism** is far more common than historically taught — up to 5–10% of hypertensives, and it is curable by adrenalectomy when unilateral. Screen with an aldosterone-to-renin ratio in resistant hypertension or hypokalaemia." },
-            { "label": "Measurement technique", "value": "Seated and rested 5 minutes, arm supported at heart level, correctly sized cuff, average of two readings. **A cuff that is too small over-reads** — a frequent cause of spurious diagnosis in obesity." },
-            { "label": "White coat and masked hypertension", "value": "Clinic readings alone are unreliable. **Ambulatory or home monitoring** confirms the diagnosis. Masked hypertension — normal in clinic, high at home — carries the same risk as sustained hypertension and is easily missed." }
+          "aka": [
+            "hypertension",
+            "high blood pressure",
+            "HTN",
+            "essential hypertension",
+            "secondary hypertension",
+            "blood pressure"
           ],
-
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Usually asymptomatic; damage accrues silently in five target organs.",
+          "facts": [
+            {
+              "label": "Definition",
+              "value": "Persistent elevation of arterial pressure, conventionally **140/90 mmHg or above** on repeated clinic measurement in Australian practice."
+            },
+            {
+              "label": "Primary (essential) hypertension",
+              "value": "**90–95%** of cases. No single identifiable cause — polygenic predisposition plus salt intake, obesity, alcohol, inactivity and age."
+            },
+            {
+              "label": "When to suspect secondary hypertension",
+              "value": "Onset **under 30 or over 55**, resistant to three drugs including a diuretic, sudden loss of previously good control, hypokalaemia, or any suggestive clinical clue."
+            },
+            {
+              "label": "Secondary causes",
+              "value": "Renal parenchymal disease and **renal artery stenosis**; primary aldosteronism (Conn); phaeochromocytoma; Cushing; thyroid disease; coarctation; obstructive sleep apnoea; drugs — NSAIDs, corticosteroids, the combined pill, decongestants, ciclosporin, liquorice."
+            },
+            {
+              "label": "The commonest surgically relevant secondary cause",
+              "value": "**Primary aldosteronism** is far more common than historically taught — up to 5–10% of hypertensives, and it is curable by adrenalectomy when unilateral. Screen with an aldosterone-to-renin ratio in resistant hypertension or hypokalaemia."
+            },
+            {
+              "label": "Measurement technique",
+              "value": "Seated and rested 5 minutes, arm supported at heart level, correctly sized cuff, average of two readings. **A cuff that is too small over-reads** — a frequent cause of spurious diagnosis in obesity."
+            },
+            {
+              "label": "White coat and masked hypertension",
+              "value": "Clinic readings alone are unreliable. **Ambulatory or home monitoring** confirms the diagnosis. Masked hypertension — normal in clinic, high at home — carries the same risk as sustained hypertension and is easily missed."
+            }
+          ],
           "table": {
-            "cols": ["Target organ", "Damage", "How it is detected"],
+            "cols": [
+              "Target organ",
+              "Damage",
+              "How it is detected"
+            ],
             "rows": [
-              ["**Brain**", "Stroke, transient ischaemic attack, vascular dementia, hypertensive encephalopathy", "History, imaging"],
-              ["**Heart**", "LV hypertrophy, ischaemic heart disease, heart failure, atrial fibrillation", "ECG, echocardiography"],
-              ["**Kidney**", "Hypertensive nephrosclerosis, chronic kidney disease", "eGFR, urine albumin:creatinine ratio"],
-              ["**Eye**", "Hypertensive retinopathy — arteriolar narrowing, AV nipping, haemorrhage, exudate, papilloedema", "Fundoscopy"],
-              ["**Vasculature**", "Aortic aneurysm and dissection, peripheral arterial disease", "Examination, imaging"]
+              [
+                "**Brain**",
+                "Stroke, transient ischaemic attack, vascular dementia, hypertensive encephalopathy",
+                "History, imaging"
+              ],
+              [
+                "**Heart**",
+                "LV hypertrophy, ischaemic heart disease, heart failure, atrial fibrillation",
+                "ECG, echocardiography"
+              ],
+              [
+                "**Kidney**",
+                "Hypertensive nephrosclerosis, chronic kidney disease",
+                "eGFR, urine albumin:creatinine ratio"
+              ],
+              [
+                "**Eye**",
+                "Hypertensive retinopathy — arteriolar narrowing, AV nipping, haemorrhage, exudate, papilloedema",
+                "Fundoscopy"
+              ],
+              [
+                "**Vasculature**",
+                "Aortic aneurysm and dissection, peripheral arterial disease",
+                "Examination, imaging"
+              ]
             ]
           },
-
           "itemsLabel": "Drug choice — driven by comorbidity, not by potency",
           "items": [
-            { "name": "ACE inhibitor or ARB", "detail": "First line under 55 and in anyone with diabetes, proteinuria, heart failure or previous MI. Contraindicated in pregnancy and bilateral renal artery stenosis", "noIndex": true },
-            { "name": "Calcium channel blocker", "detail": "First line over 55 and in patients of African or Caribbean descent. Also good with angina or Raynaud", "noIndex": true },
-            { "name": "Thiazide-like diuretic", "detail": "Indapamide preferred over hydrochlorothiazide. Useful in the elderly and in heart failure. Avoid in gout", "noIndex": true },
-            { "name": "Beta-blocker", "detail": "Not first line for hypertension alone. Add when there is angina, previous MI, heart failure or a need for rate control", "noIndex": true },
-            { "name": "Spironolactone", "detail": "The evidence-based fourth agent in resistant hypertension (PATHWAY-2), provided potassium is below 4.5", "noIndex": true },
-            { "name": "Alpha-blocker", "detail": "Add-on; useful when there is coexisting benign prostatic hyperplasia", "noIndex": true },
-            { "name": "Methyldopa or labetalol", "detail": "Hypertension in pregnancy — both have a long safety record", "noIndex": true }
+            {
+              "name": "ACE inhibitor or ARB",
+              "detail": "First line under 55 and in anyone with diabetes, proteinuria, heart failure or previous MI. Contraindicated in pregnancy and bilateral renal artery stenosis",
+              "noIndex": true
+            },
+            {
+              "name": "Calcium channel blocker",
+              "detail": "First line over 55 and in patients of African or Caribbean descent. Also good with angina or Raynaud",
+              "noIndex": true
+            },
+            {
+              "name": "Thiazide-like diuretic",
+              "detail": "Indapamide preferred over hydrochlorothiazide. Useful in the elderly and in heart failure. Avoid in gout",
+              "noIndex": true
+            },
+            {
+              "name": "Beta-blocker",
+              "detail": "Not first line for hypertension alone. Add when there is angina, previous MI, heart failure or a need for rate control",
+              "noIndex": true
+            },
+            {
+              "name": "Spironolactone",
+              "detail": "The evidence-based fourth agent in resistant hypertension (PATHWAY-2), provided potassium is below 4.5",
+              "noIndex": true
+            },
+            {
+              "name": "Alpha-blocker",
+              "detail": "Add-on; useful when there is coexisting benign prostatic hyperplasia",
+              "noIndex": true
+            },
+            {
+              "name": "Methyldopa or labetalol",
+              "detail": "Hypertension in pregnancy — both have a long safety record",
+              "noIndex": true
+            }
           ],
-
           "flowLabel": "Escalation — tap a step",
           "flow": [
-            { "step": "1", "title": "Lifestyle for everyone", "tone": "green", "detail": "Salt under 5–6 g daily, weight reduction, **DASH-style diet**, alcohol moderation, 150 minutes of aerobic exercise weekly, smoking cessation. Effect sizes are comparable to a single drug." },
-            { "step": "2", "title": "One drug", "tone": "blue", "detail": "ACE inhibitor or ARB if under 55; calcium channel blocker if over 55. Recheck at 4 weeks." },
-            { "step": "3", "title": "Two drugs", "tone": "amber", "detail": "**ACE inhibitor or ARB plus calcium channel blocker.** Combining two agents at moderate dose beats maximising one — more effect, fewer dose-related adverse effects. Single-pill combinations improve adherence." },
-            { "step": "4", "title": "Three drugs", "tone": "amber", "detail": "Add a thiazide-like diuretic. This is the point at which secondary causes and non-adherence should be actively reconsidered." },
-            { "step": "5", "title": "Resistant hypertension", "tone": "red", "detail": "Uncontrolled on three drugs including a diuretic. Add **spironolactone**, confirm adherence, screen for secondary causes, and refer." }
+            {
+              "step": "1",
+              "title": "Lifestyle for everyone",
+              "tone": "green",
+              "detail": "Salt under 5–6 g daily, weight reduction, **DASH-style diet**, alcohol moderation, 150 minutes of aerobic exercise weekly, smoking cessation. Effect sizes are comparable to a single drug."
+            },
+            {
+              "step": "2",
+              "title": "One drug",
+              "tone": "blue",
+              "detail": "ACE inhibitor or ARB if under 55; calcium channel blocker if over 55. Recheck at 4 weeks."
+            },
+            {
+              "step": "3",
+              "title": "Two drugs",
+              "tone": "amber",
+              "detail": "**ACE inhibitor or ARB plus calcium channel blocker.** Combining two agents at moderate dose beats maximising one — more effect, fewer dose-related adverse effects. Single-pill combinations improve adherence."
+            },
+            {
+              "step": "4",
+              "title": "Three drugs",
+              "tone": "amber",
+              "detail": "Add a thiazide-like diuretic. This is the point at which secondary causes and non-adherence should be actively reconsidered."
+            },
+            {
+              "step": "5",
+              "title": "Resistant hypertension",
+              "tone": "red",
+              "detail": "Uncontrolled on three drugs including a diuretic. Add **spironolactone**, confirm adherence, screen for secondary causes, and refer."
+            }
           ],
-
           "warning": "Hypertension is nearly always asymptomatic. Headache, epistaxis and dizziness are **not** reliable features, and treating to relieve symptoms is the wrong frame — the entire justification for treatment is silent prevention of stroke, infarction, heart failure and renal failure. Patients stop their tablets because they feel no benefit; that expectation has to be set at the first consultation.",
-
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
-          "links": ["antihypertensive-classes", "heart-failure", "myocardial-infarction", "hypertensive-emergency", "beta-blockers", "calcium-channel-blockers", "alpha1-blockers", "methyldopa"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "antihypertensive-classes",
+            "heart-failure",
+            "myocardial-infarction",
+            "hypertensive-emergency",
+            "beta-blockers",
+            "calcium-channel-blockers",
+            "alpha1-blockers",
+            "methyldopa"
+          ]
         }
       ]
     },
@@ -274,69 +826,213 @@
           "id": "atrial-fibrillation",
           "title": "Atrial fibrillation",
           "subtitle": "rate · rhythm · anticoagulation",
-          "aka": ["atrial fibrillation", "AF", "AFib", "irregularly irregular", "CHA2DS2-VA", "CHADSVASc", "rate control", "rhythm control"],
-          "status": { "label": "CONDITION", "tone": "red" },
-          "summary": "Three separate decisions: rate, rhythm, and stroke prevention.",
-
-          "facts": [
-            { "label": "Definition", "value": "Disorganised atrial electrical activity at 300–600 per minute with irregular ventricular response. **Irregularly irregular pulse, absent P waves, fibrillatory baseline.**" },
-            { "label": "Why it causes stroke", "value": "The fibrillating atrium does not empty. Stasis in the **left atrial appendage** forms thrombus, which embolises. AF accounts for roughly a quarter to a third of all ischaemic strokes, and AF-related strokes are larger and more disabling." },
-            { "label": "Loss of the atrial kick", "value": "Costs 20–30% of cardiac output. Tolerated in a normal heart; poorly tolerated in mitral stenosis, hypertrophic cardiomyopathy and HFpEF, where filling depends on it." },
-            { "label": "Classification", "value": "**Paroxysmal** — terminates within 7 days. **Persistent** — over 7 days or needs cardioversion. **Permanent** — rhythm control abandoned by agreement." },
-            { "label": "Reversible causes to exclude", "value": "**Sepsis, thyrotoxicosis, alcohol, electrolyte disturbance, pulmonary embolism, and the postoperative state.** Treat these and the AF often resolves — anticoagulating a septic patient's AF while missing the sepsis is a common error." },
-            { "label": "Surgical relevance", "value": "New AF after major abdominal or thoracic surgery is common and is frequently the **first sign of a complication** — anastomotic leak, sepsis, PE, hypovolaemia. Look for the cause before reaching for the rate-control drug." }
+          "aka": [
+            "atrial fibrillation",
+            "AF",
+            "AFib",
+            "irregularly irregular",
+            "CHA2DS2-VA",
+            "CHADSVASc",
+            "rate control",
+            "rhythm control",
+            "CHADS2",
+            "CHA2DS2-VASc",
+            "CHADS"
           ],
-
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Three separate decisions: rate, rhythm, and stroke prevention.",
+          "facts": [
+            {
+              "label": "Definition",
+              "value": "Disorganised atrial electrical activity at 300–600 per minute with irregular ventricular response. **Irregularly irregular pulse, absent P waves, fibrillatory baseline.**"
+            },
+            {
+              "label": "Why it causes stroke",
+              "value": "The fibrillating atrium does not empty. Stasis in the **left atrial appendage** forms thrombus, which embolises. AF accounts for roughly a quarter to a third of all ischaemic strokes, and AF-related strokes are larger and more disabling."
+            },
+            {
+              "label": "Loss of the atrial kick",
+              "value": "Costs 20–30% of cardiac output. Tolerated in a normal heart; poorly tolerated in mitral stenosis, hypertrophic cardiomyopathy and HFpEF, where filling depends on it."
+            },
+            {
+              "label": "Classification",
+              "value": "**Paroxysmal** — terminates within 7 days. **Persistent** — over 7 days or needs cardioversion. **Permanent** — rhythm control abandoned by agreement."
+            },
+            {
+              "label": "Reversible causes to exclude",
+              "value": "**Sepsis, thyrotoxicosis, alcohol, electrolyte disturbance, pulmonary embolism, and the postoperative state.** Treat these and the AF often resolves — anticoagulating a septic patient's AF while missing the sepsis is a common error."
+            },
+            {
+              "label": "Surgical relevance",
+              "value": "New AF after major abdominal or thoracic surgery is common and is frequently the **first sign of a complication** — anastomotic leak, sepsis, PE, hypovolaemia. Look for the cause before reaching for the rate-control drug."
+            },
+            {
+              "label": "Mnemonic — stroke risk scoring",
+              "value": "**CHA₂DS₂-VASc** — **C**ongestive heart failure, **H**ypertension, **A**ge 75 or over (**2 points**), **D**iabetes, **S**troke or TIA (**2 points**), **V**ascular disease, **A**ge 65–74, **S**ex category (female). The older **CHADS₂** omits the vascular, younger-age and sex terms and is now largely superseded."
+            }
+          ],
           "flowLabel": "Three decisions — tap each",
           "flow": [
-            { "step": "1", "title": "Is the patient unstable?", "tone": "red", "detail": "Hypotension, ischaemic chest pain, acute heart failure or reduced consciousness attributable to the arrhythmia → **immediate synchronised DC cardioversion**. Everything else waits." },
-            { "step": "2", "title": "Rate or rhythm?", "tone": "amber",
+            {
+              "step": "1",
+              "title": "Is the patient unstable?",
+              "tone": "red",
+              "detail": "Hypotension, ischaemic chest pain, acute heart failure or reduced consciousness attributable to the arrhythmia → **immediate synchronised DC cardioversion**. Everything else waits."
+            },
+            {
+              "step": "2",
+              "title": "Rate or rhythm?",
+              "tone": "amber",
               "detail": "For most patients, rate control is as good as rhythm control for mortality (AFFIRM). Rhythm control is favoured in the young, the symptomatic, the newly diagnosed, and in heart failure.",
               "children": [
-                { "step": "2a", "title": "Rate control", "detail": "**Beta-blocker** first line. **Diltiazem or verapamil** if beta-blockers are contraindicated — but **not in HFrEF**. **Digoxin** for the sedentary or hypotensive patient; poor with exertion. Target under 110 at rest is as good as strict control." },
-                { "step": "2b", "title": "Rhythm control", "detail": "Flecainide (only with structurally normal heart), amiodarone, sotalol; DC cardioversion; catheter ablation. **Early rhythm control within a year of diagnosis improves outcomes** (EAST-AFNET 4)." },
-                { "step": "2c", "title": "The 48-hour rule", "detail": "If AF has been present **over 48 hours or the duration is unknown**, cardioversion needs either 3 weeks of prior anticoagulation or a transoesophageal echo to exclude atrial thrombus. Cardioverting an unanticoagulated patient outside that window can embolise a clot." }
-              ] },
-            { "step": "3", "title": "Anticoagulate?", "tone": "violet", "detail": "Score the stroke risk and decide. **This decision is independent of the rate/rhythm choice** — restoring sinus rhythm does not remove the need for anticoagulation, and paroxysmal AF carries the same stroke risk as permanent." }
+                {
+                  "step": "2a",
+                  "title": "Rate control",
+                  "detail": "**Beta-blocker** first line. **Diltiazem or verapamil** if beta-blockers are contraindicated — but **not in HFrEF**. **Digoxin** for the sedentary or hypotensive patient; poor with exertion. Target under 110 at rest is as good as strict control."
+                },
+                {
+                  "step": "2b",
+                  "title": "Rhythm control",
+                  "detail": "Flecainide (only with structurally normal heart), amiodarone, sotalol; DC cardioversion; catheter ablation. **Early rhythm control within a year of diagnosis improves outcomes** (EAST-AFNET 4)."
+                },
+                {
+                  "step": "2c",
+                  "title": "The 48-hour rule",
+                  "detail": "If AF has been present **over 48 hours or the duration is unknown**, cardioversion needs either 3 weeks of prior anticoagulation or a transoesophageal echo to exclude atrial thrombus. Cardioverting an unanticoagulated patient outside that window can embolise a clot."
+                }
+              ]
+            },
+            {
+              "step": "3",
+              "title": "Anticoagulate?",
+              "tone": "violet",
+              "detail": "Score the stroke risk and decide. **This decision is independent of the rate/rhythm choice** — restoring sinus rhythm does not remove the need for anticoagulation, and paroxysmal AF carries the same stroke risk as permanent."
+            }
           ],
-
           "calc": {
             "label": "CHA₂DS₂-VA score — annual stroke risk",
             "mode": "sum",
             "unit": "points",
             "decimals": 0,
             "inputs": [
-              { "id": "c", "label": "Congestive heart failure or LV dysfunction", "type": "check", "value": 1 },
-              { "id": "h", "label": "Hypertension", "type": "check", "value": 1 },
-              { "id": "a2", "label": "Age 75 or over", "type": "check", "value": 2 },
-              { "id": "d", "label": "Diabetes mellitus", "type": "check", "value": 1 },
-              { "id": "s2", "label": "Previous stroke, TIA or thromboembolism", "type": "check", "value": 2 },
-              { "id": "v", "label": "Vascular disease — prior MI, PAD or aortic plaque", "type": "check", "value": 1 },
-              { "id": "a", "label": "Age 65–74", "type": "check", "value": 1 }
+              {
+                "id": "c",
+                "label": "Congestive heart failure or LV dysfunction",
+                "type": "check",
+                "value": 1
+              },
+              {
+                "id": "h",
+                "label": "Hypertension",
+                "type": "check",
+                "value": 1
+              },
+              {
+                "id": "a2",
+                "label": "Age 75 or over",
+                "type": "check",
+                "value": 2
+              },
+              {
+                "id": "d",
+                "label": "Diabetes mellitus",
+                "type": "check",
+                "value": 1
+              },
+              {
+                "id": "s2",
+                "label": "Previous stroke, TIA or thromboembolism",
+                "type": "check",
+                "value": 2
+              },
+              {
+                "id": "v",
+                "label": "Vascular disease — prior MI, PAD or aortic plaque",
+                "type": "check",
+                "value": 1
+              },
+              {
+                "id": "a",
+                "label": "Age 65–74",
+                "type": "check",
+                "value": 1
+              }
             ],
             "bands": [
-              { "max": 0, "label": "Low — anticoagulation not routinely indicated", "tone": "green" },
-              { "max": 1, "label": "Intermediate — consider anticoagulation, discuss with the patient", "tone": "amber" },
-              { "label": "**Anticoagulate** — a DOAC unless mechanical valve or moderate-to-severe mitral stenosis", "tone": "red" }
+              {
+                "max": 0,
+                "label": "Low — anticoagulation not routinely indicated",
+                "tone": "green"
+              },
+              {
+                "max": 1,
+                "label": "Intermediate — consider anticoagulation, discuss with the patient",
+                "tone": "amber"
+              },
+              {
+                "label": "**Anticoagulate** — a DOAC unless mechanical valve or moderate-to-severe mitral stenosis",
+                "tone": "red"
+              }
             ],
             "note": "**CHA₂DS₂-VA**, the 2024 ESC revision, which **removed the sex category** (the old Sc point) because sex is a risk modifier rather than an independent factor and the older score over-treated women at low absolute risk. Do not tick both age boxes — 75 or over scores 2 and excludes the 65–74 point. Assess bleeding risk separately with HAS-BLED, and remember a high bleeding score is a prompt to modify reversible risk factors, **not** a reason to withhold anticoagulation."
           },
-
           "itemsLabel": "Drugs used in AF",
           "items": [
-            { "name": "Metoprolol / bisoprolol", "detail": "First-line rate control. Slows AV nodal conduction; effective on exertion as well as at rest", "noIndex": true },
-            { "name": "Diltiazem / verapamil", "detail": "Rate control when beta-blockers are contraindicated. **Avoid in HFrEF** — negative inotropes. Never combine IV with a beta-blocker", "noIndex": true },
-            { "name": "Digoxin", "detail": "Vagally mediated, so it controls rate at rest but not on exertion. Suits the sedentary, hypotensive or heart failure patient", "noIndex": true },
-            { "name": "Amiodarone", "detail": "Rate and rhythm control; usable in structural heart disease and in the haemodynamically fragile. Substantial long-term thyroid, pulmonary, hepatic and ocular toxicity", "noIndex": true },
-            { "name": "Flecainide", "detail": "Rhythm control and 'pill in the pocket' — **only with a structurally normal heart**. Proarrhythmic after infarction (CAST)", "noIndex": true },
-            { "name": "DOACs", "detail": "Apixaban, rivaroxaban, dabigatran. First-line anticoagulation in non-valvular AF — as effective as warfarin with less intracranial haemorrhage", "noIndex": true },
-            { "name": "Warfarin", "detail": "Still required for **mechanical valves and moderate-to-severe mitral stenosis**, where DOACs are contraindicated", "noIndex": true }
+            {
+              "name": "Metoprolol / bisoprolol",
+              "detail": "First-line rate control. Slows AV nodal conduction; effective on exertion as well as at rest",
+              "noIndex": true
+            },
+            {
+              "name": "Diltiazem / verapamil",
+              "detail": "Rate control when beta-blockers are contraindicated. **Avoid in HFrEF** — negative inotropes. Never combine IV with a beta-blocker",
+              "noIndex": true
+            },
+            {
+              "name": "Digoxin",
+              "detail": "Vagally mediated, so it controls rate at rest but not on exertion. Suits the sedentary, hypotensive or heart failure patient",
+              "noIndex": true
+            },
+            {
+              "name": "Amiodarone",
+              "detail": "Rate and rhythm control; usable in structural heart disease and in the haemodynamically fragile. Substantial long-term thyroid, pulmonary, hepatic and ocular toxicity",
+              "noIndex": true
+            },
+            {
+              "name": "Flecainide",
+              "detail": "Rhythm control and 'pill in the pocket' — **only with a structurally normal heart**. Proarrhythmic after infarction (CAST)",
+              "noIndex": true
+            },
+            {
+              "name": "DOACs",
+              "detail": "Apixaban, rivaroxaban, dabigatran. First-line anticoagulation in non-valvular AF — as effective as warfarin with less intracranial haemorrhage",
+              "noIndex": true
+            },
+            {
+              "name": "Warfarin",
+              "detail": "Still required for **mechanical valves and moderate-to-severe mitral stenosis**, where DOACs are contraindicated",
+              "noIndex": true
+            }
           ],
-
           "warning": "Do not give an AV nodal blocking drug — beta-blocker, verapamil, diltiazem or digoxin — to AF with pre-excitation (**WPW**, a broad, fast, irregular tachycardia). Blocking the AV node pushes conduction down the accessory pathway and can precipitate ventricular fibrillation. Those patients need synchronised cardioversion or procainamide.",
-
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "emergency", "calculator"],
-          "links": ["cardiac-ecg-basics", "beta-blockers", "calcium-channel-blockers", "digoxin", "heart-failure", "cardiac-cycle"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield",
+            "emergency",
+            "calculator"
+          ],
+          "links": [
+            "cardiac-ecg-basics",
+            "beta-blockers",
+            "calcium-channel-blockers",
+            "digoxin",
+            "heart-failure",
+            "cardiac-cycle"
+          ]
         }
       ]
     },
@@ -347,58 +1043,188 @@
           "id": "valvular-heart-disease",
           "title": "Valvular heart disease",
           "subtitle": "stenosis and regurgitation",
-          "aka": ["valvular heart disease", "valve disease", "aortic stenosis", "mitral regurgitation", "mitral stenosis", "aortic regurgitation", "VHD", "valve replacement", "rheumatic heart disease"],
-          "status": { "label": "CONDITION", "tone": "red" },
-          "summary": "Stenosis obstructs outflow; regurgitation volume-loads the chamber behind.",
-
-          "facts": [
-            { "label": "The two lesion types", "value": "**Stenosis** — narrowing of the opening, obstructing forward flow, causing a **pressure load**. **Regurgitation** — incompetent closure allowing backflow, causing a **volume load**." },
-            { "label": "The distinction that drives everything", "value": "A **pressure-loaded** ventricle hypertrophies concentrically and stays small. A **volume-loaded** ventricle dilates. This determines the murmur, the apex beat, the ECG and how quickly the ventricle fails." },
-            { "label": "Commonest cause worldwide", "value": "**Rheumatic fever** — still the dominant cause of mitral stenosis globally, and disproportionately affects Aboriginal and Torres Strait Islander Australians, in whom rheumatic heart disease remains a major burden." },
-            { "label": "Commonest cause of aortic stenosis in Australia", "value": "**Calcific degeneration** in the elderly. In the under-65s, suspect a **bicuspid aortic valve** — present in 1–2% of the population and associated with aortic coarctation and aortopathy." },
-            { "label": "Why mitral stenosis causes atrial fibrillation", "value": "Obstruction at the mitral valve raises left atrial pressure and dilates the atrium. The stretched atrium fibrillates — and AF then removes the atrial kick the stenotic valve depended on, often precipitating acute decompensation." },
-            { "label": "The investigation that settles it", "value": "**Transthoracic echocardiography** — gradient, valve area, chamber size, ventricular function, and pulmonary pressures in a single study." },
-            { "label": "Why severity and murmur loudness diverge", "value": "As aortic stenosis becomes critical and the ventricle fails, it can no longer generate a loud murmur. **A quiet murmur with a slow-rising pulse and soft S2 indicates severe disease**, not mild." }
+          "aka": [
+            "valvular heart disease",
+            "valve disease",
+            "aortic stenosis",
+            "mitral regurgitation",
+            "mitral stenosis",
+            "aortic regurgitation",
+            "VHD",
+            "valve replacement",
+            "rheumatic heart disease"
           ],
-
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Stenosis obstructs outflow; regurgitation volume-loads the chamber behind.",
+          "facts": [
+            {
+              "label": "The two lesion types",
+              "value": "**Stenosis** — narrowing of the opening, obstructing forward flow, causing a **pressure load**. **Regurgitation** — incompetent closure allowing backflow, causing a **volume load**."
+            },
+            {
+              "label": "The distinction that drives everything",
+              "value": "A **pressure-loaded** ventricle hypertrophies concentrically and stays small. A **volume-loaded** ventricle dilates. This determines the murmur, the apex beat, the ECG and how quickly the ventricle fails."
+            },
+            {
+              "label": "Commonest cause worldwide",
+              "value": "**Rheumatic fever** — still the dominant cause of mitral stenosis globally, and disproportionately affects Aboriginal and Torres Strait Islander Australians, in whom rheumatic heart disease remains a major burden."
+            },
+            {
+              "label": "Commonest cause of aortic stenosis in Australia",
+              "value": "**Calcific degeneration** in the elderly. In the under-65s, suspect a **bicuspid aortic valve** — present in 1–2% of the population and associated with aortic coarctation and aortopathy."
+            },
+            {
+              "label": "Why mitral stenosis causes atrial fibrillation",
+              "value": "Obstruction at the mitral valve raises left atrial pressure and dilates the atrium. The stretched atrium fibrillates — and AF then removes the atrial kick the stenotic valve depended on, often precipitating acute decompensation."
+            },
+            {
+              "label": "The investigation that settles it",
+              "value": "**Transthoracic echocardiography** — gradient, valve area, chamber size, ventricular function, and pulmonary pressures in a single study."
+            },
+            {
+              "label": "Why severity and murmur loudness diverge",
+              "value": "As aortic stenosis becomes critical and the ventricle fails, it can no longer generate a loud murmur. **A quiet murmur with a slow-rising pulse and soft S2 indicates severe disease**, not mild."
+            }
+          ],
           "table": {
-            "cols": ["Lesion", "Load", "Chamber affected", "Murmur", "Discriminating sign"],
+            "cols": [
+              "Lesion",
+              "Load",
+              "Chamber affected",
+              "Murmur",
+              "Discriminating sign"
+            ],
             "rows": [
-              ["**Aortic stenosis**", "Pressure on LV", "LV hypertrophy, small cavity", "Ejection systolic → carotids", "**Slow-rising pulse, narrow pulse pressure, soft S2**"],
-              ["**Aortic regurgitation**", "Volume on LV", "LV dilatation", "Early diastolic, sitting forward", "**Collapsing pulse, wide pulse pressure**"],
-              ["**Mitral stenosis**", "Pressure on LA", "LA dilatation, then pulmonary hypertension", "Mid-diastolic rumble, opening snap", "**Malar flush, tapping apex, AF**"],
-              ["**Mitral regurgitation**", "Volume on LA and LV", "Both dilate", "Pansystolic → axilla", "**Displaced apex, soft S1, S3**"],
-              ["Tricuspid regurgitation", "Volume on RA and RV", "Right heart dilatation", "Pansystolic, left sternal edge", "**Giant v waves, pulsatile liver, louder on inspiration**"]
+              [
+                "**Aortic stenosis**",
+                "Pressure on LV",
+                "LV hypertrophy, small cavity",
+                "Ejection systolic → carotids",
+                "**Slow-rising pulse, narrow pulse pressure, soft S2**"
+              ],
+              [
+                "**Aortic regurgitation**",
+                "Volume on LV",
+                "LV dilatation",
+                "Early diastolic, sitting forward",
+                "**Collapsing pulse, wide pulse pressure**"
+              ],
+              [
+                "**Mitral stenosis**",
+                "Pressure on LA",
+                "LA dilatation, then pulmonary hypertension",
+                "Mid-diastolic rumble, opening snap",
+                "**Malar flush, tapping apex, AF**"
+              ],
+              [
+                "**Mitral regurgitation**",
+                "Volume on LA and LV",
+                "Both dilate",
+                "Pansystolic → axilla",
+                "**Displaced apex, soft S1, S3**"
+              ],
+              [
+                "Tricuspid regurgitation",
+                "Volume on RA and RV",
+                "Right heart dilatation",
+                "Pansystolic, left sternal edge",
+                "**Giant v waves, pulsatile liver, louder on inspiration**"
+              ]
             ]
           },
-
           "flowLabel": "When to operate — tap a trigger",
           "flow": [
-            { "step": "1", "title": "Symptoms", "tone": "red", "detail": "**Symptom onset is the single most important trigger.** In aortic stenosis the triad of angina, syncope and dyspnoea marks a sharp fall in survival — historically about 5, 3 and 2 years respectively without intervention." },
-            { "step": "2", "title": "Ventricular decompensation", "tone": "amber", "detail": "Falling ejection fraction or progressive chamber dilatation on serial echo — **intervene before irreversible dysfunction**, because a ventricle that has already failed does not fully recover after the valve is fixed." },
-            { "step": "3", "title": "Severe disease on echo", "tone": "amber", "detail": "Severe gradient or valve area even in an asymptomatic patient, particularly if an exercise test unmasks symptoms or a fall in blood pressure." },
-            { "step": "4", "title": "Associated complications", "tone": "blue", "detail": "New atrial fibrillation, pulmonary hypertension, or systemic embolism." },
-            { "step": "5", "title": "Before major non-cardiac surgery", "tone": "violet", "detail": "**Severe valve disease should be addressed first** wherever the timing allows. Undiagnosed severe aortic stenosis is one of the highest-risk findings in a patient presenting for non-cardiac surgery." }
+            {
+              "step": "1",
+              "title": "Symptoms",
+              "tone": "red",
+              "detail": "**Symptom onset is the single most important trigger.** In aortic stenosis the triad of angina, syncope and dyspnoea marks a sharp fall in survival — historically about 5, 3 and 2 years respectively without intervention."
+            },
+            {
+              "step": "2",
+              "title": "Ventricular decompensation",
+              "tone": "amber",
+              "detail": "Falling ejection fraction or progressive chamber dilatation on serial echo — **intervene before irreversible dysfunction**, because a ventricle that has already failed does not fully recover after the valve is fixed."
+            },
+            {
+              "step": "3",
+              "title": "Severe disease on echo",
+              "tone": "amber",
+              "detail": "Severe gradient or valve area even in an asymptomatic patient, particularly if an exercise test unmasks symptoms or a fall in blood pressure."
+            },
+            {
+              "step": "4",
+              "title": "Associated complications",
+              "tone": "blue",
+              "detail": "New atrial fibrillation, pulmonary hypertension, or systemic embolism."
+            },
+            {
+              "step": "5",
+              "title": "Before major non-cardiac surgery",
+              "tone": "violet",
+              "detail": "**Severe valve disease should be addressed first** wherever the timing allows. Undiagnosed severe aortic stenosis is one of the highest-risk findings in a patient presenting for non-cardiac surgery."
+            }
           ],
-
           "itemsLabel": "Medical and definitive treatment",
           "items": [
-            { "name": "Diuretics", "detail": "Relieve congestion. Symptomatic only — no valve lesion is improved by them", "noIndex": true },
-            { "name": "ACE inhibitors / ARBs", "detail": "Useful in regurgitant lesions with LV dysfunction by reducing afterload. **Use with great care in severe aortic stenosis** — the fixed obstruction means vasodilation drops coronary perfusion without raising output", "noIndex": true },
-            { "name": "Beta-blockers", "detail": "Rate control in AF, and in mitral stenosis a slower rate lengthens diastole and improves filling across the narrowed valve", "noIndex": true },
-            { "name": "Anticoagulation", "detail": "Required in AF and with mechanical valves. **Warfarin, not a DOAC**, for mechanical valves and moderate-to-severe mitral stenosis", "noIndex": true },
-            { "name": "Balloon valvotomy", "detail": "Percutaneous. Suits pliable, non-calcified mitral or pulmonary stenosis", "noIndex": true },
-            { "name": "Surgical repair or replacement", "detail": "Repair is preferred to replacement where feasible, particularly for the mitral valve — better ventricular function and no anticoagulation", "noIndex": true },
-            { "name": "TAVI", "detail": "Transcatheter aortic valve implantation. Now standard for high and intermediate surgical risk, and increasingly used in lower-risk older patients", "noIndex": true },
-            { "name": "Mechanical vs bioprosthetic", "detail": "Mechanical lasts longer but needs lifelong warfarin. Bioprosthetic avoids anticoagulation but degenerates over 10–20 years. **The decision is largely about the patient's age and their willingness to take warfarin**", "noIndex": true }
+            {
+              "name": "Diuretics",
+              "detail": "Relieve congestion. Symptomatic only — no valve lesion is improved by them",
+              "noIndex": true
+            },
+            {
+              "name": "ACE inhibitors / ARBs",
+              "detail": "Useful in regurgitant lesions with LV dysfunction by reducing afterload. **Use with great care in severe aortic stenosis** — the fixed obstruction means vasodilation drops coronary perfusion without raising output",
+              "noIndex": true
+            },
+            {
+              "name": "Beta-blockers",
+              "detail": "Rate control in AF, and in mitral stenosis a slower rate lengthens diastole and improves filling across the narrowed valve",
+              "noIndex": true
+            },
+            {
+              "name": "Anticoagulation",
+              "detail": "Required in AF and with mechanical valves. **Warfarin, not a DOAC**, for mechanical valves and moderate-to-severe mitral stenosis",
+              "noIndex": true
+            },
+            {
+              "name": "Balloon valvotomy",
+              "detail": "Percutaneous. Suits pliable, non-calcified mitral or pulmonary stenosis",
+              "noIndex": true
+            },
+            {
+              "name": "Surgical repair or replacement",
+              "detail": "Repair is preferred to replacement where feasible, particularly for the mitral valve — better ventricular function and no anticoagulation",
+              "noIndex": true
+            },
+            {
+              "name": "TAVI",
+              "detail": "Transcatheter aortic valve implantation. Now standard for high and intermediate surgical risk, and increasingly used in lower-risk older patients",
+              "noIndex": true
+            },
+            {
+              "name": "Mechanical vs bioprosthetic",
+              "detail": "Mechanical lasts longer but needs lifelong warfarin. Bioprosthetic avoids anticoagulation but degenerates over 10–20 years. **The decision is largely about the patient's age and their willingness to take warfarin**",
+              "noIndex": true
+            }
           ],
-
           "warning": "The source poster lists **endocarditis prophylaxis for high-risk patients** without qualification. The indications narrowed sharply and now cover only the highest-risk group — prosthetic valves or prosthetic material used in valve repair, previous infective endocarditis, and specified congenital heart disease — and only for dental procedures involving gingival or periapical manipulation. Routine prophylaxis for gastrointestinal, genitourinary and most other procedures was abandoned. Check the current Therapeutic Guidelines rather than working from memory.",
-
           "body": "**Why regurgitation is treacherous.** A volume-loaded ventricle compensates for years by dilating, and the ejection fraction stays deceptively normal because it is ejecting backwards as well as forwards. By the time it falls, significant irreversible damage has occurred. This is why serial echocardiography and intervening on chamber dimensions matter as much as waiting for symptoms.\n\n**Acute versus chronic regurgitation.** Acute severe mitral or aortic regurgitation — from endocarditis, chordal rupture, papillary muscle rupture after infarction, or aortic dissection — is a different disease. There has been no time to dilate, so a normal-sized chamber faces a sudden volume load, producing flash pulmonary oedema and cardiogenic shock. The murmur may be short or inaudible. It is a surgical emergency.",
-
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
-          "links": ["heart-sounds", "atrial-fibrillation", "heart-failure", "cardiac-cycle", "myocardial-infarction"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "heart-sounds",
+            "atrial-fibrillation",
+            "heart-failure",
+            "cardiac-cycle",
+            "myocardial-infarction"
+          ]
         }
       ]
     },
@@ -409,56 +1235,189 @@
           "id": "cardiomyopathies",
           "title": "Cardiomyopathies",
           "subtitle": "HCM · DCM · RCM · ARVC",
-          "aka": ["cardiomyopathy", "cardiomyopathies", "HCM", "hypertrophic cardiomyopathy", "DCM", "dilated cardiomyopathy", "restrictive cardiomyopathy", "ARVC", "HOCM", "sudden cardiac death"],
-          "status": { "label": "CONDITION", "tone": "red" },
-          "summary": "Disease of the myocardium itself — not the valves or coronaries.",
-
-          "facts": [
-            { "label": "Definition", "value": "A heterogeneous group of myocardial diseases with mechanical or electrical dysfunction, **in the absence of abnormal loading conditions, coronary disease or valve disease** sufficient to explain them." },
-            { "label": "Why that exclusion matters", "value": "A hypertrophied ventricle in long-standing hypertension is not HCM, and a dilated ventricle after multiple infarcts is not DCM. Cardiomyopathy is a diagnosis of the muscle, reached after the loading and coronary explanations are excluded." },
-            { "label": "Primary — genetic or idiopathic", "value": "HCM, DCM, RCM, **ARVC** and left ventricular non-compaction. HCM, DCM and RCM largely from **sarcomere gene** mutations; ARVC from **desmosomal** gene mutations." },
-            { "label": "Secondary — known cause", "value": "Ischaemia, hypertension, valvular disease, alcohol, **anthracyclines and trastuzumab**, cocaine, haemochromatosis, amyloidosis, sarcoidosis, thyroid disease, peripartum, and tachycardia-induced." },
-            { "label": "The investigation that decides it", "value": "**Echocardiography** — wall thickness, chamber size, ejection fraction and Doppler. Cardiac MRI adds tissue characterisation, which is what identifies infiltration, non-compaction and ARVC." },
-            { "label": "Tachycardia-induced cardiomyopathy", "value": "Worth knowing because it is **reversible**. Sustained tachycardia — often uncontrolled AF — causes dilatation and systolic failure that recovers once rate control is achieved." },
-            { "label": "Peripartum cardiomyopathy", "value": "Systolic failure in late pregnancy or the first five months postpartum. Around half recover; recurrence in subsequent pregnancies is significant." }
+          "aka": [
+            "cardiomyopathy",
+            "cardiomyopathies",
+            "HCM",
+            "hypertrophic cardiomyopathy",
+            "DCM",
+            "dilated cardiomyopathy",
+            "restrictive cardiomyopathy",
+            "ARVC",
+            "HOCM",
+            "sudden cardiac death",
+            "HI DI RE ARL",
+            "Hi Di Re ARL"
           ],
-
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Disease of the myocardium itself — not the valves or coronaries.",
+          "facts": [
+            {
+              "label": "Definition",
+              "value": "A heterogeneous group of myocardial diseases with mechanical or electrical dysfunction, **in the absence of abnormal loading conditions, coronary disease or valve disease** sufficient to explain them."
+            },
+            {
+              "label": "Why that exclusion matters",
+              "value": "A hypertrophied ventricle in long-standing hypertension is not HCM, and a dilated ventricle after multiple infarcts is not DCM. Cardiomyopathy is a diagnosis of the muscle, reached after the loading and coronary explanations are excluded."
+            },
+            {
+              "label": "Primary — genetic or idiopathic",
+              "value": "HCM, DCM, RCM, **ARVC** and left ventricular non-compaction. HCM, DCM and RCM largely from **sarcomere gene** mutations; ARVC from **desmosomal** gene mutations."
+            },
+            {
+              "label": "Secondary — known cause",
+              "value": "Ischaemia, hypertension, valvular disease, alcohol, **anthracyclines and trastuzumab**, cocaine, haemochromatosis, amyloidosis, sarcoidosis, thyroid disease, peripartum, and tachycardia-induced."
+            },
+            {
+              "label": "The investigation that decides it",
+              "value": "**Echocardiography** — wall thickness, chamber size, ejection fraction and Doppler. Cardiac MRI adds tissue characterisation, which is what identifies infiltration, non-compaction and ARVC."
+            },
+            {
+              "label": "Tachycardia-induced cardiomyopathy",
+              "value": "Worth knowing because it is **reversible**. Sustained tachycardia — often uncontrolled AF — causes dilatation and systolic failure that recovers once rate control is achieved."
+            },
+            {
+              "label": "Peripartum cardiomyopathy",
+              "value": "Systolic failure in late pregnancy or the first five months postpartum. Around half recover; recurrence in subsequent pregnancies is significant."
+            },
+            {
+              "label": "Mnemonic — the primary cardiomyopathies",
+              "value": "**HI DI RE AR L** — **HI**pertrophic, **DI**lated, **RE**strictive, **AR**rhythmogenic right ventricular, **L**eft ventricular non-compaction."
+            }
+          ],
           "table": {
-            "cols": ["Type", "Ventricle", "Dysfunction", "Hallmark", "Key risk"],
+            "cols": [
+              "Type",
+              "Ventricle",
+              "Dysfunction",
+              "Hallmark",
+              "Key risk"
+            ],
             "rows": [
-              ["**HCM**", "Thick, **small cavity**; asymmetric septal hypertrophy", "**Diastolic** — a stiff ventricle that fills poorly", "Dynamic LV outflow obstruction; murmur **louder on Valsalva**", "**Sudden cardiac death in the young athlete**"],
-              ["**DCM**", "Dilated, **thin walls**", "**Systolic** — low ejection fraction", "Global hypokinesia, functional mitral regurgitation, S3", "Heart failure, arrhythmia, **mural thrombus and embolism**"],
-              ["**RCM**", "Normal or small; **atria markedly enlarged**", "**Diastolic**, with systolic function preserved early", "Rapid early filling then abrupt stop; right-sided congestion predominates", "Progressive failure; often needs transplant"],
-              ["**ARVC**", "**Fibrofatty replacement of the right ventricle**", "Electrical before mechanical", "Epsilon wave, T inversion V1–V3, VT of LBBB morphology", "**Sudden death during exertion**"],
-              ["LVNC", "Prominent trabeculations, deep recesses", "Systolic, variable", "Non-compacted:compacted ratio over 2:1 on MRI", "Failure, arrhythmia, embolism"]
+              [
+                "**HCM**",
+                "Thick, **small cavity**; asymmetric septal hypertrophy",
+                "**Diastolic** — a stiff ventricle that fills poorly",
+                "Dynamic LV outflow obstruction; murmur **louder on Valsalva**",
+                "**Sudden cardiac death in the young athlete**"
+              ],
+              [
+                "**DCM**",
+                "Dilated, **thin walls**",
+                "**Systolic** — low ejection fraction",
+                "Global hypokinesia, functional mitral regurgitation, S3",
+                "Heart failure, arrhythmia, **mural thrombus and embolism**"
+              ],
+              [
+                "**RCM**",
+                "Normal or small; **atria markedly enlarged**",
+                "**Diastolic**, with systolic function preserved early",
+                "Rapid early filling then abrupt stop; right-sided congestion predominates",
+                "Progressive failure; often needs transplant"
+              ],
+              [
+                "**ARVC**",
+                "**Fibrofatty replacement of the right ventricle**",
+                "Electrical before mechanical",
+                "Epsilon wave, T inversion V1–V3, VT of LBBB morphology",
+                "**Sudden death during exertion**"
+              ],
+              [
+                "LVNC",
+                "Prominent trabeculations, deep recesses",
+                "Systolic, variable",
+                "Non-compacted:compacted ratio over 2:1 on MRI",
+                "Failure, arrhythmia, embolism"
+              ]
             ]
           },
-
           "flowLabel": "Why HCM kills young athletes — tap a step",
           "flow": [
-            { "step": "1", "title": "Asymmetric septal hypertrophy", "tone": "amber", "detail": "The interventricular septum thickens disproportionately to the posterior wall, narrowing the left ventricular outflow tract." },
-            { "step": "2", "title": "Dynamic obstruction", "tone": "red", "detail": "During systole the thickened septum and the anterior mitral leaflet are drawn together (**systolic anterior motion**), obstructing outflow. Crucially the obstruction is **dynamic** — it worsens when the ventricle is small." },
-            { "step": "3", "title": "Anything that empties the ventricle makes it worse", "tone": "red", "detail": "**Reduced preload** (dehydration, standing, Valsalva, GTN, diuretics), **reduced afterload** (vasodilators, spinal anaesthesia) or **increased contractility** (exercise, adrenaline, digoxin) all shrink the cavity and tighten the obstruction. This is the reverse of every other murmur." },
-            { "step": "4", "title": "Exertion", "tone": "red", "detail": "Exercise does all three at once — tachycardia shortens filling, catecholamines raise contractility, and peripheral vasodilation drops afterload. Output falls precisely when demand peaks." },
-            { "step": "5", "title": "Arrhythmia", "tone": "red", "detail": "Disorganised myocyte architecture and interstitial fibrosis create a substrate for **ventricular tachycardia and fibrillation**. HCM is the commonest cause of sudden cardiac death in young athletes." }
+            {
+              "step": "1",
+              "title": "Asymmetric septal hypertrophy",
+              "tone": "amber",
+              "detail": "The interventricular septum thickens disproportionately to the posterior wall, narrowing the left ventricular outflow tract."
+            },
+            {
+              "step": "2",
+              "title": "Dynamic obstruction",
+              "tone": "red",
+              "detail": "During systole the thickened septum and the anterior mitral leaflet are drawn together (**systolic anterior motion**), obstructing outflow. Crucially the obstruction is **dynamic** — it worsens when the ventricle is small."
+            },
+            {
+              "step": "3",
+              "title": "Anything that empties the ventricle makes it worse",
+              "tone": "red",
+              "detail": "**Reduced preload** (dehydration, standing, Valsalva, GTN, diuretics), **reduced afterload** (vasodilators, spinal anaesthesia) or **increased contractility** (exercise, adrenaline, digoxin) all shrink the cavity and tighten the obstruction. This is the reverse of every other murmur."
+            },
+            {
+              "step": "4",
+              "title": "Exertion",
+              "tone": "red",
+              "detail": "Exercise does all three at once — tachycardia shortens filling, catecholamines raise contractility, and peripheral vasodilation drops afterload. Output falls precisely when demand peaks."
+            },
+            {
+              "step": "5",
+              "title": "Arrhythmia",
+              "tone": "red",
+              "detail": "Disorganised myocyte architecture and interstitial fibrosis create a substrate for **ventricular tachycardia and fibrillation**. HCM is the commonest cause of sudden cardiac death in young athletes."
+            }
           ],
-
           "itemsLabel": "Management by type",
           "items": [
-            { "name": "HCM", "detail": "**Beta-blockers first line**; verapamil second. Both slow the heart, lengthen filling and reduce contractility. Maintain hydration. Septal myectomy or alcohol septal ablation for refractory obstruction; ICD if high risk of sudden death", "noIndex": true },
-            { "name": "DCM", "detail": "Treat as **HFrEF** — ARNI or ACE inhibitor/ARB, beta-blocker, MRA, SGLT2 inhibitor. Diuretics for congestion. ICD or CRT in selected patients; transplant in end-stage disease", "noIndex": true },
-            { "name": "RCM", "detail": "Diuretics for congestion, cautiously — these ventricles are **preload-dependent** and over-diuresis drops output. Treat the underlying infiltration where possible. Transplant is often the only definitive option", "noIndex": true },
-            { "name": "ARVC", "detail": "Beta-blockers, **avoidance of competitive sport** (exercise accelerates the disease), ICD for secondary prevention and in high-risk primary prevention", "noIndex": true },
-            { "name": "Avoid in HCM", "detail": "**Digoxin, nitrates, dihydropyridine calcium blockers, ACE inhibitors and diuretics in excess** — all worsen dynamic obstruction", "noIndex": true },
-            { "name": "Family screening", "detail": "First-degree relatives need echocardiography and ECG, with genetic testing where a mutation is identified. Most of these are autosomal dominant", "noIndex": true }
+            {
+              "name": "HCM",
+              "detail": "**Beta-blockers first line**; verapamil second. Both slow the heart, lengthen filling and reduce contractility. Maintain hydration. Septal myectomy or alcohol septal ablation for refractory obstruction; ICD if high risk of sudden death",
+              "noIndex": true
+            },
+            {
+              "name": "DCM",
+              "detail": "Treat as **HFrEF** — ARNI or ACE inhibitor/ARB, beta-blocker, MRA, SGLT2 inhibitor. Diuretics for congestion. ICD or CRT in selected patients; transplant in end-stage disease",
+              "noIndex": true
+            },
+            {
+              "name": "RCM",
+              "detail": "Diuretics for congestion, cautiously — these ventricles are **preload-dependent** and over-diuresis drops output. Treat the underlying infiltration where possible. Transplant is often the only definitive option",
+              "noIndex": true
+            },
+            {
+              "name": "ARVC",
+              "detail": "Beta-blockers, **avoidance of competitive sport** (exercise accelerates the disease), ICD for secondary prevention and in high-risk primary prevention",
+              "noIndex": true
+            },
+            {
+              "name": "Avoid in HCM",
+              "detail": "**Digoxin, nitrates, dihydropyridine calcium blockers, ACE inhibitors and diuretics in excess** — all worsen dynamic obstruction",
+              "noIndex": true
+            },
+            {
+              "name": "Family screening",
+              "detail": "First-degree relatives need echocardiography and ECG, with genetic testing where a mutation is identified. Most of these are autosomal dominant",
+              "noIndex": true
+            }
           ],
-
           "warning": "**HCM under anaesthesia is dangerous and the management is counter-intuitive.** Spinal or epidural anaesthesia drops afterload, propofol drops both preload and afterload, and hypovolaemia shrinks the cavity — each worsens outflow obstruction. If the patient becomes hypotensive, **inotropes make it worse**: the correct response is fluid, an alpha agonist such as phenylephrine or metaraminol, and slowing the heart. Flag known or suspected HCM to the anaesthetist before any procedure.",
-
           "body": "**Restrictive cardiomyopathy versus constrictive pericarditis.** They present almost identically — right-sided congestion, raised JVP, ascites, hepatomegaly — but constriction is surgically curable by pericardiectomy and restriction is not. Cardiac MRI and CT (looking for pericardial thickening and calcification) and simultaneous left and right heart catheterisation distinguish them. It is a distinction worth making because one of the two patients can be cured.\n\n**Amyloidosis** deserves separate mention as the commonest cause of restrictive cardiomyopathy in the developed world, and it is now treatable — transthyretin stabilisers such as tafamidis change the natural history. Suspect it in an elderly patient with heart failure, preserved ejection fraction, thick walls on echo but **low voltages on ECG** — that combination is close to diagnostic.",
-
-          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "anaesthesia"],
-          "links": ["heart-failure", "heart-sounds", "atrial-fibrillation", "cardiac-ecg-basics", "beta-blockers", "calcium-channel-blockers", "digoxin", "sglt2-inhibitors"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield",
+            "anaesthesia"
+          ],
+          "links": [
+            "heart-failure",
+            "heart-sounds",
+            "atrial-fibrillation",
+            "cardiac-ecg-basics",
+            "beta-blockers",
+            "calcium-channel-blockers",
+            "digoxin",
+            "sglt2-inhibitors"
+          ]
         }
       ]
     },
@@ -469,39 +1428,154 @@
           "id": "cardiogenic-shock",
           "title": "Cardiogenic shock",
           "subtitle": "pump failure with end-organ hypoperfusion",
-          "aka": ["cardiogenic shock", "shock", "pump failure", "SCAI", "hypoperfusion", "lactate"],
-          "status": { "label": "EMERGENCY", "tone": "red" },
+          "aka": [
+            "cardiogenic shock",
+            "shock",
+            "pump failure",
+            "SCAI",
+            "hypoperfusion",
+            "lactate",
+            "H's and T's",
+            "Hs and Ts",
+            "4 H's and 4 T's"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
           "summary": "The pump has failed and the organs know it. Mortality near 40%.",
           "facts": [
-            { "label": "Definition", "value": "Sustained hypotension (systolic under 90 for over 30 minutes, or vasopressors needed to maintain it) with **evidence of end-organ hypoperfusion**, despite adequate filling." },
-            { "label": "The signs of hypoperfusion", "value": "Cool mottled peripheries, **oliguria under 0.5 mL/kg/h**, altered mental state, and a **rising lactate**. The lactate is the most objective and the one to trend." },
-            { "label": "Commonest cause", "value": "**Acute myocardial infarction with large left ventricular loss** — typically over 40% of the LV. Also mechanical complications of MI: papillary muscle rupture, VSD, free wall rupture." },
-            { "label": "Other causes", "value": "Fulminant myocarditis, end-stage cardiomyopathy, acute valve failure, arrhythmia, pulmonary embolism, tamponade, tension pneumothorax, drug overdose (beta-blocker, calcium channel blocker), and takotsubo." },
-            { "label": "Why the blood pressure alone misleads", "value": "A young patient compensates by vasoconstricting and can maintain pressure while already profoundly hypoperfused. **Cool peripheries with a normal blood pressure and rising lactate is shock**, and it is the stage where intervention still works." },
-            { "label": "The investigation to do first", "value": "**Bedside echocardiography.** It separates the causes that need opposite treatments — a poorly contracting ventricle, a tamponade, an acute valve lesion, or a strained right heart — within minutes." }
+            {
+              "label": "Definition",
+              "value": "Sustained hypotension (systolic under 90 for over 30 minutes, or vasopressors needed to maintain it) with **evidence of end-organ hypoperfusion**, despite adequate filling."
+            },
+            {
+              "label": "The signs of hypoperfusion",
+              "value": "Cool mottled peripheries, **oliguria under 0.5 mL/kg/h**, altered mental state, and a **rising lactate**. The lactate is the most objective and the one to trend."
+            },
+            {
+              "label": "Commonest cause",
+              "value": "**Acute myocardial infarction with large left ventricular loss** — typically over 40% of the LV. Also mechanical complications of MI: papillary muscle rupture, VSD, free wall rupture."
+            },
+            {
+              "label": "Other causes",
+              "value": "Fulminant myocarditis, end-stage cardiomyopathy, acute valve failure, arrhythmia, pulmonary embolism, tamponade, tension pneumothorax, drug overdose (beta-blocker, calcium channel blocker), and takotsubo."
+            },
+            {
+              "label": "Why the blood pressure alone misleads",
+              "value": "A young patient compensates by vasoconstricting and can maintain pressure while already profoundly hypoperfused. **Cool peripheries with a normal blood pressure and rising lactate is shock**, and it is the stage where intervention still works."
+            },
+            {
+              "label": "The investigation to do first",
+              "value": "**Bedside echocardiography.** It separates the causes that need opposite treatments — a poorly contracting ventricle, a tamponade, an acute valve lesion, or a strained right heart — within minutes."
+            },
+            {
+              "label": "Mnemonic — the reversible causes",
+              "value": "**H's and T's** — what to exclude in shock and in arrest. **H's**: **H**ypoxia, **H**ypovolaemia, **H**ydrogen ion (acidosis), **H**yper- or hypokalaemia, **H**ypothermia. **T's**: **T**ension pneumothorax, **T**amponade, **T**oxins, **T**hrombosis (pulmonary), **T**hrombosis (coronary)."
+            }
           ],
           "table": {
-            "cols": ["Shock type", "Cardiac output", "Filling pressure / JVP", "Peripheries", "SVR"],
+            "cols": [
+              "Shock type",
+              "Cardiac output",
+              "Filling pressure / JVP",
+              "Peripheries",
+              "SVR"
+            ],
             "rows": [
-              ["**Cardiogenic**", "**Low**", "**High**", "**Cold**", "High"],
-              ["Hypovolaemic", "Low", "Low", "Cold", "High"],
-              ["Septic (early)", "**High**", "Low", "**Warm**", "**Low**"],
-              ["Obstructive — tamponade, PE, tension pneumothorax", "Low", "**High**", "Cold", "High"],
-              ["Anaphylactic", "High or low", "Low", "Warm", "**Low**"],
-              ["Neurogenic", "Low", "Low", "**Warm**", "Low — with **bradycardia**"]
+              [
+                "**Cardiogenic**",
+                "**Low**",
+                "**High**",
+                "**Cold**",
+                "High"
+              ],
+              [
+                "Hypovolaemic",
+                "Low",
+                "Low",
+                "Cold",
+                "High"
+              ],
+              [
+                "Septic (early)",
+                "**High**",
+                "Low",
+                "**Warm**",
+                "**Low**"
+              ],
+              [
+                "Obstructive — tamponade, PE, tension pneumothorax",
+                "Low",
+                "**High**",
+                "Cold",
+                "High"
+              ],
+              [
+                "Anaphylactic",
+                "High or low",
+                "Low",
+                "Warm",
+                "**Low**"
+              ],
+              [
+                "Neurogenic",
+                "Low",
+                "Low",
+                "**Warm**",
+                "Low — with **bradycardia**"
+              ]
             ]
           },
           "flowLabel": "Management — tap a step",
           "flow": [
-            { "step": "1", "title": "Recognise and call for help early", "tone": "red", "detail": "Cardiogenic shock is a **time-critical, multidisciplinary** diagnosis. Involve cardiology and intensive care at the point of suspicion, not after failed treatment." },
-            { "step": "2", "title": "Find and fix the cause", "tone": "red", "detail": "**Revascularise** if it is infarction — this is the single intervention with a mortality benefit (SHOCK trial). Drain a tamponade. Decompress a tension pneumothorax. Correct the arrhythmia. Everything else is supportive." },
-            { "step": "3", "title": "Optimise filling carefully", "tone": "amber", "detail": "Most are **not** fluid depleted, and indiscriminate fluid worsens pulmonary oedema. Give small boluses guided by echo and response. **Right ventricular infarction is the exception** — it is preload-dependent and needs fluid, and nitrates will collapse it." },
-            { "step": "4", "title": "Vasopressor and inotrope", "tone": "violet", "detail": "**Noradrenaline** is the preferred first vasopressor — less arrhythmia and lower mortality than dopamine in cardiogenic shock (SOAP II). Add **dobutamine** for inotropy once perfusion pressure is restored." },
-            { "step": "5", "title": "Mechanical support", "tone": "blue", "detail": "Impella, VA-ECMO or intra-aortic balloon pump as a bridge to recovery, revascularisation or transplant, in centres that offer it. **IABP has no routine mortality benefit** (IABP-SHOCK II) and is no longer standard." }
+            {
+              "step": "1",
+              "title": "Recognise and call for help early",
+              "tone": "red",
+              "detail": "Cardiogenic shock is a **time-critical, multidisciplinary** diagnosis. Involve cardiology and intensive care at the point of suspicion, not after failed treatment."
+            },
+            {
+              "step": "2",
+              "title": "Find and fix the cause",
+              "tone": "red",
+              "detail": "**Revascularise** if it is infarction — this is the single intervention with a mortality benefit (SHOCK trial). Drain a tamponade. Decompress a tension pneumothorax. Correct the arrhythmia. Everything else is supportive."
+            },
+            {
+              "step": "3",
+              "title": "Optimise filling carefully",
+              "tone": "amber",
+              "detail": "Most are **not** fluid depleted, and indiscriminate fluid worsens pulmonary oedema. Give small boluses guided by echo and response. **Right ventricular infarction is the exception** — it is preload-dependent and needs fluid, and nitrates will collapse it."
+            },
+            {
+              "step": "4",
+              "title": "Vasopressor and inotrope",
+              "tone": "violet",
+              "detail": "**Noradrenaline** is the preferred first vasopressor — less arrhythmia and lower mortality than dopamine in cardiogenic shock (SOAP II). Add **dobutamine** for inotropy once perfusion pressure is restored."
+            },
+            {
+              "step": "5",
+              "title": "Mechanical support",
+              "tone": "blue",
+              "detail": "Impella, VA-ECMO or intra-aortic balloon pump as a bridge to recovery, revascularisation or transplant, in centres that offer it. **IABP has no routine mortality benefit** (IABP-SHOCK II) and is no longer standard."
+            }
           ],
           "warning": "Two errors recur. **Beta-blockers must not be started in a patient who is in cardiogenic shock** — they are given after stabilisation, not during. And a fluid challenge given reflexively to a hypotensive patient with a raised JVP and crackles converts a struggling ventricle into pulmonary oedema. Look at the JVP and listen to the chest before the fluid goes up.",
-          "tags": ["disc:condition", "sys:cardiovascular", "emergency", "high-yield"],
-          "links": ["myocardial-infarction", "heart-failure", "noradrenaline", "adrenaline", "dopamine", "beta-blockers", "nitrates"]
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "myocardial-infarction",
+            "heart-failure",
+            "noradrenaline",
+            "adrenaline",
+            "dopamine",
+            "beta-blockers",
+            "nitrates"
+          ]
         }
       ]
     }

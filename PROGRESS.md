@@ -4,7 +4,7 @@ Read this first in a new session, then run `./tools/brief.sh`. Open `CONTENT.md`
 (the standard) and `MEDKB-SPEC.md` (the build spec) only when you need them — see
 **Working cheaply** below for why that matters.
 
-Last updated: August 2026 · **110 entries**
+Last updated: August 2026 · **116 entries**
 
 ---
 
@@ -31,7 +31,7 @@ then a backup, then the books.
 
 | Area | Entries | Files |
 |---|---|---|
-| Pharmacology — general, ANS, CVS, resp, GI, CNS, endocrine | 84 | `pharm-*.json` |
+| Pharmacology — general, ANS, CVS, resp, GI, CNS, endocrine | 90 | `pharm-*.json` |
 | Conditions — cardiovascular | 9 | `cond-cvs.json` |
 | Anatomy — abdomen | 13 | `anat-abdo.json` |
 | Physiology — cardiovascular | 2 | `physio-cvs.json` |
@@ -46,14 +46,33 @@ cardiomyopathies, cardiogenic shock.
 gallbladder and biliary tree, pancreas, spleen, small intestine, large intestine,
 kidneys and ureters, adrenal glands, abdominal aorta, inferior vena cava.
 
+**Cardiac drug classes built (batch 6):** antiplatelets, anticoagulants,
+thrombolytics, lipid-lowering drugs, antiarrhythmics, inotropes and vasopressors.
+These closed a real gap — `pharm-cvs.json` previously had antihypertensives and
+antianginals but **no antithrombotic pharmacology at all**, and because `preop.html`
+is sealed off, the knowledge base held none anywhere.
+
+**Mnemonics** are now harvested rather than made into entries. The convention:
+put the mnemonic in `aka` so search finds it, and write it **in bold** inside a
+fact whose label says what it is for. Eleven existing entries carry one.
+
 ---
 
-## Remaining screenshots — 41
+## Remaining screenshots — 33
 
-**Cardiology (8)** — IMG_7558 congenital heart disease · 7560 cardiac biomarkers
-(partly done) · 7561 cardiac drugs · 7562 cardiac emergencies (partly done) ·
-7563 high-yield ECG patterns · 7564 mnemonics · 7565 case-based learning ·
-7566 rapid review · 7567 femur (lower limb, orphan).
+**Cardiology (IMG_7558–7566) is closed.** It turned out to be slides 11–19 of a
+19-slide carousel, and the yield was smaller than the file count suggested:
+
+- 7559 cardiomyopathies and 7560 biomarkers were **already built** — not "partly
+  done" as this file previously recorded.
+- 7564 mnemonics, 7565 case vignettes and 7566 rapid review carry **no new facts**;
+  they restate the other slides. Per the standing decision on drill material they
+  were not made into entries. The **mnemonics were harvested** instead — see below.
+- 7558 congenital heart disease, 7562 cardiac emergencies (tamponade, dissection,
+  arrest) and 7563 ECG patterns hold **real unbuilt content** and were deliberately
+  deferred when the batch was scoped down to the drug classes. **These are the
+  strongest remaining cardiology candidates** if the system is revisited.
+- 7567 femur is a lower-limb orphan, unrelated to cardiology.
 
 **Upper limb (33)** — bones (clavicle, scapula, humerus, radius, ulna, carpals), joints
 (shoulder, elbow, wrist, MCP), brachial plexus, nerves (axillary, radial, ulnar, median)
