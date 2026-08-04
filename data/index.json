@@ -9,7 +9,8 @@
     "pharm-resp.json",
     "pharm-git.json",
     "pharm-cns.json",
-    "pharm-endo.json"
+    "pharm-endo.json",
+    "cond-cvs.json"
   ],
   "pages": [
     {
@@ -63,6 +64,10 @@
           "title": "Central nervous system"
         },
         {
+          "key": "musculoskeletal",
+          "title": "Musculoskeletal"
+        },
+        {
           "key": "inflammation",
           "title": "Inflammation & analgesia"
         },
@@ -113,6 +118,226 @@
           "title": "Central nervous system"
         },
         {
+          "key": "musculoskeletal",
+          "title": "Musculoskeletal"
+        },
+        {
+          "key": "inflammation",
+          "title": "Inflammation & analgesia"
+        },
+        {
+          "key": "micro",
+          "title": "Antimicrobials"
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": "Conditions",
+      "blurb": "Integrated disease chapters — anatomy to drugs in one place.",
+      "tone": "red",
+      "match": "disc:condition",
+      "groupBy": "sys",
+      "order": [
+        {
+          "key": "general",
+          "title": "General principles"
+        },
+        {
+          "key": "autonomic",
+          "title": "Autonomic nervous system"
+        },
+        {
+          "key": "cardiovascular",
+          "title": "Cardiovascular"
+        },
+        {
+          "key": "respiratory",
+          "title": "Respiratory"
+        },
+        {
+          "key": "gastrointestinal",
+          "title": "Gastrointestinal"
+        },
+        {
+          "key": "endocrine",
+          "title": "Endocrine"
+        },
+        {
+          "key": "renal",
+          "title": "Renal"
+        },
+        {
+          "key": "neuro",
+          "title": "Central nervous system"
+        },
+        {
+          "key": "musculoskeletal",
+          "title": "Musculoskeletal"
+        },
+        {
+          "key": "inflammation",
+          "title": "Inflammation & analgesia"
+        },
+        {
+          "key": "micro",
+          "title": "Antimicrobials"
+        }
+      ]
+    },
+    {
+      "id": "anatomy",
+      "title": "Anatomy",
+      "blurb": "Structure, relations, blood supply, nerve supply.",
+      "tone": "teal",
+      "match": "disc:anatomy",
+      "groupBy": "sys",
+      "order": [
+        {
+          "key": "general",
+          "title": "General principles"
+        },
+        {
+          "key": "autonomic",
+          "title": "Autonomic nervous system"
+        },
+        {
+          "key": "cardiovascular",
+          "title": "Cardiovascular"
+        },
+        {
+          "key": "respiratory",
+          "title": "Respiratory"
+        },
+        {
+          "key": "gastrointestinal",
+          "title": "Gastrointestinal"
+        },
+        {
+          "key": "endocrine",
+          "title": "Endocrine"
+        },
+        {
+          "key": "renal",
+          "title": "Renal"
+        },
+        {
+          "key": "neuro",
+          "title": "Central nervous system"
+        },
+        {
+          "key": "musculoskeletal",
+          "title": "Musculoskeletal"
+        },
+        {
+          "key": "inflammation",
+          "title": "Inflammation & analgesia"
+        },
+        {
+          "key": "micro",
+          "title": "Antimicrobials"
+        }
+      ]
+    },
+    {
+      "id": "physiology",
+      "title": "Physiology",
+      "blurb": "How it works, and how that fails.",
+      "tone": "blue",
+      "match": "disc:physiology",
+      "groupBy": "sys",
+      "order": [
+        {
+          "key": "general",
+          "title": "General principles"
+        },
+        {
+          "key": "autonomic",
+          "title": "Autonomic nervous system"
+        },
+        {
+          "key": "cardiovascular",
+          "title": "Cardiovascular"
+        },
+        {
+          "key": "respiratory",
+          "title": "Respiratory"
+        },
+        {
+          "key": "gastrointestinal",
+          "title": "Gastrointestinal"
+        },
+        {
+          "key": "endocrine",
+          "title": "Endocrine"
+        },
+        {
+          "key": "renal",
+          "title": "Renal"
+        },
+        {
+          "key": "neuro",
+          "title": "Central nervous system"
+        },
+        {
+          "key": "musculoskeletal",
+          "title": "Musculoskeletal"
+        },
+        {
+          "key": "inflammation",
+          "title": "Inflammation & analgesia"
+        },
+        {
+          "key": "micro",
+          "title": "Antimicrobials"
+        }
+      ]
+    },
+    {
+      "id": "pathology",
+      "title": "Pathology",
+      "blurb": "Mechanisms of disease.",
+      "tone": "amber",
+      "match": "disc:pathology",
+      "groupBy": "sys",
+      "order": [
+        {
+          "key": "general",
+          "title": "General principles"
+        },
+        {
+          "key": "autonomic",
+          "title": "Autonomic nervous system"
+        },
+        {
+          "key": "cardiovascular",
+          "title": "Cardiovascular"
+        },
+        {
+          "key": "respiratory",
+          "title": "Respiratory"
+        },
+        {
+          "key": "gastrointestinal",
+          "title": "Gastrointestinal"
+        },
+        {
+          "key": "endocrine",
+          "title": "Endocrine"
+        },
+        {
+          "key": "renal",
+          "title": "Renal"
+        },
+        {
+          "key": "neuro",
+          "title": "Central nervous system"
+        },
+        {
+          "key": "musculoskeletal",
+          "title": "Musculoskeletal"
+        },
+        {
           "key": "inflammation",
           "title": "Inflammation & analgesia"
         },
@@ -134,7 +359,9 @@
         "Physiology",
         "Pathology",
         "Microbiology",
-        "Pharmacology"
+        "Pharmacology",
+        "Conditions",
+        "Clinical"
       ]
     },
     {
@@ -149,7 +376,9 @@
         "Physiology",
         "Pathology",
         "Microbiology",
-        "Pharmacology"
+        "Pharmacology",
+        "Conditions",
+        "Clinical"
       ]
     },
     {
@@ -164,7 +393,9 @@
         "Physiology",
         "Pathology",
         "Microbiology",
-        "Pharmacology"
+        "Pharmacology",
+        "Conditions",
+        "Clinical"
       ]
     },
     {
@@ -179,7 +410,9 @@
         "Physiology",
         "Pathology",
         "Microbiology",
-        "Pharmacology"
+        "Pharmacology",
+        "Conditions",
+        "Clinical"
       ]
     }
   ]

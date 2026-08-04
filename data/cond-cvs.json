@@ -1,0 +1,142 @@
+{
+  "id": "cond-cvs",
+  "title": "Conditions · Cardiovascular",
+  "blurb": "Integrated disease chapters — anatomy through to drugs, in one place.",
+  "tone": "red",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Ischaemic heart disease",
+      "entries": [
+        {
+          "id": "myocardial-infarction",
+          "title": "Myocardial infarction",
+          "subtitle": "STEMI · NSTEMI · acute coronary syndrome",
+          "aka": ["MI", "heart attack", "STEMI", "NSTEMI", "acute coronary syndrome", "ACS", "myocardial infarction", "troponin rise", "door to balloon"],
+          "status": { "label": "CONDITION", "tone": "red" },
+          "summary": "Necrosis from prolonged ischaemia. Time is muscle — reperfuse early.",
+
+          "facts": [
+            { "label": "Definition", "value": "Myocardial necrosis due to prolonged ischaemia, most often from **acute atherothrombotic occlusion** of a coronary artery." },
+            { "label": "Non-modifiable risk factors", "value": "Increasing age, male sex, family history, genetic factors." },
+            { "label": "Modifiable risk factors", "value": "**Smoking**, hypertension, dyslipidaemia, diabetes, obesity, sedentary lifestyle." },
+            { "label": "Clinical features", "value": "Severe central chest pain or heaviness lasting **over 20 minutes**, radiating to left arm, jaw, neck, back or epigastrium. Breathlessness, cold sweat, nausea, vomiting, and a sense of impending doom." },
+            { "label": "When to suspect it — red flags", "value": "Chest pain over 20 minutes **not relieved by rest**, associated sweating, nausea or dyspnoea, risk factors present, abnormal ECG or raised troponin." },
+            { "label": "Atypical presentations", "value": "Elderly, diabetic and female patients more often present without chest pain — with breathlessness, collapse, confusion or epigastric discomfort alone." }
+          ],
+
+          "flowLabel": "Pathophysiology — tap a step",
+          "flow": [
+            { "step": "1", "title": "Plaque rupture or erosion", "tone": "amber", "detail": "An atherosclerotic plaque with a thin fibrous cap ruptures, exposing thrombogenic lipid core and collagen to flowing blood." },
+            { "step": "2", "title": "Platelet aggregation and thrombus", "tone": "red", "detail": "Platelets adhere, activate and aggregate; the coagulation cascade generates fibrin. **This is the step aspirin and P2Y12 inhibitors interrupt.**" },
+            { "step": "3", "title": "Acute coronary occlusion", "tone": "red", "detail": "Complete occlusion produces transmural ischaemia and **ST elevation**. Partial or intermittent occlusion produces subendocardial ischaemia — ST depression or T inversion." },
+            { "step": "4", "title": "Ischaemia", "tone": "amber", "detail": "Reduced blood flow means the myocyte switches to anaerobic metabolism. Still reversible at this point." },
+            { "step": "5", "title": "Necrosis after 20–30 minutes", "tone": "red", "detail": "Beyond roughly 20–30 minutes of complete occlusion the injury becomes **irreversible**, spreading from subendocardium outwards. This is why the whole management is a race." }
+          ],
+
+          "table": {
+            "cols": ["Artery", "Territory", "Leads", "Watch for"],
+            "rows": [
+              ["**LAD**", "Anterior wall, anterior septum, apex", "V1–V4", "Largest infarcts; LV failure, VSD, LV aneurysm"],
+              ["**LCx**", "Lateral wall of left ventricle", "I, aVL, V5–V6", "Often electrically silent"],
+              ["**RCA**", "Inferior wall, inferior septum, right ventricle", "II, III, aVF", "**Bradyarrhythmia and heart block** (supplies SA and AV node in most); RV infarct"]
+            ]
+          },
+
+          "itemsLabel": "Drugs used in acute MI — tap through for full pharmacology",
+          "items": [
+            { "name": "Aspirin", "detail": "300 mg chewed immediately. Irreversible COX-1 inhibition blocks thromboxane A2 and platelet aggregation for the platelet's 10-day lifespan", "noIndex": true },
+            { "name": "P2Y12 inhibitor", "detail": "Ticagrelor or prasugrel preferred over clopidogrel in ACS; loading dose then maintenance. Blocks ADP-mediated platelet activation", "noIndex": true },
+            { "name": "Anticoagulant", "detail": "Enoxaparin or unfractionated heparin; bivalirudin in some PCI protocols. Prevents thrombus propagation", "noIndex": true },
+            { "name": "Nitrates", "detail": "Sublingual or IV GTN for ongoing pain. Venodilation reduces preload and wall tension. Avoid in RV infarct, hypotension, or recent PDE5 inhibitor", "noIndex": true },
+            { "name": "Beta-blocker", "detail": "Reduces rate, contractility and oxygen demand; limits infarct size and prevents arrhythmia. Start within 24 h once stable, not in cardiogenic shock", "noIndex": true },
+            { "name": "High-intensity statin", "detail": "Atorvastatin 80 mg or rosuvastatin 40 mg, started regardless of baseline cholesterol — plaque stabilisation, not just lipid lowering", "noIndex": true },
+            { "name": "ACE inhibitor or ARB", "detail": "Started within 24 h, especially with anterior infarct, LV dysfunction or diabetes. Limits adverse ventricular remodelling", "noIndex": true },
+            { "name": "Oxygen", "detail": "**Only if SpO₂ below 90%.** Routine oxygen in the normoxic patient increases infarct size", "noIndex": true },
+            { "name": "Morphine", "detail": "For refractory pain only — see warning. Delays P2Y12 absorption and is associated with worse outcomes", "noIndex": true }
+          ],
+
+          "calc": {
+            "label": "Time-to-reperfusion check",
+            "formula": "onset + door",
+            "unit": "min",
+            "decimals": 0,
+            "inputs": [
+              { "id": "onset", "label": "Symptom onset to first medical contact", "type": "number", "unit": "min", "placeholder": "e.g. 90" },
+              { "id": "door", "label": "First medical contact to planned reperfusion", "type": "number", "unit": "min", "placeholder": "e.g. 60" }
+            ],
+            "bands": [
+              { "max": 120, "label": "Golden period — myocardium salvageable, greatest mortality benefit", "tone": "green" },
+              { "max": 360, "label": "Reperfusion still clearly beneficial", "tone": "amber" },
+              { "max": 720, "label": "Diminishing benefit — reperfuse if ongoing ischaemia or instability", "tone": "amber" },
+              { "label": "Beyond 12 h — routine reperfusion of a completed infarct is not beneficial", "tone": "red" }
+            ],
+            "note": "Total ischaemic time from symptom onset, not from arrival. Targets: **primary PCI within 90 minutes** of first medical contact (120 minutes if transfer needed); **thrombolysis within 30 minutes** if PCI is not available in time. Bands reflect the mortality benefit curve, which is steepest in the first two hours."
+          },
+
+          "warning": "The source poster teaches **MONA** — Morphine, Oxygen, Nitrates, Aspirin. Two parts of that are now wrong. **Morphine** is associated with worse outcomes in ACS and delays absorption of oral P2Y12 inhibitors; it is for refractory pain, not routine. **Routine oxygen** in a patient with SpO₂ at or above 90% increases infarct size (DETO2X-AMI, AVOID) and is not given. The mnemonic also buries the two interventions that actually change mortality: **antiplatelet therapy and reperfusion**. Learn the sequence, not the acronym.",
+
+          "body": "**Management sequence.** Aspirin 300 mg chewed and a P2Y12 inhibitor immediately; 12-lead ECG within 10 minutes of arrival; then the branch point. **STEMI** → primary PCI within 90 minutes of first medical contact, or thrombolysis within 30 minutes if PCI cannot be delivered in time. **NSTEMI** → anticoagulation and risk stratification (GRACE), with angiography timing set by risk — within 2 hours if unstable, within 24 hours if high risk. Secondary prevention starts in hospital: dual antiplatelet therapy, high-intensity statin, ACE inhibitor and beta-blocker, plus cardiac rehabilitation and modification of every reversible risk factor.\n\n**Complications.** Early, within days: arrhythmia (VT, VF, AV block), cardiogenic shock, myocardial rupture (free wall, septal or papillary muscle), early pericarditis, acute LV failure and pulmonary oedema. Late, after days to weeks: Dressler syndrome (autoimmune pericarditis), LV aneurysm, mural thrombus and systemic embolism, chronic heart failure, recurrent angina and reinfarction, sudden cardiac death.",
+
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "emergency", "source-corrected"],
+          "links": ["mi-biomarkers", "mi-ecg-evolution", "beta-blockers", "nitrates", "antihypertensive-classes", "calcium-channel-blockers"]
+        },
+        {
+          "id": "mi-ecg-evolution",
+          "title": "ECG evolution in MI",
+          "subtitle": "hyperacute to chronic",
+          "aka": ["ECG changes MI", "hyperacute T waves", "Q waves", "ST elevation", "ECG evolution", "reciprocal changes"],
+          "status": { "label": "CLINICAL", "tone": "blue" },
+          "summary": "T waves peak, ST elevates, Q waves form, T inverts, Q waves persist.",
+          "table": {
+            "cols": ["Phase", "Timing", "ECG", "Meaning"],
+            "rows": [
+              ["Hyperacute", "Minutes", "**Tall peaked T waves**", "Earliest change; easily missed and often already passed on arrival"],
+              ["Acute", "Hours", "**ST elevation**, Q waves start forming", "Transmural injury — this is the window for reperfusion"],
+              ["Subacute", "Days", "ST returns to baseline, **T wave inversion**", "Evolving necrosis"],
+              ["Chronic", "Weeks", "T normalises, **pathological Q wave persists**", "Established scar — permanent electrical signature"]
+            ]
+          },
+          "facts": [
+            { "label": "STEMI criteria", "value": "ST elevation in **two or more contiguous leads**. Transmural infarction." },
+            { "label": "NSTEMI", "value": "ST depression or T inversion with a troponin rise. Subendocardial infarction." },
+            { "label": "Pathological Q wave", "value": "Over 40 ms wide or more than 25% of the R wave height. Indicates established full-thickness scar." },
+            { "label": "Reciprocal change", "value": "ST depression in leads opposite the infarct territory. Its presence makes the diagnosis much more certain and helps distinguish MI from pericarditis." },
+            { "label": "The trap", "value": "**New left bundle branch block** with a compatible history is treated as a STEMI equivalent. So is posterior infarction — tall R and ST depression in V1–V3, which needs posterior leads to see directly." }
+          ],
+          "warning": "ST elevation is not always infarction. Pericarditis gives widespread saddle-shaped elevation with PR depression and no reciprocal change; benign early repolarisation, LV aneurysm, Brugada and hyperkalaemia all mimic it. The history and the reciprocal changes carry the diagnosis, not the ST segment alone.",
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
+          "links": ["myocardial-infarction", "mi-biomarkers"]
+        },
+        {
+          "id": "mi-biomarkers",
+          "title": "Cardiac biomarkers",
+          "subtitle": "troponin and the obsolete ones",
+          "aka": ["troponin", "cardiac markers", "CK-MB", "hs-troponin", "myoglobin", "biomarkers MI", "high sensitivity troponin"],
+          "status": { "label": "INVESTIGATION", "tone": "teal" },
+          "summary": "High-sensitivity troponin is the test. The rest are of historical interest.",
+          "table": {
+            "cols": ["Marker", "Rises", "Peaks", "Normalises", "Current role"],
+            "rows": [
+              ["**hs-Troponin I/T**", "1–3 h", "24–48 h", "7–14 days", "**The test.** Most sensitive and specific"],
+              ["Conventional troponin", "3–6 h", "24–48 h", "7–14 days", "Superseded by high-sensitivity assays"],
+              ["CK-MB", "3–6 h", "18–24 h", "48–72 h", "Historical; was used for reinfarction before hs-troponin"],
+              ["Myoglobin", "1–2 h", "6–9 h", "24 h", "Obsolete — early but not cardiac-specific"],
+              ["LDH", "12–24 h", "48–72 h", "7–10 days", "Obsolete"]
+            ]
+          },
+          "facts": [
+            { "label": "How high-sensitivity troponin is used", "value": "A **serial pair** — presentation and 1 to 3 hours later. It is the *delta*, the change between them, that distinguishes acute infarction from a chronically raised level." },
+            { "label": "Why a single troponin is not enough", "value": "A single raised value proves myocardial injury, not infarction, and a single normal value very early does not exclude it." },
+            { "label": "Raised troponin without MI", "value": "Common and important. Pulmonary embolism, sepsis, **chronic kidney disease**, heart failure, myocarditis, tachyarrhythmia, aortic dissection, subarachnoid haemorrhage, and after strenuous exercise." },
+            { "label": "The distinction that matters", "value": "**Type 1 MI** is plaque rupture with thrombus — treat with antiplatelets and reperfusion. **Type 2 MI** is supply–demand mismatch from sepsis, anaemia, tachycardia or hypotension — treat the underlying cause. Anticoagulating a type 2 MI causes bleeding without benefit." }
+          ],
+          "warning": "The source poster lists myoglobin, CK-MB and LDH alongside troponin as if all were in current use. They are not. In Australian practice high-sensitivity troponin has replaced all of them, and the older markers appear in exams only as history. The poster's troponin timings are for conventional assays — hs-troponin is detectable from 1 hour.",
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
+          "links": ["myocardial-infarction", "mi-ecg-evolution", "creatinine-clearance"]
+        }
+      ]
+    }
+  ]
+}
