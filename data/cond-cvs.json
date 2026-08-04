@@ -461,6 +461,49 @@
           "links": ["heart-failure", "heart-sounds", "atrial-fibrillation", "cardiac-ecg-basics", "beta-blockers", "calcium-channel-blockers", "digoxin", "sglt2-inhibitors"]
         }
       ]
+    },
+    {
+      "title": "Cardiac emergencies",
+      "entries": [
+        {
+          "id": "cardiogenic-shock",
+          "title": "Cardiogenic shock",
+          "subtitle": "pump failure with end-organ hypoperfusion",
+          "aka": ["cardiogenic shock", "shock", "pump failure", "SCAI", "hypoperfusion", "lactate"],
+          "status": { "label": "EMERGENCY", "tone": "red" },
+          "summary": "The pump has failed and the organs know it. Mortality near 40%.",
+          "facts": [
+            { "label": "Definition", "value": "Sustained hypotension (systolic under 90 for over 30 minutes, or vasopressors needed to maintain it) with **evidence of end-organ hypoperfusion**, despite adequate filling." },
+            { "label": "The signs of hypoperfusion", "value": "Cool mottled peripheries, **oliguria under 0.5 mL/kg/h**, altered mental state, and a **rising lactate**. The lactate is the most objective and the one to trend." },
+            { "label": "Commonest cause", "value": "**Acute myocardial infarction with large left ventricular loss** — typically over 40% of the LV. Also mechanical complications of MI: papillary muscle rupture, VSD, free wall rupture." },
+            { "label": "Other causes", "value": "Fulminant myocarditis, end-stage cardiomyopathy, acute valve failure, arrhythmia, pulmonary embolism, tamponade, tension pneumothorax, drug overdose (beta-blocker, calcium channel blocker), and takotsubo." },
+            { "label": "Why the blood pressure alone misleads", "value": "A young patient compensates by vasoconstricting and can maintain pressure while already profoundly hypoperfused. **Cool peripheries with a normal blood pressure and rising lactate is shock**, and it is the stage where intervention still works." },
+            { "label": "The investigation to do first", "value": "**Bedside echocardiography.** It separates the causes that need opposite treatments — a poorly contracting ventricle, a tamponade, an acute valve lesion, or a strained right heart — within minutes." }
+          ],
+          "table": {
+            "cols": ["Shock type", "Cardiac output", "Filling pressure / JVP", "Peripheries", "SVR"],
+            "rows": [
+              ["**Cardiogenic**", "**Low**", "**High**", "**Cold**", "High"],
+              ["Hypovolaemic", "Low", "Low", "Cold", "High"],
+              ["Septic (early)", "**High**", "Low", "**Warm**", "**Low**"],
+              ["Obstructive — tamponade, PE, tension pneumothorax", "Low", "**High**", "Cold", "High"],
+              ["Anaphylactic", "High or low", "Low", "Warm", "**Low**"],
+              ["Neurogenic", "Low", "Low", "**Warm**", "Low — with **bradycardia**"]
+            ]
+          },
+          "flowLabel": "Management — tap a step",
+          "flow": [
+            { "step": "1", "title": "Recognise and call for help early", "tone": "red", "detail": "Cardiogenic shock is a **time-critical, multidisciplinary** diagnosis. Involve cardiology and intensive care at the point of suspicion, not after failed treatment." },
+            { "step": "2", "title": "Find and fix the cause", "tone": "red", "detail": "**Revascularise** if it is infarction — this is the single intervention with a mortality benefit (SHOCK trial). Drain a tamponade. Decompress a tension pneumothorax. Correct the arrhythmia. Everything else is supportive." },
+            { "step": "3", "title": "Optimise filling carefully", "tone": "amber", "detail": "Most are **not** fluid depleted, and indiscriminate fluid worsens pulmonary oedema. Give small boluses guided by echo and response. **Right ventricular infarction is the exception** — it is preload-dependent and needs fluid, and nitrates will collapse it." },
+            { "step": "4", "title": "Vasopressor and inotrope", "tone": "violet", "detail": "**Noradrenaline** is the preferred first vasopressor — less arrhythmia and lower mortality than dopamine in cardiogenic shock (SOAP II). Add **dobutamine** for inotropy once perfusion pressure is restored." },
+            { "step": "5", "title": "Mechanical support", "tone": "blue", "detail": "Impella, VA-ECMO or intra-aortic balloon pump as a bridge to recovery, revascularisation or transplant, in centres that offer it. **IABP has no routine mortality benefit** (IABP-SHOCK II) and is no longer standard." }
+          ],
+          "warning": "Two errors recur. **Beta-blockers must not be started in a patient who is in cardiogenic shock** — they are given after stabilisation, not during. And a fluid challenge given reflexively to a hypotensive patient with a raised JVP and crackles converts a struggling ventricle into pulmonary oedema. Look at the JVP and listen to the chest before the fluid goes up.",
+          "tags": ["disc:condition", "sys:cardiovascular", "emergency", "high-yield"],
+          "links": ["myocardial-infarction", "heart-failure", "noradrenaline", "adrenaline", "dopamine", "beta-blockers", "nitrates"]
+        }
+      ]
     }
   ]
 }
