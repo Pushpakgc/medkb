@@ -339,6 +339,128 @@
           "links": ["cardiac-ecg-basics", "beta-blockers", "calcium-channel-blockers", "digoxin", "heart-failure", "cardiac-cycle"]
         }
       ]
+    },
+    {
+      "title": "Valvular disease",
+      "entries": [
+        {
+          "id": "valvular-heart-disease",
+          "title": "Valvular heart disease",
+          "subtitle": "stenosis and regurgitation",
+          "aka": ["valvular heart disease", "valve disease", "aortic stenosis", "mitral regurgitation", "mitral stenosis", "aortic regurgitation", "VHD", "valve replacement", "rheumatic heart disease"],
+          "status": { "label": "CONDITION", "tone": "red" },
+          "summary": "Stenosis obstructs outflow; regurgitation volume-loads the chamber behind.",
+
+          "facts": [
+            { "label": "The two lesion types", "value": "**Stenosis** — narrowing of the opening, obstructing forward flow, causing a **pressure load**. **Regurgitation** — incompetent closure allowing backflow, causing a **volume load**." },
+            { "label": "The distinction that drives everything", "value": "A **pressure-loaded** ventricle hypertrophies concentrically and stays small. A **volume-loaded** ventricle dilates. This determines the murmur, the apex beat, the ECG and how quickly the ventricle fails." },
+            { "label": "Commonest cause worldwide", "value": "**Rheumatic fever** — still the dominant cause of mitral stenosis globally, and disproportionately affects Aboriginal and Torres Strait Islander Australians, in whom rheumatic heart disease remains a major burden." },
+            { "label": "Commonest cause of aortic stenosis in Australia", "value": "**Calcific degeneration** in the elderly. In the under-65s, suspect a **bicuspid aortic valve** — present in 1–2% of the population and associated with aortic coarctation and aortopathy." },
+            { "label": "Why mitral stenosis causes atrial fibrillation", "value": "Obstruction at the mitral valve raises left atrial pressure and dilates the atrium. The stretched atrium fibrillates — and AF then removes the atrial kick the stenotic valve depended on, often precipitating acute decompensation." },
+            { "label": "The investigation that settles it", "value": "**Transthoracic echocardiography** — gradient, valve area, chamber size, ventricular function, and pulmonary pressures in a single study." },
+            { "label": "Why severity and murmur loudness diverge", "value": "As aortic stenosis becomes critical and the ventricle fails, it can no longer generate a loud murmur. **A quiet murmur with a slow-rising pulse and soft S2 indicates severe disease**, not mild." }
+          ],
+
+          "table": {
+            "cols": ["Lesion", "Load", "Chamber affected", "Murmur", "Discriminating sign"],
+            "rows": [
+              ["**Aortic stenosis**", "Pressure on LV", "LV hypertrophy, small cavity", "Ejection systolic → carotids", "**Slow-rising pulse, narrow pulse pressure, soft S2**"],
+              ["**Aortic regurgitation**", "Volume on LV", "LV dilatation", "Early diastolic, sitting forward", "**Collapsing pulse, wide pulse pressure**"],
+              ["**Mitral stenosis**", "Pressure on LA", "LA dilatation, then pulmonary hypertension", "Mid-diastolic rumble, opening snap", "**Malar flush, tapping apex, AF**"],
+              ["**Mitral regurgitation**", "Volume on LA and LV", "Both dilate", "Pansystolic → axilla", "**Displaced apex, soft S1, S3**"],
+              ["Tricuspid regurgitation", "Volume on RA and RV", "Right heart dilatation", "Pansystolic, left sternal edge", "**Giant v waves, pulsatile liver, louder on inspiration**"]
+            ]
+          },
+
+          "flowLabel": "When to operate — tap a trigger",
+          "flow": [
+            { "step": "1", "title": "Symptoms", "tone": "red", "detail": "**Symptom onset is the single most important trigger.** In aortic stenosis the triad of angina, syncope and dyspnoea marks a sharp fall in survival — historically about 5, 3 and 2 years respectively without intervention." },
+            { "step": "2", "title": "Ventricular decompensation", "tone": "amber", "detail": "Falling ejection fraction or progressive chamber dilatation on serial echo — **intervene before irreversible dysfunction**, because a ventricle that has already failed does not fully recover after the valve is fixed." },
+            { "step": "3", "title": "Severe disease on echo", "tone": "amber", "detail": "Severe gradient or valve area even in an asymptomatic patient, particularly if an exercise test unmasks symptoms or a fall in blood pressure." },
+            { "step": "4", "title": "Associated complications", "tone": "blue", "detail": "New atrial fibrillation, pulmonary hypertension, or systemic embolism." },
+            { "step": "5", "title": "Before major non-cardiac surgery", "tone": "violet", "detail": "**Severe valve disease should be addressed first** wherever the timing allows. Undiagnosed severe aortic stenosis is one of the highest-risk findings in a patient presenting for non-cardiac surgery." }
+          ],
+
+          "itemsLabel": "Medical and definitive treatment",
+          "items": [
+            { "name": "Diuretics", "detail": "Relieve congestion. Symptomatic only — no valve lesion is improved by them", "noIndex": true },
+            { "name": "ACE inhibitors / ARBs", "detail": "Useful in regurgitant lesions with LV dysfunction by reducing afterload. **Use with great care in severe aortic stenosis** — the fixed obstruction means vasodilation drops coronary perfusion without raising output", "noIndex": true },
+            { "name": "Beta-blockers", "detail": "Rate control in AF, and in mitral stenosis a slower rate lengthens diastole and improves filling across the narrowed valve", "noIndex": true },
+            { "name": "Anticoagulation", "detail": "Required in AF and with mechanical valves. **Warfarin, not a DOAC**, for mechanical valves and moderate-to-severe mitral stenosis", "noIndex": true },
+            { "name": "Balloon valvotomy", "detail": "Percutaneous. Suits pliable, non-calcified mitral or pulmonary stenosis", "noIndex": true },
+            { "name": "Surgical repair or replacement", "detail": "Repair is preferred to replacement where feasible, particularly for the mitral valve — better ventricular function and no anticoagulation", "noIndex": true },
+            { "name": "TAVI", "detail": "Transcatheter aortic valve implantation. Now standard for high and intermediate surgical risk, and increasingly used in lower-risk older patients", "noIndex": true },
+            { "name": "Mechanical vs bioprosthetic", "detail": "Mechanical lasts longer but needs lifelong warfarin. Bioprosthetic avoids anticoagulation but degenerates over 10–20 years. **The decision is largely about the patient's age and their willingness to take warfarin**", "noIndex": true }
+          ],
+
+          "warning": "The source poster lists **endocarditis prophylaxis for high-risk patients** without qualification. The indications narrowed sharply and now cover only the highest-risk group — prosthetic valves or prosthetic material used in valve repair, previous infective endocarditis, and specified congenital heart disease — and only for dental procedures involving gingival or periapical manipulation. Routine prophylaxis for gastrointestinal, genitourinary and most other procedures was abandoned. Check the current Therapeutic Guidelines rather than working from memory.",
+
+          "body": "**Why regurgitation is treacherous.** A volume-loaded ventricle compensates for years by dilating, and the ejection fraction stays deceptively normal because it is ejecting backwards as well as forwards. By the time it falls, significant irreversible damage has occurred. This is why serial echocardiography and intervening on chamber dimensions matter as much as waiting for symptoms.\n\n**Acute versus chronic regurgitation.** Acute severe mitral or aortic regurgitation — from endocarditis, chordal rupture, papillary muscle rupture after infarction, or aortic dissection — is a different disease. There has been no time to dilate, so a normal-sized chamber faces a sudden volume load, producing flash pulmonary oedema and cardiogenic shock. The murmur may be short or inaudible. It is a surgical emergency.",
+
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
+          "links": ["heart-sounds", "atrial-fibrillation", "heart-failure", "cardiac-cycle", "myocardial-infarction"]
+        }
+      ]
+    },
+    {
+      "title": "Cardiomyopathy",
+      "entries": [
+        {
+          "id": "cardiomyopathies",
+          "title": "Cardiomyopathies",
+          "subtitle": "HCM · DCM · RCM · ARVC",
+          "aka": ["cardiomyopathy", "cardiomyopathies", "HCM", "hypertrophic cardiomyopathy", "DCM", "dilated cardiomyopathy", "restrictive cardiomyopathy", "ARVC", "HOCM", "sudden cardiac death"],
+          "status": { "label": "CONDITION", "tone": "red" },
+          "summary": "Disease of the myocardium itself — not the valves or coronaries.",
+
+          "facts": [
+            { "label": "Definition", "value": "A heterogeneous group of myocardial diseases with mechanical or electrical dysfunction, **in the absence of abnormal loading conditions, coronary disease or valve disease** sufficient to explain them." },
+            { "label": "Why that exclusion matters", "value": "A hypertrophied ventricle in long-standing hypertension is not HCM, and a dilated ventricle after multiple infarcts is not DCM. Cardiomyopathy is a diagnosis of the muscle, reached after the loading and coronary explanations are excluded." },
+            { "label": "Primary — genetic or idiopathic", "value": "HCM, DCM, RCM, **ARVC** and left ventricular non-compaction. HCM, DCM and RCM largely from **sarcomere gene** mutations; ARVC from **desmosomal** gene mutations." },
+            { "label": "Secondary — known cause", "value": "Ischaemia, hypertension, valvular disease, alcohol, **anthracyclines and trastuzumab**, cocaine, haemochromatosis, amyloidosis, sarcoidosis, thyroid disease, peripartum, and tachycardia-induced." },
+            { "label": "The investigation that decides it", "value": "**Echocardiography** — wall thickness, chamber size, ejection fraction and Doppler. Cardiac MRI adds tissue characterisation, which is what identifies infiltration, non-compaction and ARVC." },
+            { "label": "Tachycardia-induced cardiomyopathy", "value": "Worth knowing because it is **reversible**. Sustained tachycardia — often uncontrolled AF — causes dilatation and systolic failure that recovers once rate control is achieved." },
+            { "label": "Peripartum cardiomyopathy", "value": "Systolic failure in late pregnancy or the first five months postpartum. Around half recover; recurrence in subsequent pregnancies is significant." }
+          ],
+
+          "table": {
+            "cols": ["Type", "Ventricle", "Dysfunction", "Hallmark", "Key risk"],
+            "rows": [
+              ["**HCM**", "Thick, **small cavity**; asymmetric septal hypertrophy", "**Diastolic** — a stiff ventricle that fills poorly", "Dynamic LV outflow obstruction; murmur **louder on Valsalva**", "**Sudden cardiac death in the young athlete**"],
+              ["**DCM**", "Dilated, **thin walls**", "**Systolic** — low ejection fraction", "Global hypokinesia, functional mitral regurgitation, S3", "Heart failure, arrhythmia, **mural thrombus and embolism**"],
+              ["**RCM**", "Normal or small; **atria markedly enlarged**", "**Diastolic**, with systolic function preserved early", "Rapid early filling then abrupt stop; right-sided congestion predominates", "Progressive failure; often needs transplant"],
+              ["**ARVC**", "**Fibrofatty replacement of the right ventricle**", "Electrical before mechanical", "Epsilon wave, T inversion V1–V3, VT of LBBB morphology", "**Sudden death during exertion**"],
+              ["LVNC", "Prominent trabeculations, deep recesses", "Systolic, variable", "Non-compacted:compacted ratio over 2:1 on MRI", "Failure, arrhythmia, embolism"]
+            ]
+          },
+
+          "flowLabel": "Why HCM kills young athletes — tap a step",
+          "flow": [
+            { "step": "1", "title": "Asymmetric septal hypertrophy", "tone": "amber", "detail": "The interventricular septum thickens disproportionately to the posterior wall, narrowing the left ventricular outflow tract." },
+            { "step": "2", "title": "Dynamic obstruction", "tone": "red", "detail": "During systole the thickened septum and the anterior mitral leaflet are drawn together (**systolic anterior motion**), obstructing outflow. Crucially the obstruction is **dynamic** — it worsens when the ventricle is small." },
+            { "step": "3", "title": "Anything that empties the ventricle makes it worse", "tone": "red", "detail": "**Reduced preload** (dehydration, standing, Valsalva, GTN, diuretics), **reduced afterload** (vasodilators, spinal anaesthesia) or **increased contractility** (exercise, adrenaline, digoxin) all shrink the cavity and tighten the obstruction. This is the reverse of every other murmur." },
+            { "step": "4", "title": "Exertion", "tone": "red", "detail": "Exercise does all three at once — tachycardia shortens filling, catecholamines raise contractility, and peripheral vasodilation drops afterload. Output falls precisely when demand peaks." },
+            { "step": "5", "title": "Arrhythmia", "tone": "red", "detail": "Disorganised myocyte architecture and interstitial fibrosis create a substrate for **ventricular tachycardia and fibrillation**. HCM is the commonest cause of sudden cardiac death in young athletes." }
+          ],
+
+          "itemsLabel": "Management by type",
+          "items": [
+            { "name": "HCM", "detail": "**Beta-blockers first line**; verapamil second. Both slow the heart, lengthen filling and reduce contractility. Maintain hydration. Septal myectomy or alcohol septal ablation for refractory obstruction; ICD if high risk of sudden death", "noIndex": true },
+            { "name": "DCM", "detail": "Treat as **HFrEF** — ARNI or ACE inhibitor/ARB, beta-blocker, MRA, SGLT2 inhibitor. Diuretics for congestion. ICD or CRT in selected patients; transplant in end-stage disease", "noIndex": true },
+            { "name": "RCM", "detail": "Diuretics for congestion, cautiously — these ventricles are **preload-dependent** and over-diuresis drops output. Treat the underlying infiltration where possible. Transplant is often the only definitive option", "noIndex": true },
+            { "name": "ARVC", "detail": "Beta-blockers, **avoidance of competitive sport** (exercise accelerates the disease), ICD for secondary prevention and in high-risk primary prevention", "noIndex": true },
+            { "name": "Avoid in HCM", "detail": "**Digoxin, nitrates, dihydropyridine calcium blockers, ACE inhibitors and diuretics in excess** — all worsen dynamic obstruction", "noIndex": true },
+            { "name": "Family screening", "detail": "First-degree relatives need echocardiography and ECG, with genetic testing where a mutation is identified. Most of these are autosomal dominant", "noIndex": true }
+          ],
+
+          "warning": "**HCM under anaesthesia is dangerous and the management is counter-intuitive.** Spinal or epidural anaesthesia drops afterload, propofol drops both preload and afterload, and hypovolaemia shrinks the cavity — each worsens outflow obstruction. If the patient becomes hypotensive, **inotropes make it worse**: the correct response is fluid, an alpha agonist such as phenylephrine or metaraminol, and slowing the heart. Flag known or suspected HCM to the anaesthetist before any procedure.",
+
+          "body": "**Restrictive cardiomyopathy versus constrictive pericarditis.** They present almost identically — right-sided congestion, raised JVP, ascites, hepatomegaly — but constriction is surgically curable by pericardiectomy and restriction is not. Cardiac MRI and CT (looking for pericardial thickening and calcification) and simultaneous left and right heart catheterisation distinguish them. It is a distinction worth making because one of the two patients can be cured.\n\n**Amyloidosis** deserves separate mention as the commonest cause of restrictive cardiomyopathy in the developed world, and it is now treatable — transthyretin stabilisers such as tafamidis change the natural history. Suspect it in an elderly patient with heart failure, preserved ejection fraction, thick walls on echo but **low voltages on ECG** — that combination is close to diagnostic.",
+
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "anaesthesia"],
+          "links": ["heart-failure", "heart-sounds", "atrial-fibrillation", "cardiac-ecg-basics", "beta-blockers", "calcium-channel-blockers", "digoxin", "sglt2-inhibitors"]
+        }
+      ]
     }
   ]
 }
