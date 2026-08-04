@@ -137,6 +137,135 @@
           "links": ["myocardial-infarction", "mi-ecg-evolution", "creatinine-clearance"]
         }
       ]
+    },
+    {
+      "title": "Heart failure",
+      "entries": [
+        {
+          "id": "heart-failure",
+          "title": "Heart failure",
+          "subtitle": "HFrEF · HFpEF · the four pillars",
+          "aka": ["heart failure", "HF", "HFrEF", "HFpEF", "congestive cardiac failure", "CCF", "cardiac failure", "ejection fraction", "NYHA"],
+          "status": { "label": "CONDITION", "tone": "red" },
+          "summary": "The heart cannot meet metabolic demand. A syndrome, not a diagnosis.",
+
+          "facts": [
+            { "label": "Definition", "value": "A **clinical syndrome** of typical symptoms (breathlessness, fatigue) and signs (oedema, crackles) caused by a structural or functional cardiac abnormality that impairs filling or ejection." },
+            { "label": "Why 'syndrome, not diagnosis' matters", "value": "Heart failure is never the end of the workup. Every case needs a cause identified — ischaemia, hypertension, valve disease, arrhythmia, cardiomyopathy — because treating the cause changes the outcome." },
+            { "label": "Commonest cause", "value": "**Ischaemic heart disease**, then hypertension. Together they account for the majority." },
+            { "label": "Other causes", "value": "Valvular disease, cardiomyopathy (dilated, hypertrophic, restrictive), arrhythmia (AF, tachycardia-induced), congenital disease, myocarditis, pericardial disease, thyroid disease, alcohol, and **anthracyclines and trastuzumab**." },
+            { "label": "Left-sided signs", "value": "Tachypnoea, bibasal crackles, **S3 gallop**, displaced apex beat. Symptoms: exertional dyspnoea → orthopnoea → paroxysmal nocturnal dyspnoea." },
+            { "label": "Right-sided signs", "value": "**Raised JVP**, hepatomegaly, ascites, pedal oedema." },
+            { "label": "S3 versus S4", "value": "**S3** = volume overload, a rapidly filling dilated ventricle. **S4** = a stiff, non-compliant ventricle resisting atrial contraction. S3 fits HFrEF; S4 fits HFpEF and hypertensive hypertrophy." },
+            { "label": "Natriuretic peptides", "value": "BNP and NT-proBNP are best used to **rule out** — a normal level in an untreated breathless patient makes heart failure unlikely. Raised in AF, renal impairment, sepsis and age; lowered by obesity." },
+            { "label": "The single most useful test", "value": "**Echocardiography** — it gives ejection fraction, valve status, wall motion and chamber size in one study, and separates HFrEF from HFpEF, which are treated differently." }
+          ],
+
+          "table": {
+            "cols": ["Classification", "Category", "Definition", "Treatment implication"],
+            "rows": [
+              ["By ejection fraction", "**HFrEF**", "EF under 40% — systolic dysfunction", "The four pillars all have mortality evidence here"],
+              ["", "HFmrEF", "EF 41–49% — mildly reduced", "Treat broadly as HFrEF"],
+              ["", "**HFpEF**", "EF 50% or more — diastolic dysfunction", "Only **SGLT2 inhibitors** have clear mortality benefit; otherwise treat comorbidity and congestion"],
+              ["By onset", "Acute", "Sudden and severe", "Oxygen, upright posture, IV diuretic, GTN; consider NIV"],
+              ["", "Chronic", "Gradual and progressive", "Disease-modifying therapy, uptitrated"],
+              ["NYHA class", "I → IV", "I no limitation · II slight · III marked · IV symptoms at rest", "Class guides prognosis and device eligibility"]
+            ]
+          },
+
+          "flowLabel": "Pathophysiology — the compensation that becomes the disease",
+          "flow": [
+            { "step": "1", "title": "Cardiac output falls", "tone": "amber", "detail": "Whatever the initial insult, stroke volume drops and perfusion pressure falls." },
+            { "step": "2", "title": "Neurohormonal activation", "tone": "amber",
+              "detail": "The body responds as though the problem were **haemorrhage**: sympathetic nervous system, renin–angiotensin–aldosterone, and ADH all switch on.",
+              "children": [
+                { "step": "2a", "title": "SNS", "detail": "↑ heart rate and contractility, and vasoconstriction. Short-term gain, long-term myocyte toxicity and arrhythmia — **this is what beta-blockers interrupt**." },
+                { "step": "2b", "title": "RAAS", "detail": "Angiotensin II vasoconstricts and drives aldosterone; sodium and water retention follow — **this is what ACE inhibitors, ARBs and MRAs interrupt**." }
+              ] },
+            { "step": "3", "title": "Preload and afterload both rise", "tone": "red", "detail": "Fluid retention raises preload; vasoconstriction raises afterload. The failing ventricle now faces a harder job than before it compensated." },
+            { "step": "4", "title": "Remodelling", "tone": "red", "detail": "Hypertrophy and chamber dilatation, with interstitial fibrosis and myocyte apoptosis. Progressive and largely irreversible." },
+            { "step": "5", "title": "Progressive pump failure", "tone": "red", "detail": "The compensatory response is itself the mechanism of deterioration. **Modern therapy works by blocking compensation, not by stimulating the heart** — which is why inotropes do not improve survival and beta-blockers do." }
+          ],
+
+          "itemsLabel": "The four pillars of HFrEF — each has independent mortality benefit",
+          "items": [
+            { "name": "1. ARNI, or ACE inhibitor / ARB", "detail": "Sacubitril–valsartan is superior to enalapril (PARADIGM-HF) and is now preferred. Blocks RAAS; ARNI additionally raises natriuretic peptides. Watch potassium and renal function; 36-hour washout when switching from an ACE inhibitor", "noIndex": true },
+            { "name": "2. Beta-blocker", "detail": "Bisoprolol, carvedilol or metoprolol succinate only. Blocks chronic sympathetic drive. **Start low, go slow, and only when euvolaemic** — starting during decompensation worsens it", "noIndex": true },
+            { "name": "3. MRA", "detail": "Spironolactone or eplerenone. Blocks aldosterone-driven fibrosis and sodium retention. Monitor potassium closely, especially alongside an ACE inhibitor or ARB", "noIndex": true },
+            { "name": "4. SGLT2 inhibitor", "detail": "Dapagliflozin or empagliflozin. **Benefit is independent of diabetes** — give it to non-diabetic patients too (DAPA-HF, EMPEROR-Reduced). The only pillar with clear benefit in HFpEF as well", "noIndex": true },
+            { "name": "Loop diuretic", "detail": "Frusemide. Relieves congestion and symptoms — **not a pillar**, no mortality benefit. Use the lowest dose that keeps the patient dry", "noIndex": true },
+            { "name": "Ivabradine", "detail": "Add if sinus rhythm and heart rate remains 70 or above on a maximally tolerated beta-blocker", "noIndex": true },
+            { "name": "Digoxin", "detail": "Reduces hospitalisation, not mortality. Useful with coexisting AF", "noIndex": true },
+            { "name": "Devices", "detail": "ICD for EF 35% or less despite optimal therapy; CRT if QRS is broad with LBBB morphology", "noIndex": true }
+          ],
+
+          "warning": "The source poster gives the four pillars as **ACE inhibitor/ARB, beta-blocker, diuretic and MRA**. That is out of date in two ways. **Diuretics are not a pillar** — they relieve symptoms and have never shown a mortality benefit. The fourth pillar is now the **SGLT2 inhibitor**, whose benefit is independent of diabetic status. **ARNI** (sacubitril–valsartan) has also largely replaced the plain ACE inhibitor as first pillar. Learn it as ARNI, beta-blocker, MRA, SGLT2 — with a diuretic alongside for congestion.",
+
+          "body": "**Non-pharmacological management.** Salt restriction, fluid restriction to 1.5–2 L daily in advanced disease, daily weights, and regular exercise or formal cardiac rehabilitation. **A gain of more than 2 kg over three days signals decompensation** and should trigger a diuretic adjustment before the patient becomes breathless — this is the single most useful thing to teach a patient.\n\n**Complications.** Acute pulmonary oedema, cardiogenic shock, arrhythmia (AF and ventricular tachycardia), thromboembolism, cardiorenal syndrome, cardiac cachexia, and refractory end-stage failure requiring inotrope support, mechanical support or transplantation.\n\n**Surgical relevance.** Heart failure is among the strongest predictors of perioperative cardiac morbidity, and matters more than the ejection fraction number alone. Decompensated failure is a reason to defer non-urgent surgery.",
+
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "source-corrected"],
+          "links": ["myocardial-infarction", "beta-blockers", "antihypertensive-classes", "sglt2-inhibitors", "digoxin", "nitrates"]
+        }
+      ]
+    },
+    {
+      "title": "Hypertension",
+      "entries": [
+        {
+          "id": "hypertension",
+          "title": "Hypertension",
+          "subtitle": "the silent killer",
+          "aka": ["hypertension", "high blood pressure", "HTN", "essential hypertension", "secondary hypertension", "blood pressure"],
+          "status": { "label": "CONDITION", "tone": "red" },
+          "summary": "Usually asymptomatic; damage accrues silently in five target organs.",
+
+          "facts": [
+            { "label": "Definition", "value": "Persistent elevation of arterial pressure, conventionally **140/90 mmHg or above** on repeated clinic measurement in Australian practice." },
+            { "label": "Primary (essential) hypertension", "value": "**90–95%** of cases. No single identifiable cause — polygenic predisposition plus salt intake, obesity, alcohol, inactivity and age." },
+            { "label": "When to suspect secondary hypertension", "value": "Onset **under 30 or over 55**, resistant to three drugs including a diuretic, sudden loss of previously good control, hypokalaemia, or any suggestive clinical clue." },
+            { "label": "Secondary causes", "value": "Renal parenchymal disease and **renal artery stenosis**; primary aldosteronism (Conn); phaeochromocytoma; Cushing; thyroid disease; coarctation; obstructive sleep apnoea; drugs — NSAIDs, corticosteroids, the combined pill, decongestants, ciclosporin, liquorice." },
+            { "label": "The commonest surgically relevant secondary cause", "value": "**Primary aldosteronism** is far more common than historically taught — up to 5–10% of hypertensives, and it is curable by adrenalectomy when unilateral. Screen with an aldosterone-to-renin ratio in resistant hypertension or hypokalaemia." },
+            { "label": "Measurement technique", "value": "Seated and rested 5 minutes, arm supported at heart level, correctly sized cuff, average of two readings. **A cuff that is too small over-reads** — a frequent cause of spurious diagnosis in obesity." },
+            { "label": "White coat and masked hypertension", "value": "Clinic readings alone are unreliable. **Ambulatory or home monitoring** confirms the diagnosis. Masked hypertension — normal in clinic, high at home — carries the same risk as sustained hypertension and is easily missed." }
+          ],
+
+          "table": {
+            "cols": ["Target organ", "Damage", "How it is detected"],
+            "rows": [
+              ["**Brain**", "Stroke, transient ischaemic attack, vascular dementia, hypertensive encephalopathy", "History, imaging"],
+              ["**Heart**", "LV hypertrophy, ischaemic heart disease, heart failure, atrial fibrillation", "ECG, echocardiography"],
+              ["**Kidney**", "Hypertensive nephrosclerosis, chronic kidney disease", "eGFR, urine albumin:creatinine ratio"],
+              ["**Eye**", "Hypertensive retinopathy — arteriolar narrowing, AV nipping, haemorrhage, exudate, papilloedema", "Fundoscopy"],
+              ["**Vasculature**", "Aortic aneurysm and dissection, peripheral arterial disease", "Examination, imaging"]
+            ]
+          },
+
+          "itemsLabel": "Drug choice — driven by comorbidity, not by potency",
+          "items": [
+            { "name": "ACE inhibitor or ARB", "detail": "First line under 55 and in anyone with diabetes, proteinuria, heart failure or previous MI. Contraindicated in pregnancy and bilateral renal artery stenosis", "noIndex": true },
+            { "name": "Calcium channel blocker", "detail": "First line over 55 and in patients of African or Caribbean descent. Also good with angina or Raynaud", "noIndex": true },
+            { "name": "Thiazide-like diuretic", "detail": "Indapamide preferred over hydrochlorothiazide. Useful in the elderly and in heart failure. Avoid in gout", "noIndex": true },
+            { "name": "Beta-blocker", "detail": "Not first line for hypertension alone. Add when there is angina, previous MI, heart failure or a need for rate control", "noIndex": true },
+            { "name": "Spironolactone", "detail": "The evidence-based fourth agent in resistant hypertension (PATHWAY-2), provided potassium is below 4.5", "noIndex": true },
+            { "name": "Alpha-blocker", "detail": "Add-on; useful when there is coexisting benign prostatic hyperplasia", "noIndex": true },
+            { "name": "Methyldopa or labetalol", "detail": "Hypertension in pregnancy — both have a long safety record", "noIndex": true }
+          ],
+
+          "flowLabel": "Escalation — tap a step",
+          "flow": [
+            { "step": "1", "title": "Lifestyle for everyone", "tone": "green", "detail": "Salt under 5–6 g daily, weight reduction, **DASH-style diet**, alcohol moderation, 150 minutes of aerobic exercise weekly, smoking cessation. Effect sizes are comparable to a single drug." },
+            { "step": "2", "title": "One drug", "tone": "blue", "detail": "ACE inhibitor or ARB if under 55; calcium channel blocker if over 55. Recheck at 4 weeks." },
+            { "step": "3", "title": "Two drugs", "tone": "amber", "detail": "**ACE inhibitor or ARB plus calcium channel blocker.** Combining two agents at moderate dose beats maximising one — more effect, fewer dose-related adverse effects. Single-pill combinations improve adherence." },
+            { "step": "4", "title": "Three drugs", "tone": "amber", "detail": "Add a thiazide-like diuretic. This is the point at which secondary causes and non-adherence should be actively reconsidered." },
+            { "step": "5", "title": "Resistant hypertension", "tone": "red", "detail": "Uncontrolled on three drugs including a diuretic. Add **spironolactone**, confirm adherence, screen for secondary causes, and refer." }
+          ],
+
+          "warning": "Hypertension is nearly always asymptomatic. Headache, epistaxis and dizziness are **not** reliable features, and treating to relieve symptoms is the wrong frame — the entire justification for treatment is silent prevention of stroke, infarction, heart failure and renal failure. Patients stop their tablets because they feel no benefit; that expectation has to be set at the first consultation.",
+
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield"],
+          "links": ["antihypertensive-classes", "heart-failure", "myocardial-infarction", "hypertensive-emergency", "beta-blockers", "calcium-channel-blockers", "alpha1-blockers", "methyldopa"]
+        }
+      ]
     }
   ]
 }
