@@ -10,7 +10,9 @@
     "pharm-git.json",
     "pharm-cns.json",
     "pharm-endo.json",
-    "cond-cvs.json"
+    "cond-cvs.json",
+    "physio-cvs.json",
+    "clin-cvs.json"
   ],
   "pages": [
     {
@@ -299,6 +301,60 @@
       "blurb": "Mechanisms of disease.",
       "tone": "amber",
       "match": "disc:pathology",
+      "groupBy": "sys",
+      "order": [
+        {
+          "key": "general",
+          "title": "General principles"
+        },
+        {
+          "key": "autonomic",
+          "title": "Autonomic nervous system"
+        },
+        {
+          "key": "cardiovascular",
+          "title": "Cardiovascular"
+        },
+        {
+          "key": "respiratory",
+          "title": "Respiratory"
+        },
+        {
+          "key": "gastrointestinal",
+          "title": "Gastrointestinal"
+        },
+        {
+          "key": "endocrine",
+          "title": "Endocrine"
+        },
+        {
+          "key": "renal",
+          "title": "Renal"
+        },
+        {
+          "key": "neuro",
+          "title": "Central nervous system"
+        },
+        {
+          "key": "musculoskeletal",
+          "title": "Musculoskeletal"
+        },
+        {
+          "key": "inflammation",
+          "title": "Inflammation & analgesia"
+        },
+        {
+          "key": "micro",
+          "title": "Antimicrobials"
+        }
+      ]
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical skills",
+      "blurb": "Examination, investigation and bedside interpretation.",
+      "tone": "teal",
+      "match": "disc:clinical",
       "groupBy": "sys",
       "order": [
         {

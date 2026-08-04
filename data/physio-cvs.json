@@ -1,0 +1,72 @@
+{
+  "id": "physio-cvs",
+  "title": "Physiology · Cardiovascular",
+  "blurb": "The cardiac cycle, output and its control.",
+  "tone": "blue",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "The cardiac cycle",
+      "entries": [
+        {
+          "id": "cardiac-cycle",
+          "title": "The cardiac cycle",
+          "subtitle": "one beat, seven phases",
+          "aka": ["cardiac cycle", "systole", "diastole", "isovolumetric contraction", "Wiggers", "ejection", "rapid filling"],
+          "status": { "label": "PHYSIOLOGY", "tone": "blue" },
+          "summary": "Valves open and close because pressures cross, not the reverse.",
+          "flowLabel": "Tap a phase — one complete beat, 0.8 s at 75 bpm",
+          "flow": [
+            { "step": "1", "title": "Atrial systole — 0.1 s", "tone": "teal", "detail": "Atrial contraction adds the final **20–30%** of ventricular filling — the 'atrial kick'. Contributes little at rest, but its loss in **atrial fibrillation** matters greatly in a stiff ventricle or at speed. Produces the **a wave** in the JVP and, if audible, **S4**." },
+            { "step": "2", "title": "Isovolumetric contraction", "tone": "amber", "detail": "Ventricle contracts with **all four valves shut**, so volume is fixed and pressure climbs steeply. Begins when ventricular pressure exceeds atrial (mitral shuts → **S1**) and ends when it exceeds aortic. This phase consumes the most oxygen per unit of work done." },
+            { "step": "3", "title": "Rapid ejection", "tone": "red", "detail": "Aortic valve opens; about **70%** of stroke volume leaves in the first third of systole. Aortic and ventricular pressures rise together to peak systolic pressure." },
+            { "step": "4", "title": "Reduced ejection", "tone": "red", "detail": "Ejection continues on momentum while ventricular pressure is already falling. Repolarisation is occurring — the T wave falls here." },
+            { "step": "5", "title": "Isovolumetric relaxation", "tone": "amber", "detail": "Aortic valve shuts (**S2**) when ventricular pressure drops below aortic, producing the **dicrotic notch**. All valves shut again; pressure falls with no volume change. An **active, ATP-dependent** process — which is why ischaemia impairs relaxation before it impairs contraction." },
+            { "step": "6", "title": "Rapid filling", "tone": "green", "detail": "Mitral valve opens; blood that accumulated in the atrium during systole rushes in. Accounts for most ventricular filling. A pathological **S3** arises here in a dilated, volume-overloaded ventricle." },
+            { "step": "7", "title": "Diastasis — slow filling", "tone": "green", "detail": "Passive, slow filling with the atrioventricular valves open. **This is the phase that shortens first as heart rate rises** — the reason tachycardia impairs both filling and coronary perfusion." }
+          ],
+          "facts": [
+            { "label": "The rule that explains every valve movement", "value": "Valves are **passive**. They open and close entirely because of the pressure gradient across them — never by their own action." },
+            { "label": "Why diastole matters more than systole in ischaemia", "value": "The **left coronary artery fills in diastole**, because systolic myocardial compression squeezes its intramural branches shut. Anything that shortens diastole — tachycardia — cuts coronary supply and raises demand at the same time." },
+            { "label": "S1", "value": "Mitral and tricuspid closure, at the start of isovolumetric contraction." },
+            { "label": "S2", "value": "Aortic and pulmonary closure. **Physiological splitting** on inspiration: negative intrathoracic pressure increases venous return, prolonging right ventricular ejection and delaying P2." },
+            { "label": "Normal values", "value": "End-diastolic volume ~120 mL, end-systolic volume ~50 mL, **stroke volume ~70 mL**, ejection fraction ~55–70%." }
+          ],
+          "tags": ["disc:physiology", "sys:cardiovascular", "high-yield"],
+          "links": ["cardiac-output", "heart-sounds", "myocardial-infarction", "heart-failure"]
+        },
+        {
+          "id": "cardiac-output",
+          "title": "Cardiac output",
+          "subtitle": "preload · afterload · contractility · rate",
+          "aka": ["cardiac output", "stroke volume", "preload", "afterload", "contractility", "Starling", "Frank-Starling", "ejection fraction"],
+          "status": { "label": "PHYSIOLOGY", "tone": "blue" },
+          "summary": "Four levers only. Every cardiovascular drug pulls one of them.",
+          "facts": [
+            { "label": "The equation", "value": "**Cardiac output = stroke volume × heart rate.** Roughly 70 mL × 70 bpm ≈ **5 L/min** at rest." },
+            { "label": "Preload", "value": "End-diastolic ventricular wall stretch — in practice, end-diastolic volume. Determined by venous return, blood volume and atrial contraction. **Reduced by nitrates, diuretics and venodilation.**" },
+            { "label": "Frank–Starling", "value": "Greater diastolic stretch means greater force of contraction, up to a point — increased sarcomere length improves actin–myosin overlap and calcium sensitivity. **In heart failure the curve is flattened and shifted right**, so extra filling produces congestion rather than output." },
+            { "label": "Afterload", "value": "The resistance the ventricle contracts against — systemic vascular resistance, aortic pressure, aortic valve area. **Reduced by ACE inhibitors, ARBs, arterial dilators.** Raised by aortic stenosis and hypertension." },
+            { "label": "Contractility", "value": "Force at a given preload and afterload — an intrinsic property, independent of loading. Increased by sympathetic stimulation, catecholamines and digoxin; decreased by beta-blockers, calcium channel blockers, hypoxia, acidosis and ischaemia." },
+            { "label": "Heart rate", "value": "Raises output up to about 150–170 bpm. **Beyond that, output falls** — diastole becomes too short to fill the ventricle or perfuse the coronaries." },
+            { "label": "Ejection fraction", "value": "Stroke volume ÷ end-diastolic volume. A measure of systolic function, but it can be normal in a heart that is failing to relax — hence HFpEF." },
+            { "label": "Laplace's law", "value": "Wall tension ∝ (pressure × radius) ÷ (2 × wall thickness). A **dilated** ventricle needs more tension for the same pressure, so it uses more oxygen — the mechanism by which dilatation becomes self-perpetuating in heart failure." }
+          ],
+          "table": {
+            "cols": ["Lever", "Increased by", "Decreased by", "Drug that targets it"],
+            "rows": [
+              ["**Preload**", "Volume loading, venoconstriction, atrial kick", "Haemorrhage, diuresis, venodilation", "GTN, frusemide"],
+              ["**Afterload**", "Hypertension, aortic stenosis, vasoconstriction", "Vasodilation, sepsis", "ACE inhibitors, hydralazine, DHP calcium blockers"],
+              ["**Contractility**", "Sympathetic drive, catecholamines, digoxin", "Ischaemia, acidosis, hypoxia, beta-blockade", "Adrenaline, dobutamine; beta-blockers reduce it"],
+              ["**Heart rate**", "Sympathetic drive, atropine", "Vagal tone, beta-blockade", "Beta-blockers, ivabradine, atropine"]
+            ]
+          },
+          "warning": "The failing ventricle sits on the flat part of the Starling curve. Giving it more fluid raises filling pressure and causes pulmonary oedema without raising output. In a breathless patient with raised JVP and crackles, the instinct to fill is the wrong one.",
+          "tags": ["disc:physiology", "sys:cardiovascular", "high-yield"],
+          "links": ["cardiac-cycle", "heart-failure", "beta-blockers", "nitrates", "adrenaline"]
+        }
+      ]
+    }
+  ]
+}

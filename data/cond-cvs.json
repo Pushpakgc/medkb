@@ -266,6 +266,79 @@
           "links": ["antihypertensive-classes", "heart-failure", "myocardial-infarction", "hypertensive-emergency", "beta-blockers", "calcium-channel-blockers", "alpha1-blockers", "methyldopa"]
         }
       ]
+    },
+    {
+      "title": "Arrhythmia",
+      "entries": [
+        {
+          "id": "atrial-fibrillation",
+          "title": "Atrial fibrillation",
+          "subtitle": "rate · rhythm · anticoagulation",
+          "aka": ["atrial fibrillation", "AF", "AFib", "irregularly irregular", "CHA2DS2-VA", "CHADSVASc", "rate control", "rhythm control"],
+          "status": { "label": "CONDITION", "tone": "red" },
+          "summary": "Three separate decisions: rate, rhythm, and stroke prevention.",
+
+          "facts": [
+            { "label": "Definition", "value": "Disorganised atrial electrical activity at 300–600 per minute with irregular ventricular response. **Irregularly irregular pulse, absent P waves, fibrillatory baseline.**" },
+            { "label": "Why it causes stroke", "value": "The fibrillating atrium does not empty. Stasis in the **left atrial appendage** forms thrombus, which embolises. AF accounts for roughly a quarter to a third of all ischaemic strokes, and AF-related strokes are larger and more disabling." },
+            { "label": "Loss of the atrial kick", "value": "Costs 20–30% of cardiac output. Tolerated in a normal heart; poorly tolerated in mitral stenosis, hypertrophic cardiomyopathy and HFpEF, where filling depends on it." },
+            { "label": "Classification", "value": "**Paroxysmal** — terminates within 7 days. **Persistent** — over 7 days or needs cardioversion. **Permanent** — rhythm control abandoned by agreement." },
+            { "label": "Reversible causes to exclude", "value": "**Sepsis, thyrotoxicosis, alcohol, electrolyte disturbance, pulmonary embolism, and the postoperative state.** Treat these and the AF often resolves — anticoagulating a septic patient's AF while missing the sepsis is a common error." },
+            { "label": "Surgical relevance", "value": "New AF after major abdominal or thoracic surgery is common and is frequently the **first sign of a complication** — anastomotic leak, sepsis, PE, hypovolaemia. Look for the cause before reaching for the rate-control drug." }
+          ],
+
+          "flowLabel": "Three decisions — tap each",
+          "flow": [
+            { "step": "1", "title": "Is the patient unstable?", "tone": "red", "detail": "Hypotension, ischaemic chest pain, acute heart failure or reduced consciousness attributable to the arrhythmia → **immediate synchronised DC cardioversion**. Everything else waits." },
+            { "step": "2", "title": "Rate or rhythm?", "tone": "amber",
+              "detail": "For most patients, rate control is as good as rhythm control for mortality (AFFIRM). Rhythm control is favoured in the young, the symptomatic, the newly diagnosed, and in heart failure.",
+              "children": [
+                { "step": "2a", "title": "Rate control", "detail": "**Beta-blocker** first line. **Diltiazem or verapamil** if beta-blockers are contraindicated — but **not in HFrEF**. **Digoxin** for the sedentary or hypotensive patient; poor with exertion. Target under 110 at rest is as good as strict control." },
+                { "step": "2b", "title": "Rhythm control", "detail": "Flecainide (only with structurally normal heart), amiodarone, sotalol; DC cardioversion; catheter ablation. **Early rhythm control within a year of diagnosis improves outcomes** (EAST-AFNET 4)." },
+                { "step": "2c", "title": "The 48-hour rule", "detail": "If AF has been present **over 48 hours or the duration is unknown**, cardioversion needs either 3 weeks of prior anticoagulation or a transoesophageal echo to exclude atrial thrombus. Cardioverting an unanticoagulated patient outside that window can embolise a clot." }
+              ] },
+            { "step": "3", "title": "Anticoagulate?", "tone": "violet", "detail": "Score the stroke risk and decide. **This decision is independent of the rate/rhythm choice** — restoring sinus rhythm does not remove the need for anticoagulation, and paroxysmal AF carries the same stroke risk as permanent." }
+          ],
+
+          "calc": {
+            "label": "CHA₂DS₂-VA score — annual stroke risk",
+            "mode": "sum",
+            "unit": "points",
+            "decimals": 0,
+            "inputs": [
+              { "id": "c", "label": "Congestive heart failure or LV dysfunction", "type": "check", "value": 1 },
+              { "id": "h", "label": "Hypertension", "type": "check", "value": 1 },
+              { "id": "a2", "label": "Age 75 or over", "type": "check", "value": 2 },
+              { "id": "d", "label": "Diabetes mellitus", "type": "check", "value": 1 },
+              { "id": "s2", "label": "Previous stroke, TIA or thromboembolism", "type": "check", "value": 2 },
+              { "id": "v", "label": "Vascular disease — prior MI, PAD or aortic plaque", "type": "check", "value": 1 },
+              { "id": "a", "label": "Age 65–74", "type": "check", "value": 1 }
+            ],
+            "bands": [
+              { "max": 0, "label": "Low — anticoagulation not routinely indicated", "tone": "green" },
+              { "max": 1, "label": "Intermediate — consider anticoagulation, discuss with the patient", "tone": "amber" },
+              { "label": "**Anticoagulate** — a DOAC unless mechanical valve or moderate-to-severe mitral stenosis", "tone": "red" }
+            ],
+            "note": "**CHA₂DS₂-VA**, the 2024 ESC revision, which **removed the sex category** (the old Sc point) because sex is a risk modifier rather than an independent factor and the older score over-treated women at low absolute risk. Do not tick both age boxes — 75 or over scores 2 and excludes the 65–74 point. Assess bleeding risk separately with HAS-BLED, and remember a high bleeding score is a prompt to modify reversible risk factors, **not** a reason to withhold anticoagulation."
+          },
+
+          "itemsLabel": "Drugs used in AF",
+          "items": [
+            { "name": "Metoprolol / bisoprolol", "detail": "First-line rate control. Slows AV nodal conduction; effective on exertion as well as at rest", "noIndex": true },
+            { "name": "Diltiazem / verapamil", "detail": "Rate control when beta-blockers are contraindicated. **Avoid in HFrEF** — negative inotropes. Never combine IV with a beta-blocker", "noIndex": true },
+            { "name": "Digoxin", "detail": "Vagally mediated, so it controls rate at rest but not on exertion. Suits the sedentary, hypotensive or heart failure patient", "noIndex": true },
+            { "name": "Amiodarone", "detail": "Rate and rhythm control; usable in structural heart disease and in the haemodynamically fragile. Substantial long-term thyroid, pulmonary, hepatic and ocular toxicity", "noIndex": true },
+            { "name": "Flecainide", "detail": "Rhythm control and 'pill in the pocket' — **only with a structurally normal heart**. Proarrhythmic after infarction (CAST)", "noIndex": true },
+            { "name": "DOACs", "detail": "Apixaban, rivaroxaban, dabigatran. First-line anticoagulation in non-valvular AF — as effective as warfarin with less intracranial haemorrhage", "noIndex": true },
+            { "name": "Warfarin", "detail": "Still required for **mechanical valves and moderate-to-severe mitral stenosis**, where DOACs are contraindicated", "noIndex": true }
+          ],
+
+          "warning": "Do not give an AV nodal blocking drug — beta-blocker, verapamil, diltiazem or digoxin — to AF with pre-excitation (**WPW**, a broad, fast, irregular tachycardia). Blocking the AV node pushes conduction down the accessory pathway and can precipitate ventricular fibrillation. Those patients need synchronised cardioversion or procainamide.",
+
+          "tags": ["disc:condition", "sys:cardiovascular", "high-yield", "emergency", "calculator"],
+          "links": ["cardiac-ecg-basics", "beta-blockers", "calcium-channel-blockers", "digoxin", "heart-failure", "cardiac-cycle"]
+        }
+      ]
     }
   ]
 }
