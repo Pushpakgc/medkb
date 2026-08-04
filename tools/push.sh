@@ -22,7 +22,12 @@ find .git -name "*.lock" -delete 2>/dev/null
 echo "   locks remaining: $(find .git -name '*.lock' 2>/dev/null | wc -l | tr -d ' ')"
 
 echo "── quality gates"
-if [ -x ./tools/gates.sh ]; then
+if ! command -v node >/dev/null 2>&1; then
+  echo "   node not installed on this machine — skipping."
+  echo "   (Claude runs the full gates before handing the batch over, so this is"
+  echo "    a second line of defence, not the only one. To enable it locally:"
+  echo "    brew install node)"
+elif [ -x ./tools/gates.sh ]; then
   if ! ./tools/gates.sh > /tmp/medkb-gates.log 2>&1; then
     echo "   GATES FAILED — nothing committed. Full log:"
     echo ""
