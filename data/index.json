@@ -12,7 +12,8 @@
     "pharm-endo.json",
     "cond-cvs.json",
     "physio-cvs.json",
-    "clin-cvs.json"
+    "clin-cvs.json",
+    "anat-abdo.json"
   ],
   "pages": [
     {

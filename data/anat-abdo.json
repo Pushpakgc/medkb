@@ -1,0 +1,469 @@
+{
+  "id": "anat-abdo",
+  "title": "Anatomy · Abdomen",
+  "blurb": "Abdominal anatomy written for the operating theatre, not the viva alone.",
+  "tone": "teal",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Regions and coverings",
+      "entries": [
+        {
+          "id": "abdominal-regions",
+          "title": "Regions of the abdomen",
+          "subtitle": "nine regions · four quadrants · surface landmarks",
+          "aka": ["nine regions", "nine quadrants", "epigastrium", "hypochondrium", "lumbar region", "iliac fossa", "hypogastrium", "umbilical region", "transpyloric plane", "transtubercular plane", "subcostal plane", "midclavicular line", "McBurney's point", "quadrants"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Two vertical and two horizontal lines. Site narrows the diagnosis.",
+          "facts": [
+            { "label": "Why it exists", "value": "A shared vocabulary for where the pain, the mass or the scar is. **Site is the first discriminator in an acute abdomen** — it is what turns a hundred causes into five." },
+            { "label": "The two vertical lines", "value": "**Right and left midclavicular lines**, each running from the midpoint of the clavicle down to the midinguinal point." },
+            { "label": "The two horizontal lines", "value": "**Subcostal plane** — through the lowest point of the costal margin, the 10th costal cartilage. **Transtubercular plane** — through the tubercles of the iliac crests, at the level of L5." },
+            { "label": "The transpyloric plane of Addison", "value": "Not one of the dividing lines, but the single most useful abdominal plane. **Halfway between the jugular notch and the pubic symphysis, at L1.** It crosses the pylorus, the neck of the pancreas, the fundus of the gallbladder, the origin of the superior mesenteric artery, the hila of both kidneys, the duodenojejunal flexure and the end of the spinal cord." },
+            { "label": "The four-quadrant alternative", "value": "One vertical line through the umbilicus, one horizontal. Faster, coarser, and what most clinicians actually say aloud — **right upper, left upper, right lower, left lower**." },
+            { "label": "McBurney's point", "value": "**One third of the way along a line from the right anterior superior iliac spine to the umbilicus.** Maximal tenderness there is the classic sign of appendicitis, and it marks the base of the appendix at the confluence of the taeniae." },
+            { "label": "Where the pain starts versus where it ends", "value": "Early visceral pain is felt in the midline by embryological origin — **foregut epigastric, midgut periumbilical, hindgut suprapubic**. It moves to the true anatomical region only once the inflammation reaches the parietal peritoneum. This is why appendicitis begins around the umbilicus and ends in the right iliac fossa." }
+          ],
+          "table": {
+            "cols": ["Region", "Principal contents", "Think first of"],
+            "rows": [
+              ["**Right hypochondrium**", "Liver (right lobe), gallbladder, hepatic flexure, right kidney (upper pole)", "Biliary colic, cholecystitis, hepatitis"],
+              ["**Epigastrium**", "Stomach, left lobe of liver, pancreas, duodenum, abdominal aorta", "Peptic ulcer, pancreatitis, ruptured AAA"],
+              ["**Left hypochondrium**", "Spleen, fundus of stomach, tail of pancreas, splenic flexure, left kidney (upper pole)", "Splenic rupture, splenic infarct"],
+              ["**Right lumbar**", "Ascending colon, right kidney, small bowel", "Renal colic, pyelonephritis"],
+              ["**Umbilical**", "Transverse colon, jejunum and ileum, third part of duodenum", "Early appendicitis, small bowel obstruction, mesenteric ischaemia"],
+              ["**Left lumbar**", "Descending colon, left kidney, small bowel", "Renal colic, faecal loading"],
+              ["**Right iliac**", "Caecum, appendix, terminal ileum, right ovary and tube", "Appendicitis, Crohn's, ectopic pregnancy"],
+              ["**Hypogastrium**", "Bladder, uterus, sigmoid, rectum, small bowel", "Urinary retention, cystitis, pelvic inflammatory disease"],
+              ["**Left iliac**", "Sigmoid colon, left ovary and tube", "Diverticulitis, ectopic pregnancy"]
+            ]
+          },
+          "warning": "The surface planes are approximations and they move. The subcostal plane sits higher in the obese and in late pregnancy, the transpyloric plane falls with inspiration and with age, and the caecum is not always in the right iliac fossa. **A region is a hypothesis, not a diagnosis** — and in the elderly, the immunosuppressed and the diabetic, a serious intra-abdominal catastrophe can present with pain in the wrong place, or with no localising pain at all.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield"],
+          "links": ["peritoneum", "large-intestine-anatomy", "abdominal-aorta"]
+        },
+        {
+          "id": "peritoneum",
+          "title": "Peritoneum",
+          "subtitle": "parietal and visceral · sacs, recesses and reflections",
+          "aka": ["peritoneum", "parietal peritoneum", "visceral peritoneum", "lesser sac", "omental bursa", "greater sac", "epiploic foramen", "foramen of Winslow", "Morison's pouch", "hepatorenal recess", "pouch of Douglas", "rectouterine pouch", "greater omentum", "lesser omentum", "hepatoduodenal ligament", "falciform ligament", "mesentery", "retroperitoneal", "intraperitoneal", "referred pain", "peritonitis"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "One continuous serous sheet. Its nerve supply explains abdominal pain.",
+          "facts": [
+            { "label": "What it is", "value": "The **largest serous membrane in the body**, roughly the surface area of the skin. A closed sac in the male; in the female it is open to the peritoneal cavity through the fimbrial ends of the uterine tubes, which is the route by which pelvic infection ascends." },
+            { "label": "The two layers", "value": "**Parietal** peritoneum lines the abdominal wall and the diaphragm. **Visceral** peritoneum covers the organs. Between them is a potential space containing only a film of serous fluid — enough to lubricate, not enough to see." },
+            { "label": "Why the two layers hurt differently", "value": "**Parietal peritoneum is somatic** — supplied segmentally by the lower intercostal, subcostal, iliohypogastric and ilioinguinal nerves. Pain is sharp, severe and precisely localised, and it produces guarding and rebound. **Visceral peritoneum is autonomic** — insensitive to cutting and burning, but responsive to stretch and ischaemia. Pain is dull, nauseating and referred to the midline." },
+            { "label": "The midline referral rule", "value": "Visceral pain is felt at the segmental level of the organ's embryological origin: **foregut → epigastrium** (T6–T9), **midgut → periumbilical** (T10–T11), **hindgut → suprapubic** (T12–L2). This single rule explains most of the classical pain migrations." },
+            { "label": "Diaphragmatic peritoneum", "value": "The central diaphragm takes its sensory supply from the **phrenic nerve (C3, C4, C5)**. Blood, pus or air under the diaphragm therefore refers to the **shoulder tip** — Kehr's sign after splenic rupture, and the same mechanism after laparoscopy." },
+            { "label": "Greater and lesser sac", "value": "The **lesser sac (omental bursa)** lies behind the stomach and lesser omentum. It communicates with the greater sac only through the **epiploic foramen of Winslow** — bounded anteriorly by the free edge of the lesser omentum carrying the portal triad, posteriorly by the IVC, superiorly by the caudate lobe of the liver, inferiorly by the first part of the duodenum." },
+            { "label": "The Pringle manoeuvre lives here", "value": "A finger through the epiploic foramen and a clamp across the free edge of the lesser omentum occludes **the hepatic artery and portal vein together**, controlling most liver bleeding. Bleeding that continues despite it is coming from the **hepatic veins or the retrohepatic IVC** — a far worse problem." },
+            { "label": "Intraperitoneal versus retroperitoneal", "value": "Retroperitoneal, by the **SAD PUCKER** list: **S**uprarenal glands, **A**orta and IVC, **D**uodenum (2nd to 4th parts), **P**ancreas (except the tail), **U**reters, **C**olon (ascending and descending), **K**idneys, **E**sophagus (lower third), **R**ectum (lower two thirds). Everything else in the abdomen is intraperitoneal." }
+          ],
+          "table": {
+            "cols": ["Recess", "Boundaries", "Why it matters"],
+            "rows": [
+              ["**Hepatorenal (Morison's) pouch**", "Between the posterior right lobe of liver and the right kidney", "**The most dependent part of the peritoneal cavity in the supine patient** — first place free fluid collects, and the first FAST scan window"],
+              ["Right and left subphrenic spaces", "Between the diaphragm and the superior surface of the liver", "Classic site of a post-operative collection; presents with shoulder tip pain and a swinging fever"],
+              ["Lesser sac (omental bursa)", "Behind the stomach and lesser omentum", "Where a pancreatic pseudocyst forms; a walled-off space that drains poorly"],
+              ["Splenorenal recess", "Between the spleen and the left kidney", "Second FAST window; free fluid in trauma"],
+              ["**Rectouterine pouch of Douglas**", "Between rectum and uterus (female)", "**Most dependent point in the erect or sitting patient** — pelvic abscess, blood from a ruptured ectopic; palpable on rectal examination"],
+              ["Rectovesical pouch", "Between rectum and bladder (male)", "Male equivalent of the pouch of Douglas"],
+              ["Paracolic gutters", "Lateral to the ascending and descending colon", "The channel by which appendiceal pus tracks up to the subphrenic space, and pancreatic fluid tracks down to the pelvis"]
+            ]
+          },
+          "flowLabel": "How appendicitis pain moves — tap a step",
+          "flow": [
+            { "step": "1", "title": "Luminal obstruction", "tone": "amber", "detail": "A faecolith or lymphoid hyperplasia obstructs the appendiceal lumen. Mucus continues to be secreted, and the appendix distends." },
+            { "step": "2", "title": "Visceral pain, periumbilical", "tone": "amber", "detail": "Distension stimulates **visceral afferents travelling with the sympathetics to T10**. The pain is dull, poorly localised and felt **around the umbilicus** — nowhere near the appendix, because the brain has no map for viscera." },
+            { "step": "3", "title": "Inflammation reaches the surface", "tone": "red", "detail": "As the wall becomes ischaemic and inflamed, the process reaches the **parietal peritoneum** of the right iliac fossa." },
+            { "step": "4", "title": "Somatic pain, right iliac fossa", "tone": "red", "detail": "Parietal peritoneum is somatically innervated and precisely mapped. The pain **shifts and sharpens** to the right iliac fossa, with guarding, rebound and percussion tenderness. **The migration is the diagnosis** — more useful than any single sign." },
+            { "step": "5", "title": "Perforation and generalised peritonitis", "tone": "red", "detail": "Free perforation spreads contamination along the paracolic gutter and across the cavity. The abdomen becomes rigid and silent. In a retrocaecal appendix the parietal step never happens cleanly, which is why those present late and atypically." }
+          ],
+          "warning": "Pain that is severe, constant and worse on movement is **parietal** and demands a surgical opinion. But absence of peritonism does not exclude catastrophe: a retrocaecal or pelvic appendix, a posterior duodenal ulcer and a retroperitoneal bleed may all produce little or no guarding because the inflamed surface never touches the anterior parietal peritoneum.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield"],
+          "links": ["abdominal-regions", "liver-anatomy", "pancreas-anatomy", "large-intestine-anatomy", "spleen-anatomy"]
+        }
+      ]
+    },
+    {
+      "title": "Foregut organs",
+      "entries": [
+        {
+          "id": "stomach-anatomy",
+          "title": "Stomach",
+          "subtitle": "parts, curvatures, blood supply and vagal innervation",
+          "aka": ["stomach", "cardia", "fundus", "body of stomach", "pyloric antrum", "pylorus", "lesser curvature", "greater curvature", "rugae", "left gastric artery", "right gastroepiploic artery", "short gastric arteries", "gastroduodenal artery", "nerve of Latarjet", "criminal nerve of Grassi", "vagotomy", "Virchow's node", "gastric conduit"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "J-shaped, intraperitoneal, and supplied by an unusually generous arterial arcade.",
+          "facts": [
+            { "label": "Position", "value": "Left hypochondrium, epigastrium and umbilical region, **entirely intraperitoneal**. It runs from the cardia at the level of T11 to the pylorus at L1, on the transpyloric plane." },
+            { "label": "Parts", "value": "**Cardia** around the oesophageal opening · **fundus** above the level of the cardiac orifice, gas-filled on an erect film · **body** · **pyloric part**, comprising antrum, canal and the pyloric sphincter." },
+            { "label": "The two curvatures", "value": "The **lesser curvature** is short and concave, running to the liver in the lesser omentum, and carries the left and right gastric arteries. The **greater curvature** is long and convex, giving attachment to the greater omentum, the gastrosplenic ligament and the gastroepiploic arteries." },
+            { "label": "Wall layers", "value": "Mucosa (with rugae, which flatten when full), submucosa carrying **Meissner's plexus**, muscularis externa in **three** layers — inner oblique, middle circular, outer longitudinal, unique in the gut — with **Auerbach's plexus** between the circular and longitudinal, and serosa." },
+            { "label": "Venous drainage and varices", "value": "All to the **portal vein**. The left gastric (coronary) vein anastomoses with the oesophageal veins of the azygos system at the gastro-oesophageal junction — **the portosystemic anastomosis that becomes oesophageal varices** in portal hypertension." },
+            { "label": "Vagal supply", "value": "**Anterior vagal trunk** (mainly left vagus) gives the hepatic branch and continues as the **anterior nerve of Latarjet** to the antrum. **Posterior vagal trunk** (mainly right vagus) gives the coeliac branch and the posterior nerve of Latarjet. Sympathetic supply is T6–T9 via the greater splanchnic nerve and coeliac plexus." },
+            { "label": "Lymphatic drainage", "value": "To the left and right gastric, gastroepiploic and short gastric nodes, then to the **coeliac nodes**. Advanced gastric cancer reaches the **left supraclavicular node of Virchow** via the thoracic duct, and occasionally the umbilicus as a **Sister Mary Joseph nodule**." }
+          ],
+          "table": {
+            "cols": ["Artery", "Origin", "Runs along", "Surgical note"],
+            "rows": [
+              ["**Left gastric**", "Coeliac trunk (direct)", "Upper lesser curvature", "Smallest coeliac branch; source of bleeding from a posterior lesser-curve ulcer; may give an accessory left hepatic artery"],
+              ["Right gastric", "Proper hepatic artery", "Lower lesser curvature", "Anastomoses with the left gastric"],
+              ["Left gastroepiploic", "Splenic artery", "Upper greater curvature", "Divided in gastric mobilisation"],
+              ["**Right gastroepiploic**", "Gastroduodenal artery", "Lower greater curvature", "**The pedicle the gastric conduit lives on** in oesophagectomy — preserve it above all others"],
+              ["Short gastrics", "Splenic artery", "Fundus", "Divided in splenectomy and fundoplication; the fundus survives on collaterals"],
+              ["Posterior gastric", "Splenic artery", "Posterior fundus", "Inconstant; a bleeding source easily missed"],
+              ["**Gastroduodenal**", "Common hepatic artery", "Behind the first part of duodenum", "**Eroded by a posterior duodenal ulcer** — the classic cause of massive upper GI haemorrhage"]
+            ]
+          },
+          "warning": "Two ulcer facts are worth separating. **Posterior** duodenal ulcers **bleed**, because the gastroduodenal artery lies directly behind the duodenal cap. **Anterior** duodenal ulcers **perforate**, because there is nothing behind them but peritoneal cavity. Note also that the source poster gives the lesser curvature as the commonest site of peptic ulceration — that is true of *gastric* ulcers specifically, but **duodenal ulcers outnumber gastric ulcers roughly four to one**, so the commonest site of peptic ulceration overall is the first part of the duodenum. Finally, a gastric ulcer is not a benign diagnosis until it has been biopsied; a chronic gastric ulcer can be an ulcerating carcinoma.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield", "source-corrected"],
+          "links": ["gastric-acid-secretion", "peptic-ulcer-drugs", "ppis", "h2-antagonists", "h-pylori-eradication", "small-intestine-anatomy", "spleen-anatomy", "peritoneum"]
+        },
+        {
+          "id": "liver-anatomy",
+          "title": "Liver",
+          "subtitle": "lobes, segments, ligaments and the dual blood supply",
+          "aka": ["liver", "hepatic", "falciform ligament", "ligamentum teres", "ligamentum venosum", "coronary ligament", "bare area", "caudate lobe", "quadrate lobe", "Couinaud segments", "Cantlie's line", "portal triad", "portal vein", "hepatic artery", "hepatic veins", "porta hepatis", "Pringle manoeuvre", "Glisson's capsule", "portal hypertension"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Largest gland in the body, with two blood supplies and two lobar schemes.",
+          "facts": [
+            { "label": "Position and size", "value": "Right hypochondrium and epigastrium, extending into the left hypochondrium. Roughly **1.5 kg**, the largest gland in the body. It sits under the diaphragm, protected by ribs 7–11, and moves with respiration — which is why it becomes palpable on deep inspiration." },
+            { "label": "The dual blood supply", "value": "**Portal vein — about 75% of the inflow but only half the oxygen**, carrying nutrient-rich blood from the gut, spleen and pancreas. **Hepatic artery — about 25% of the inflow and the other half of the oxygen.** This redundancy is why the liver tolerates hepatic artery ligation but not portal vein thrombosis, and why liver metastases are fed by the artery while normal parenchyma is fed by the portal vein." },
+            { "label": "Venous drainage", "value": "**Right, middle and left hepatic veins drain directly into the IVC** just below the diaphragm. They are valveless and thin-walled, they lie between the segments rather than within them, and they are the source of the bleeding that a Pringle manoeuvre will not stop." },
+            { "label": "Anatomical versus functional lobes", "value": "The **falciform ligament** divides the liver into anatomical right and left lobes. That division is **not functional**. The true functional plane is **Cantlie's line** — from the gallbladder fossa to the IVC, along the middle hepatic vein. The quadrate lobe (segment IV) is functionally left despite lying to the right of the falciform ligament." },
+            { "label": "Couinaud segments", "value": "**Eight functionally independent segments**, each with its own portal pedicle — a branch of the portal vein, hepatic artery and bile duct — and its own venous outflow. This is what makes segmental and non-anatomical resection possible: a segment can be removed without devascularising its neighbours." },
+            { "label": "The caudate lobe is different", "value": "**Segment I drains directly into the IVC** by several small veins, independent of the three main hepatic veins. In Budd–Chiari syndrome, when the hepatic veins occlude, the caudate lobe alone retains outflow and **hypertrophies** — a recognisable radiological sign." },
+            { "label": "The ligaments and what they were", "value": "**Ligamentum teres** — the obliterated left umbilical vein, in the free edge of the falciform ligament; it can recanalise in portal hypertension to produce a caput medusae. **Ligamentum venosum** — the obliterated ductus venosus. **Coronary and triangular ligaments** — peritoneal reflections onto the diaphragm, enclosing the **bare area**, the only part of the liver not covered by peritoneum." },
+            { "label": "The porta hepatis", "value": "Where the portal triad enters. In the free edge of the lesser omentum the arrangement is **bile duct anterior and to the right, hepatic artery anterior and to the left, portal vein posterior**. Hold that arrangement — it is the same one that defines Calot's triangle and the epiploic foramen." },
+            { "label": "Why the liver hurts in the shoulder", "value": "The liver parenchyma itself is insensate. Pain arises from stretch of **Glisson's capsule** — hepatic congestion, an abscess, a subcapsular haematoma. If the process irritates the diaphragmatic peritoneum, it refers to the **right shoulder tip** via C3–C5." }
+          ],
+          "table": {
+            "cols": ["Structure", "What it is", "Clinical consequence"],
+            "rows": [
+              ["Portal vein", "Union of splenic and superior mesenteric veins behind the neck of the pancreas", "Portal hypertension → varices, splenomegaly, ascites, caput medusae"],
+              ["Hepatic artery proper", "From common hepatic, from coeliac trunk", "Sole supply to the bile ducts — arterial injury causes ischaemic biliary strictures"],
+              ["**Replaced right hepatic artery**", "Arises from the SMA in about 15–20%", "**Runs behind the portal vein in the hepatoduodenal ligament** — injured in cholecystectomy and Whipple if not looked for"],
+              ["Replaced left hepatic artery", "Arises from the left gastric in about 10%", "Runs in the lesser omentum — divided inadvertently during gastric surgery"],
+              ["Hepatic veins", "Three, draining to IVC", "Occlusion → Budd–Chiari; injury → torrential bleeding unresponsive to Pringle"],
+              ["Bare area", "Between the layers of the coronary ligament", "Direct route of infection between the abdomen and the retroperitoneum"]
+            ]
+          },
+          "warning": "Vascular variation in the liver is the rule, not the exception — roughly **40% of people have a non-standard arterial supply**. A replaced or accessory right hepatic artery running posterolateral to the portal vein and behind the cystic duct is the single most important variant in general surgery, because it can be mistaken for the cystic artery and divided. **Assume a variant is present until the anatomy has been positively demonstrated.**",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield"],
+          "links": ["gallbladder-anatomy", "peritoneum", "first-pass-metabolism", "drug-metabolism", "cyp450", "spleen-anatomy", "inferior-vena-cava"]
+        },
+        {
+          "id": "gallbladder-anatomy",
+          "title": "Gallbladder and biliary tree",
+          "subtitle": "parts, the biliary pathway, and the triangle that matters",
+          "aka": ["gallbladder", "gall bladder", "fundus", "Hartmann's pouch", "cystic duct", "common hepatic duct", "common bile duct", "CBD", "spiral valve of Heister", "ampulla of Vater", "hepatopancreatic ampulla", "sphincter of Oddi", "major duodenal papilla", "cystic artery", "Calot's triangle", "hepatocystic triangle", "critical view of safety", "Mirizzi syndrome", "Moynihan's hump", "cholecystectomy"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "A pear-shaped reservoir on the liver's undersurface, and a dangerous triangle.",
+          "facts": [
+            { "label": "What it does", "value": "Stores and **concentrates bile five- to ten-fold** by absorbing water and electrolytes. Capacity 30–50 mL. Cholecystokinin from the duodenal mucosa contracts it and relaxes the sphincter of Oddi." },
+            { "label": "Position", "value": "In a fossa on the **visceral surface of the liver, between the right and quadrate lobes**. The fundus projects beyond the liver edge at the tip of the ninth costal cartilage, where the lateral border of rectus abdominis crosses the costal margin — the surface marking, and where Murphy's sign is elicited." },
+            { "label": "Parts", "value": "**Fundus** — rounded, in contact with the anterior abdominal wall · **body** — against the liver bed, transverse colon and duodenum · **neck** — narrow, S-shaped, continuous with the cystic duct · **Hartmann's pouch**, a dilatation at the junction of neck and cystic duct where stones lodge." },
+            { "label": "The cystic duct", "value": "2–4 cm long, with the **spiral valve of Heister** in its mucosa. The valve does not act as a true valve; it keeps the duct patent, and it is the reason a stone can impact and a catheter can be hard to pass." },
+            { "label": "Blood supply", "value": "The **cystic artery**, in about 80% a branch of the **right hepatic artery** arising within the hepatocystic triangle. It is highly variable — it may be double, may arise from the left hepatic, common hepatic or gastroduodenal artery, or may cross anterior to the bile duct. Venous drainage is directly into the liver bed and via the cystic vein to the portal vein." },
+            { "label": "Nerve supply and referred pain", "value": "Sympathetic and sensory from the **coeliac plexus (T7–T9)**, parasympathetic from the vagus. Biliary pain therefore refers to the **epigastrium and right hypochondrium**, and — when the inflamed gallbladder irritates the diaphragm — to the **right scapular tip or shoulder**." },
+            { "label": "Where bile goes", "value": "Hepatocytes → canaliculi → interlobular ducts → **right and left hepatic ducts** → **common hepatic duct** → joined by the cystic duct to form the **common bile duct** → joined by the main pancreatic duct at the **hepatopancreatic ampulla of Vater** → **major duodenal papilla, in the second part of the duodenum**, under the control of the **sphincter of Oddi**." },
+            { "label": "The critical view of safety", "value": "The modern standard before dividing anything in laparoscopic cholecystectomy. Three criteria: the **hepatocystic triangle cleared of fat and fibrous tissue**; the **lower third of the gallbladder separated from the cystic plate**; and **exactly two structures seen entering the gallbladder**. If the view cannot be achieved, convert, do a subtotal cholecystectomy, or stop — do not divide on assumption." }
+          ],
+          "table": {
+            "cols": ["Border", "Structure", "Note"],
+            "rows": [
+              ["**Lateral (right)**", "**Cystic duct**", "Runs to the right of the common hepatic duct — the gallbladder side"],
+              ["**Medial (left)**", "**Common hepatic duct**", "The midline side; damaged when the cystic duct is misidentified"],
+              ["**Superior**", "**Inferior surface of the liver**", "This is the *hepatocystic* triangle, the version used in surgery"],
+              ["Superior (classical)", "Cystic artery", "Calot's original 1891 description used the cystic artery, not the liver"],
+              ["Contents", "Cystic artery, right hepatic artery, cystic lymph node of Lund", "A replaced right hepatic artery may also run through it"]
+            ]
+          },
+          "warning": "**Source correction.** The poster labels the borders of Calot's triangle as *cystic duct medial, common hepatic duct lateral*. **That is the wrong way round** — the cystic duct is the **lateral (right)** border and the common hepatic duct the **medial (left)** border. The poster also gives the inferior surface of the liver as the superior border while calling it Calot's triangle; Calot's 1891 description used the **cystic artery** as the superior border, and the liver-bounded version is properly the **hepatocystic triangle**. Both terms are in daily use and the distinction is examinable. Getting the laterality wrong is not a trivia point: misidentifying the common hepatic or common bile duct as the cystic duct is the mechanism of the classical bile duct injury, and it is why the critical view of safety exists.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield", "source-corrected"],
+          "links": ["liver-anatomy", "pancreas-anatomy", "small-intestine-anatomy", "peritoneum"]
+        },
+        {
+          "id": "pancreas-anatomy",
+          "title": "Pancreas",
+          "subtitle": "head, neck, body, tail · retroperitoneal except one part",
+          "aka": ["pancreas", "head of pancreas", "uncinate process", "neck of pancreas", "body of pancreas", "tail of pancreas", "duct of Wirsung", "duct of Santorini", "minor duodenal papilla", "islets of Langerhans", "pancreas divisum", "annular pancreas", "Whipple procedure", "pancreaticoduodenectomy", "splenorenal ligament", "superior mesenteric vein", "pancreatic pseudocyst"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "A mixed gland lying across the posterior abdominal wall, mostly retroperitoneal.",
+          "facts": [
+            { "label": "Position", "value": "Lies transversely across the posterior abdominal wall at the level of **L1–L2**, behind the stomach, in the epigastrium and left hypochondrium. It extends from the **C-loop of the duodenum on the right to the hilum of the spleen on the left**. 12–15 cm long, 70–100 g." },
+            { "label": "Parts", "value": "**Head** — within the duodenal C-loop, with the **uncinate process** hooking behind the superior mesenteric vessels · **neck** — anterior to the superior mesenteric vein and portal confluence · **body** — across the aorta and left crus · **tail** — reaching the splenic hilum." },
+            { "label": "Exocrine and endocrine", "value": "**Exocrine acini** — about 98% of the mass — secrete enzymes and bicarbonate into the duct system. **Islets of Langerhans**, densest in the tail, secrete insulin (beta), glucagon (alpha), somatostatin (delta) and pancreatic polypeptide directly into the portal circulation." },
+            { "label": "Duct system", "value": "The **main duct of Wirsung** runs the length of the gland and joins the common bile duct at the ampulla of Vater, draining at the **major duodenal papilla**. The **accessory duct of Santorini** drains the upper head at the **minor papilla**, about 2 cm proximal. Their pattern varies, and the variation is clinically important." },
+            { "label": "Pancreas divisum", "value": "The commonest congenital pancreatic anomaly, in about **10%**. The dorsal and ventral buds fail to fuse, so **most of the gland drains through the small accessory duct and minor papilla**. Usually silent, occasionally a cause of recurrent pancreatitis." },
+            { "label": "Arterial supply", "value": "**Head and duodenum share a supply** — superior pancreaticoduodenal arteries from the gastroduodenal, inferior pancreaticoduodenal from the SMA, forming anterior and posterior arcades. **Body and tail** from the splenic artery — dorsal pancreatic, greater pancreatic (arteria pancreatica magna) and caudal branches. Venous drainage is entirely into the **portal system**." },
+            { "label": "Why the duodenum comes out with the head", "value": "Because the pancreaticoduodenal arcades cannot be divided without devascularising both. **The shared blood supply is the anatomical reason a Whipple is a pancreaticoduodenectomy** rather than a resection of the pancreatic head alone." },
+            { "label": "Relations that make surgery hard", "value": "The **superior mesenteric vein and artery** pass behind the neck; the **portal vein** is formed there by the union of the SMV and splenic vein. The **bile duct** grooves the posterior head. Behind the body lie the aorta, left crus, left kidney and left adrenal. The splenic vein runs along the posterior body, which is why **pancreatic disease causes splenic vein thrombosis and left-sided portal hypertension** with isolated gastric varices." },
+            { "label": "Nerve supply and pain", "value": "Coeliac and superior mesenteric plexuses; sympathetic afferents **T5–T10**. Pancreatic pain is epigastric and **bores through to the back**, and is characteristically eased by sitting forward — because that relaxes the retroperitoneal structures the inflamed gland is pressing against." }
+          ],
+          "table": {
+            "cols": ["Part", "Anterior relation", "Posterior relation", "Peritoneal status"],
+            "rows": [
+              ["**Head**", "Transverse colon, small bowel loops", "IVC, right renal vessels, bile duct, right crus", "Secondarily retroperitoneal"],
+              ["**Neck**", "Pylorus", "**Superior mesenteric vein and portal confluence**", "Retroperitoneal"],
+              ["**Body**", "Stomach, via the lesser sac", "Aorta, left crus, left adrenal, left kidney, splenic vein", "Retroperitoneal"],
+              ["**Tail**", "Gastric fundus", "Left kidney hilum", "**Intraperitoneal — in the splenorenal ligament**"]
+            ]
+          },
+          "warning": "**Source correction.** The poster states that the body *and tail* are retroperitoneal. **The tail is the exception** — it lies within the two layers of the **splenorenal (lienorenal) ligament**, which makes it intraperitoneal and mobile. This is not pedantry: the tail's position in that ligament, alongside the splenic vessels, is exactly why **the pancreatic tail is injured during splenectomy** and why a pancreatic fistula is a recognised complication of that operation. Separately, note that pancreatic enzyme leak is chemically corrosive to the surrounding retroperitoneum — a pancreatic anastomotic leak erodes vessels and is the reason post-Whipple haemorrhage is so feared.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield", "source-corrected"],
+          "links": ["spleen-anatomy", "gallbladder-anatomy", "small-intestine-anatomy", "abdominal-aorta", "insulin", "metformin", "peritoneum"]
+        },
+        {
+          "id": "spleen-anatomy",
+          "title": "Spleen",
+          "subtitle": "the 1·3·5·7·9·11 organ, and what happens without it",
+          "aka": ["spleen", "splenic", "splenic artery", "splenic vein", "gastrosplenic ligament", "splenorenal ligament", "lienorenal ligament", "white pulp", "red pulp", "accessory spleen", "splenunculus", "Kehr's sign", "splenomegaly", "splenectomy", "OPSI", "overwhelming post-splenectomy infection", "Howell-Jolly bodies", "hypersplenism"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Largest lymphoid organ. Intraperitoneal, friable, and easy to injure.",
+          "facts": [
+            { "label": "The numbers worth memorising", "value": "The **1, 3, 5, 7, 9, 11 rule**: roughly **1 × 3 × 5 inches**, about **7 ounces** (150–200 g), lying under **ribs 9 to 11**. It is the largest lymphoid organ in the body." },
+            { "label": "Position", "value": "**Left hypochondrium**, entirely intraperitoneal, lying along the long axis of the tenth rib. Its long axis follows the rib, which is why an enlarging spleen extends **towards the right iliac fossa** rather than straight down." },
+            { "label": "Surfaces", "value": "**Diaphragmatic surface** — smooth and convex, against the diaphragm and ribs 9–11. **Visceral surface** — concave, with impressions from the stomach, left kidney, colon and pancreas, and carrying the hilum." },
+            { "label": "The two ligaments and their contents", "value": "**Gastrosplenic ligament** — carries the **short gastric and left gastroepiploic vessels**. **Splenorenal (lienorenal) ligament** — carries the **splenic artery and vein, and the tail of the pancreas**. Both must be divided in splenectomy, and the second is where the pancreatic tail is at risk." },
+            { "label": "Blood supply", "value": "**Splenic artery** — the largest branch of the coeliac trunk, characteristically **tortuous**, running along the superior border of the pancreas. It divides into superior and inferior polar branches supplying end-arterial segments, which permits partial splenectomy. The **splenic vein** runs behind the pancreas and joins the SMV to form the **portal vein**." },
+            { "label": "Structure", "value": "A dense fibroelastic capsule with trabeculae carrying the vessels. **White pulp** — periarteriolar lymphoid sheaths and follicles, the immune function. **Red pulp** — cords of Billroth and sinusoids, the filtration function, where aged red cells are removed." },
+            { "label": "Functions", "value": "Filtration of aged and abnormal red cells; **removal of encapsulated organisms** by opsonisation and phagocytosis; antibody production, particularly IgM; a reservoir of platelets — about a third of the platelet mass — and haematopoiesis in fetal life and in some marrow disorders." },
+            { "label": "When it becomes palpable", "value": "A normal spleen is **never palpable**. It must roughly **double or triple in size** before it clears the costal margin, so a just-palpable spleen already represents substantial splenomegaly. It is distinguished from a kidney by a notched medial border, dullness to percussion, movement with respiration, and the inability to get above it." },
+            { "label": "Kehr's sign", "value": "Blood irritating the left hemidiaphragm refers to the **left shoulder tip** via the phrenic nerve (C3–C5). In blunt trauma, left shoulder pain with abdominal tenderness is splenic injury until proven otherwise." }
+          ],
+          "table": {
+            "cols": ["Problem", "Mechanism", "What follows"],
+            "rows": [
+              ["**Splenic rupture**", "Blunt trauma, often with left lower rib fractures; a spleen enlarged by glandular fever or malaria ruptures with trivial force", "Haemoperitoneum; may be delayed by days if initially contained subcapsular"],
+              ["Hypersplenism", "Excessive sequestration and destruction", "Pancytopenia with a hypercellular marrow"],
+              ["**Accessory spleen**", "Present in 10–30%, usually at the hilum or in the gastrosplenic ligament", "**Cause of relapse after splenectomy for ITP** if left behind"],
+              ["**OPSI**", "Loss of opsonisation of encapsulated bacteria", "**Fulminant sepsis with pneumococcus, meningococcus and Haemophilus influenzae b**; lifelong risk, highest in the first two years"],
+              ["Post-splenectomy blood film", "Loss of pitting function", "Howell–Jolly bodies, target cells, thrombocytosis"]
+            ]
+          },
+          "warning": "Splenectomy is a lifelong immunological event, not a single operation. **Vaccinate against pneumococcus, meningococcus and Haemophilus influenzae b — at least two weeks before elective surgery, or on recovery if emergency** — give annual influenza vaccination, and counsel the patient about antibiotic prophylaxis, a medical alert card, and the need to seek care urgently with any fever. Post-splenectomy thrombocytosis can be extreme and carries a thrombotic risk. Splenic preservation, splenic artery embolisation and partial splenectomy should all be considered before removing a salvageable spleen in trauma.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield"],
+          "links": ["pancreas-anatomy", "stomach-anatomy", "liver-anatomy", "peritoneum", "abdominal-regions"]
+        }
+      ]
+    },
+    {
+      "title": "Midgut and hindgut",
+      "entries": [
+        {
+          "id": "small-intestine-anatomy",
+          "title": "Small intestine",
+          "subtitle": "duodenum, jejunum, ileum · six metres of absorptive surface",
+          "aka": ["small intestine", "small bowel", "duodenum", "duodenal cap", "jejunum", "ileum", "ligament of Treitz", "duodenojejunal flexure", "plicae circulares", "valvulae conniventes", "Peyer's patches", "crypts of Lieberkuhn", "Brunner's glands", "vasa recta", "mesentery", "Meckel's diverticulum", "SMA syndrome", "superior mesenteric artery", "ileocaecal valve"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Where absorption happens. Jejunum and ileum differ in ways you can see.",
+          "facts": [
+            { "label": "Overall", "value": "About **6–7 metres** from pylorus to ileocaecal junction in life, longer at post-mortem when muscle tone is lost. The duodenum is roughly 25–30 cm; of the remainder, the **jejunum is the proximal two fifths and the ileum the distal three fifths**." },
+            { "label": "The duodenum is retroperitoneal — except the first bit", "value": "**Only the first 2–3 cm, the duodenal cap, is intraperitoneal.** The rest is secondarily retroperitoneal. This is why a perforated anterior duodenal cap ulcer produces free intraperitoneal gas, while a perforation further along tracks into the retroperitoneum and presents insidiously." },
+            { "label": "The four parts of the duodenum", "value": "**Superior (L1)** — the cap; **descending (L1–L3)** — receives the ampulla of Vater at the major papilla; **horizontal (L3)** — **crossed anteriorly by the superior mesenteric vessels**; **ascending (L2)** — ends at the duodenojejunal flexure." },
+            { "label": "Ligament of Treitz", "value": "The suspensory muscle of the duodenum, running from the right crus to the duodenojejunal flexure. **It is the anatomical dividing line between upper and lower gastrointestinal bleeding** — bleeding proximal to it presents as haematemesis or melaena, distal to it as haematochezia." },
+            { "label": "Superior mesenteric artery syndrome", "value": "The third part of the duodenum is compressed between the **SMA anteriorly and the aorta posteriorly**. When the retroperitoneal fat pad that holds the angle open is lost — rapid weight loss, prolonged bed rest, a body cast — the angle narrows and the duodenum obstructs. Presents with postprandial vomiting relieved by lying prone or on the left side." },
+            { "label": "Blood supply", "value": "The **duodenum straddles the foregut–midgut boundary at the ampulla**: proximal to it, coeliac trunk via the superior pancreaticoduodenal artery; distal to it, SMA via the inferior pancreaticoduodenal. The jejunum and ileum are supplied entirely by **jejunal and ileal branches of the SMA**, and drained by the **superior mesenteric vein into the portal vein**." },
+            { "label": "The mesentery", "value": "A fan of peritoneum whose **root is only about 15 cm long**, running obliquely from the duodenojejunal flexure at L2 on the left down to the right sacroiliac joint. A short root suspending a long bowel is precisely the arrangement that permits **volvulus** and internal herniation." },
+            { "label": "Nerve supply", "value": "Parasympathetic from the **vagus**, sympathetic from **T9–T11** via the lesser splanchnic nerve and superior mesenteric plexus. Sympathetic activity inhibits motility and secretion and constricts the vessels; visceral pain refers to the **periumbilical region**." },
+            { "label": "Meckel's diverticulum — the rule of twos", "value": "A persistent vitellointestinal duct remnant. **2% of the population · 2 feet (about 60 cm) proximal to the ileocaecal valve · 2 inches long · 2 types of ectopic mucosa (gastric and pancreatic) · usually symptomatic before age 2 · about 2:1 male.** It is a **true diverticulum**, containing all layers, on the **antimesenteric** border. Ectopic gastric mucosa causes painless rectal bleeding; it may also cause obstruction, intussusception or diverticulitis mimicking appendicitis." }
+          ],
+          "table": {
+            "cols": ["Feature", "Jejunum", "Ileum", "How you use it"],
+            "rows": [
+              ["Position", "Proximal two fifths, upper left abdomen", "Distal three fifths, lower right abdomen", "Orientates you at laparotomy"],
+              ["Diameter and wall", "**Wider, thicker wall**", "Narrower, thinner wall", "Palpable difference between the fingers"],
+              ["Plicae circulares", "**Tall, thick, closely set**", "Sparse, absent distally", "Gives the 'stack of coins' appearance on erect film"],
+              ["Vasa recta", "**Long, straight**", "Short", "The clearest intraoperative discriminator"],
+              ["Arcades", "One or two, with large windows", "**Many, tightly packed**", "Seen against the light in the mesentery"],
+              ["Mesenteric fat", "Less — vessels visible, mesentery translucent", "**More — fat creeps towards the antimesenteric border**", "Fat wrapping is a sign of Crohn's disease"],
+              ["Lymphoid tissue", "Few follicles", "**Peyer's patches**", "Site of typhoid ulceration and lymphoma"],
+              ["Colour", "Deeper red — richer blood supply", "Paler", "Judged at operation"]
+            ]
+          },
+          "warning": "The terminal ileum is not interchangeable with the rest of the small bowel. It is the **only site of vitamin B12 and bile salt absorption**, so terminal ileal resection or Crohn's disease there produces **B12 deficiency and bile salt malabsorption** with diarrhoea and gallstones — consequences that outlast the operation by decades. It is also the narrowest segment with the most lymphoid tissue, which is why it is the commonest site of obstruction by a gallstone or a swallowed foreign body, and the commonest site of Crohn's involvement.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield"],
+          "links": ["large-intestine-anatomy", "stomach-anatomy", "pancreas-anatomy", "gallbladder-anatomy", "absorption-factors", "bioavailability", "peritoneum"]
+        },
+        {
+          "id": "large-intestine-anatomy",
+          "title": "Large intestine",
+          "subtitle": "caecum to anal canal · taeniae, watersheds and the pectinate line",
+          "aka": ["large intestine", "colon", "caecum", "appendix", "ascending colon", "hepatic flexure", "transverse colon", "splenic flexure", "descending colon", "sigmoid colon", "rectum", "anal canal", "taeniae coli", "taenia mesocolica", "taenia omentalis", "taenia libera", "haustra", "appendices epiploicae", "marginal artery of Drummond", "Griffiths point", "Sudeck's point", "watershed", "pectinate line", "dentate line", "inferior mesenteric artery", "McBurney's point", "ischaemic colitis"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Absorbs water, stores faeces, and has two vulnerable arterial watersheds.",
+          "facts": [
+            { "label": "The three features that identify colon", "value": "**Taeniae coli** — three longitudinal bands of the outer muscle layer, shorter than the bowel, which gather it into **haustra**. **Appendices epiploicae** — fatty tags of peritoneum. All three are **absent in the rectum**, which is how you know where the sigmoid ends." },
+            { "label": "The three taeniae, correctly named", "value": "**Taenia mesocolica** — at the mesenteric attachment. **Taenia omentalis** — where the greater omentum attaches. **Taenia libera** — free, anterior on the ascending and descending colon. *Taeniae coli* is the collective name for all three, not a name for one of them." },
+            { "label": "Why the taeniae matter in theatre", "value": "**All three converge at the base of the appendix.** Following a taenia distally from the caecum is the reliable way to find an appendix that is retrocaecal, subhepatic or otherwise not where it should be." },
+            { "label": "Peritoneal status", "value": "**Intraperitoneal on a mesentery** — transverse colon (transverse mesocolon), sigmoid colon (sigmoid mesocolon), caecum and appendix. **Secondarily retroperitoneal** — ascending and descending colon. The two mobile, mesentery-bearing segments are the two that **volvulate**." },
+            { "label": "Appendix", "value": "Arises from the **posteromedial wall of the caecum**, 6–9 cm long, with its own short mesoappendix carrying the appendicular artery — **an end artery**, which is why appendicitis progresses to gangrene rather than resolving. **Retrocaecal is the commonest position (about 65%), then pelvic (about 30%)**. Surface marking is McBurney's point." },
+            { "label": "Blood supply — the midgut/hindgut split", "value": "**Superior mesenteric artery** supplies as far as the **junction of the proximal two thirds and distal third of the transverse colon** — ileocolic, right colic and middle colic branches. **Inferior mesenteric artery** supplies from there to the upper rectum — left colic, sigmoid and superior rectal branches. The lower rectum and anal canal take middle and inferior rectal arteries from the internal iliac and internal pudendal." },
+            { "label": "The two watersheds", "value": "**Griffiths' point at the splenic flexure**, between the middle colic and left colic territories, and **Sudeck's point at the rectosigmoid junction**, between the last sigmoid branch and the superior rectal artery. Both are marginal-artery territory with poor collateral flow, and **both are where ischaemic colitis appears first** in low-flow states." },
+            { "label": "The marginal artery of Drummond", "value": "A continuous anastomotic channel running along the mesenteric border from the ileocolic to the sigmoid arteries. When it is complete, the colon survives ligation of a major trunk — the basis of colonic mobilisation for anastomosis. **It is deficient at Griffiths' point in about 5–10% of people.**" },
+            { "label": "Nerve supply", "value": "Parasympathetic from the **vagus as far as the left colic flexure**, and from the **pelvic splanchnic nerves (S2–S4)** distal to it. This division follows the midgut–hindgut boundary exactly, and is why hindgut visceral pain is felt suprapubically." },
+            { "label": "The pectinate (dentate) line", "value": "The single most useful line in the anal canal, marking the junction of endoderm and ectoderm. **Above:** columnar epithelium, visceral innervation (**insensate**), superior rectal vein to the **portal** system, drainage to internal iliac nodes — **internal haemorrhoids, painless**. **Below:** squamous epithelium, inferior rectal nerve (**exquisitely sensate**), inferior rectal vein to the **systemic** circulation, drainage to **superficial inguinal nodes** — external haemorrhoids and fissures, painful." }
+          ],
+          "table": {
+            "cols": ["Segment", "Artery", "Peritoneal status", "Characteristic problem"],
+            "rows": [
+              ["Caecum and appendix", "Ileocolic (SMA)", "Intraperitoneal", "Appendicitis; caecal volvulus; the site that perforates first in distal obstruction"],
+              ["Ascending colon", "Right colic (SMA)", "Secondarily retroperitoneal", "Right-sided cancers present with anaemia, not obstruction — the lumen is wide and the stool liquid"],
+              ["Transverse colon", "Middle colic (SMA), then IMA distally", "Intraperitoneal, on transverse mesocolon", "Mobile and long; the segment used for a defunctioning stoma"],
+              ["**Splenic flexure**", "**Watershed — Griffiths' point**", "Secondarily retroperitoneal, tethered by the phrenicocolic ligament", "**Ischaemic colitis; the hardest flexure to mobilise**"],
+              ["Descending colon", "Left colic (IMA)", "Secondarily retroperitoneal", "Left-sided cancers obstruct — narrow lumen, solid stool"],
+              ["Sigmoid colon", "Sigmoid arteries (IMA)", "Intraperitoneal, on sigmoid mesocolon", "**Diverticular disease and sigmoid volvulus** — commonest sites of both"],
+              ["Rectum", "Superior, middle and inferior rectal", "Upper third partly peritonealised; lower two thirds retroperitoneal", "No taeniae, no haustra, no appendices epiploicae"]
+            ]
+          },
+          "warning": "**Source correction.** The poster names the three taeniae as *taenia coli, taenia omentalis and taenia libera*. The correct three are **taenia mesocolica, taenia omentalis and taenia libera** — **taeniae coli** is the collective term for all three, not the name of one. Two clinical points follow from the anatomy above. First, in large bowel obstruction with a competent ileocaecal valve, the closed loop that results **perforates at the caecum**, not at the site of obstruction, because the caecum has the widest diameter and by Laplace's law the highest wall tension. Second, ischaemic colitis in a hypotensive or post-aortic-surgery patient should be assumed to be at the **splenic flexure or rectosigmoid** until the endoscope says otherwise.",
+          "tags": ["disc:anatomy", "sys:gastrointestinal", "high-yield", "source-corrected"],
+          "links": ["small-intestine-anatomy", "abdominal-regions", "peritoneum", "abdominal-aorta", "laxatives", "antidiarrhoeals"]
+        }
+      ]
+    },
+    {
+      "title": "Retroperitoneal organs",
+      "entries": [
+        {
+          "id": "kidney-anatomy",
+          "title": "Kidneys and ureters",
+          "subtitle": "retroperitoneal · hilar order · the three ureteric narrowings",
+          "aka": ["kidney", "kidneys", "renal hilum", "renal pelvis", "renal artery", "renal vein", "Gerota's fascia", "perinephric fat", "renal capsule", "renal pyramids", "major calyx", "minor calyx", "ureter", "pelviureteric junction", "vesicoureteric junction", "nutcracker syndrome", "left varicocele", "horseshoe kidney", "renal colic", "nephron"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Retroperitoneal, T12 to L3, right lower than left because of the liver.",
+          "facts": [
+            { "label": "Position", "value": "**Retroperitoneal**, on the posterior abdominal wall, spanning **T12 to L3**. The **right kidney sits about one vertebral body lower** than the left because the liver occupies the space above it. Both move 2–3 cm with respiration." },
+            { "label": "The order of structures at the hilum", "value": "From **front to back: Vein, Artery, Pelvis** — **VAP**. The renal vein is most anterior, the artery in the middle, the renal pelvis and ureter most posterior. Getting this order right is what allows the pedicle to be controlled safely." },
+            { "label": "Coverings, from the kidney outwards", "value": "**Fibrous capsule** → **perinephric (perirenal) fat** → **renal fascia of Gerota** → **pararenal fat**. Gerota's fascia is the plane that contains a perinephric collection and the plane followed in radical nephrectomy; it is open inferiorly, which is why a perinephric abscess can track down towards the pelvis." },
+            { "label": "Internal structure", "value": "**Cortex** — outer, granular, containing glomeruli, and dipping between the pyramids as the columns of Bertin. **Medulla** — 8–18 **pyramids**, each with its apex forming a papilla that projects into a **minor calyx**. Minor calyces (8–18) unite into **major calyces (2–3)**, which form the **renal pelvis**, which narrows into the ureter." },
+            { "label": "Blood supply", "value": "**Renal arteries arise from the aorta at L1–L2**, below the SMA. The **right renal artery is longer** and passes behind the IVC. Segmental branches are **end arteries** — occlusion causes segmental infarction with no collateral rescue. About 25–30% of people have **accessory renal arteries**, most often to the lower pole, and these are commonly mistaken for the gonadal vessels." },
+            { "label": "The left renal vein — three reasons it matters", "value": "It is **longer than the right**, and crosses **anterior to the aorta and posterior to the SMA**. First, the extra length is why **the left kidney is preferred for live donor nephrectomy**. Second, compression in the aortomesenteric angle produces **nutcracker syndrome** — haematuria and left flank pain. Third, it receives the **left gonadal and left suprarenal veins**, which is why a **new left varicocele can be the presenting sign of a left renal tumour** and why left varicoceles are far commoner than right." },
+            { "label": "Relations", "value": "**Right kidney** — anteriorly the liver, second part of duodenum and right colic flexure; posteriorly the diaphragm, **12th rib**, psoas major and quadratus lumborum. **Left kidney** — anteriorly the stomach, spleen, pancreas and left colic flexure; posteriorly the diaphragm, **11th and 12th ribs**, psoas and quadratus lumborum." },
+            { "label": "The three ureteric narrowings", "value": "Where stones lodge, in order: **the pelviureteric junction**; **where the ureter crosses the pelvic brim over the bifurcation of the common iliac artery**; and **the vesicoureteric junction**, the narrowest of the three. Pain refers from loin to groin as the stone descends — T11 to L2 dermatomes." },
+            { "label": "The ureter's surgical relations", "value": "The ureter runs **on psoas major**, crossed anteriorly by the gonadal vessels — 'water under the bridge' applies in the pelvis, where the ureter passes **beneath the uterine artery** in the female and the vas deferens in the male. It is at risk in hysterectomy, colorectal resection and vascular surgery. On the posterior abdominal wall it adheres to the peritoneum and lifts with it — which is how you find it." },
+            { "label": "Functions", "value": "Excretion of nitrogenous waste; regulation of water, electrolytes and acid–base balance; **blood pressure control via renin and the RAAS**; **erythropoietin** production; and the final **1-alpha hydroxylation of vitamin D**. The last two explain the anaemia and the bone disease of chronic kidney disease." }
+          ],
+          "table": {
+            "cols": ["Structure at the hilum", "Position front to back", "Note"],
+            "rows": [
+              ["**Renal vein**", "**Anterior**", "Left is longer and crosses in front of the aorta"],
+              ["**Renal artery**", "**Middle**", "Right is longer and passes behind the IVC"],
+              ["**Renal pelvis / ureter**", "**Posterior**", "Continues into the ureter on psoas major"]
+            ]
+          },
+          "warning": "**Source correction.** The poster gives the hilar order as *artery anterior, vein middle, pelvis posterior*. **That is wrong.** The correct front-to-back order is **Vein, Artery, Pelvis (VAP)** — the renal vein is the most anterior structure. This is not a viva detail: the vein is the first structure encountered from the front and the first at risk, and mistaking the order is how a renal pedicle injury happens. Two further points. The kidneys receive about **20–25% of cardiac output**, so they are exquisitely sensitive to hypotension and to nephrotoxins. And **all creatinine-based estimates of renal function are unreliable in the acutely unwell** — creatinine lags behind a falling GFR by 24–48 hours, so a normal creatinine does not exclude acute kidney injury.",
+          "tags": ["disc:anatomy", "sys:renal", "high-yield", "source-corrected"],
+          "links": ["adrenal-anatomy", "abdominal-aorta", "inferior-vena-cava", "creatinine-clearance", "drug-excretion", "urinary-ph-trapping", "peritoneum"]
+        },
+        {
+          "id": "adrenal-anatomy",
+          "title": "Adrenal glands",
+          "subtitle": "cortex and medulla · two organs in one capsule",
+          "aka": ["adrenal gland", "suprarenal gland", "adrenal cortex", "adrenal medulla", "zona glomerulosa", "zona fasciculata", "zona reticularis", "chromaffin cells", "aldosterone", "cortisol", "superior suprarenal artery", "middle suprarenal artery", "inferior suprarenal artery", "right suprarenal vein", "phaeochromocytoma", "Conn's syndrome", "Addison's disease", "Cushing's syndrome", "adrenalectomy"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Two embryologically distinct glands sharing one capsule, above each kidney.",
+          "facts": [
+            { "label": "Position and shape", "value": "**Retroperitoneal**, on the superomedial aspect of the upper pole of each kidney, within the perinephric fat inside Gerota's fascia but separated from the kidney by a fibrous septum. **Right — pyramidal. Left — crescentic (semilunar).** About 4–6 g each." },
+            { "label": "Two glands, two embryological origins", "value": "**Cortex — mesodermal**, from coelomic epithelium. **Medulla — neural crest (ectodermal)**, from cells that migrate in with the sympathetic system. This is why the medulla behaves as a modified sympathetic ganglion, and why medullary tumours are neural tumours." },
+            { "label": "The three cortical zones", "value": "**GFR — Salt, Sugar, Sex.** **Zona glomerulosa** (outer) → **mineralocorticoids, aldosterone**, under RAAS control. **Zona fasciculata** (middle, thickest) → **glucocorticoids, cortisol**, under ACTH control. **Zona reticularis** (inner) → **adrenal androgens**, DHEA and androstenedione." },
+            { "label": "The medulla", "value": "**Chromaffin cells** secreting **adrenaline (about 80%) and noradrenaline (about 20%)** directly into the circulation. Uniquely, the **preganglionic sympathetic fibres synapse directly on the chromaffin cells** — there is no postganglionic neurone, so the medulla is effectively a sympathetic ganglion whose axons have been replaced by the bloodstream." },
+            { "label": "Arterial supply — three sources", "value": "**Superior suprarenal arteries** from the **inferior phrenic artery**; **middle suprarenal artery** direct from the **aorta**; **inferior suprarenal artery** from the **renal artery**. A generous, multiply redundant supply for a very small gland." },
+            { "label": "Venous drainage — a dangerous asymmetry", "value": "**One vein each.** The **left suprarenal vein is long and drains into the left renal vein**. The **right suprarenal vein is very short and drains directly into the IVC**, often posterolaterally. **This is the single most dangerous relation in adrenal surgery** — the right vein can be avulsed off the IVC, producing sudden, difficult-to-control caval bleeding." },
+            { "label": "Relations", "value": "**Right adrenal** — anteriorly the **IVC** and the bare area of the liver; posteriorly the diaphragm; medially the right crus. **Left adrenal** — anteriorly the stomach across the lesser sac, and the pancreas and splenic vessels; posteriorly the diaphragm; medially the aorta." },
+            { "label": "Cortisol's actions worth remembering", "value": "Gluconeogenesis and insulin antagonism; protein catabolism; lipolysis with central fat redistribution; anti-inflammatory and immunosuppressive effects; potentiation of catecholamine action on vessels — the **permissive effect**, which is why hypotension in adrenal insufficiency is refractory to catecholamines until steroid is given." }
+          ],
+          "table": {
+            "cols": ["Disorder", "Layer or cell", "Hormone", "Clinical picture"],
+            "rows": [
+              ["**Conn's syndrome**", "Zona glomerulosa", "Excess aldosterone", "Hypertension with **hypokalaemia and metabolic alkalosis**; a treatable secondary hypertension"],
+              ["**Cushing's syndrome**", "Zona fasciculata", "Excess cortisol", "Central obesity, moon face, striae, proximal myopathy, hyperglycaemia, osteoporosis, poor wound healing"],
+              ["Adrenogenital syndromes", "Zona reticularis", "Excess androgens", "Virilisation; congenital adrenal hyperplasia in the neonate"],
+              ["**Addison's disease**", "Whole cortex", "Deficiency of all three", "Fatigue, weight loss, **hyperpigmentation**, hyponatraemia, hyperkalaemia, **adrenal crisis** with shock"],
+              ["**Phaeochromocytoma**", "Medulla", "Excess catecholamines", "Episodic **headache, sweating and palpitations** with paroxysmal or sustained hypertension"]
+            ]
+          },
+          "warning": "Two perioperative traps. First, in **phaeochromocytoma the alpha blockade must come before the beta blockade** — giving a beta-blocker first removes beta-2 mediated vasodilatation and leaves alpha-mediated vasoconstriction unopposed, precipitating a hypertensive crisis. Second, a patient on **long-term exogenous steroid has a suppressed HPA axis** and cannot mount a stress response; abrupt withdrawal or unrecognised adrenal insufficiency around surgery or acute illness produces hypotension that **will not respond to fluid or vasopressors until hydrocortisone is given**. Consider adrenal insufficiency in any refractory shock without an obvious cause.",
+          "tags": ["disc:anatomy", "sys:endocrine", "high-yield"],
+          "links": ["kidney-anatomy", "adrenaline", "noradrenaline", "adrenergic-receptors", "hypertensive-emergency", "inferior-vena-cava", "abdominal-aorta"]
+        }
+      ]
+    },
+    {
+      "title": "Great vessels of the abdomen",
+      "entries": [
+        {
+          "id": "abdominal-aorta",
+          "title": "Abdominal aorta",
+          "subtitle": "T12 to L4 · three unpaired, three paired, and the parietal branches",
+          "aka": ["abdominal aorta", "aortic hiatus", "coeliac trunk", "celiac trunk", "superior mesenteric artery", "inferior mesenteric artery", "renal arteries", "gonadal arteries", "middle suprarenal artery", "lumbar arteries", "median sacral artery", "inferior phrenic artery", "aortic bifurcation", "abdominal aortic aneurysm", "AAA", "mesenteric ischaemia"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Enters at T12, ends at L4. Branch levels are worth knowing exactly.",
+          "facts": [
+            { "label": "Course", "value": "Continues from the thoracic aorta through the **aortic hiatus of the diaphragm at T12**, descends on the anterior surface of the vertebral bodies slightly **left of the midline**, and ends at **L4** by dividing into the right and left common iliac arteries. About 13 cm long. **Retroperitoneal throughout**, with the IVC on its right." },
+            { "label": "The aortic hiatus is not in the muscle", "value": "The aorta passes **behind the diaphragm**, between the crura, not through a muscular opening. It is therefore **not compressed during respiration** — unlike the IVC, which passes through the central tendon at T8 and is held open by it." },
+            { "label": "The branch levels", "value": "**Coeliac trunk T12 · superior mesenteric artery L1 · renal arteries L1–L2 · gonadal arteries L2 · inferior mesenteric artery L3 · bifurcation L4.** These levels are the framework for reading a CT angiogram and for planning any aortic intervention." },
+            { "label": "Three unpaired visceral branches — the gut", "value": "**Coeliac trunk (T12) — foregut**: left gastric, splenic and common hepatic arteries. **Superior mesenteric (L1) — midgut**: to the distal duodenum, jejunum, ileum, caecum, ascending colon and proximal two thirds of the transverse colon. **Inferior mesenteric (L3) — hindgut**: distal transverse colon to the upper rectum." },
+            { "label": "Three paired visceral branches", "value": "**Middle suprarenal (L1)**, **renal (L1–L2)** and **gonadal — testicular or ovarian (L2)**. The gonadal arteries arise high because the gonads develop high on the posterior abdominal wall and descend, dragging their supply with them." },
+            { "label": "Parietal branches", "value": "**Inferior phrenic arteries — paired**, the first branches, arising just below the hiatus and giving the superior suprarenal arteries. **Lumbar arteries — four pairs**, segmental, to the body wall and spinal cord. **Median sacral artery — unpaired**, a small midline vessel arising just above the bifurcation, the vestigial continuation of the aorta." },
+            { "label": "Relations", "value": "**Anteriorly** — coeliac plexus, body of pancreas, splenic vein, left renal vein, third part of duodenum, and the root of the mesentery. **Posteriorly** — bodies of L1 to L4 and the anterior longitudinal ligament. **To the right** — IVC, cisterna chyli, azygos vein and right crus. **To the left** — left sympathetic trunk and left crus." },
+            { "label": "Why aneurysms are infrarenal", "value": "Over 90% of abdominal aortic aneurysms are **infrarenal**. The infrarenal aorta has fewer elastin lamellae, a relatively avascular media, and is exposed to reflected pressure waves from the bifurcation. Anatomically, an infrarenal neck is also what makes endovascular repair feasible." },
+            { "label": "The bifurcation as a landmark", "value": "**L4 — level with the highest points of the iliac crests**, the same plane used for a lumbar puncture. It is the surface landmark for the bifurcation, and the level at which the ureter crosses the pelvic brim over the common iliac artery." }
+          ],
+          "table": {
+            "cols": ["Branch", "Level", "Paired?", "Territory"],
+            "rows": [
+              ["Inferior phrenic", "Just below T12", "**Paired** (parietal)", "Diaphragm; gives superior suprarenal arteries"],
+              ["**Coeliac trunk**", "**T12**", "Unpaired (visceral)", "**Foregut** — stomach, liver, gallbladder, spleen, upper duodenum, pancreas"],
+              ["Middle suprarenal", "L1", "**Paired** (visceral)", "Adrenal gland"],
+              ["**Superior mesenteric**", "**L1**", "Unpaired (visceral)", "**Midgut** — distal duodenum to proximal two thirds of transverse colon"],
+              ["**Renal**", "**L1–L2**", "**Paired** (visceral)", "Kidney; right passes behind the IVC"],
+              ["Gonadal", "L2", "**Paired** (visceral)", "Testis or ovary; crosses the ureter anteriorly"],
+              ["Lumbar", "L1–L4", "**Paired** (parietal), four pairs", "Body wall and spinal cord"],
+              ["**Inferior mesenteric**", "**L3**", "Unpaired (visceral)", "**Hindgut** — distal transverse colon to upper rectum"],
+              ["**Median sacral**", "Just above L4", "**Unpaired** (parietal)", "Sacrum and coccyx; vestigial continuation of the aorta"]
+            ]
+          },
+          "warning": "**Source correction.** The poster lists the **median sacral artery among the paired parietal branches** and counts only two pairs of paired visceral branches. Both are wrong. The **median sacral artery is unpaired** — it is a single midline vessel. And there are **three** paired visceral branches: **middle suprarenal, renal and gonadal** — the poster files the middle suprarenal under parietal. Clinically: a ruptured abdominal aortic aneurysm classically presents with **abdominal or back pain, hypotension and a pulsatile expansile mass**, but the full triad is present in only about half. **Any patient over 50 with unexplained back or flank pain and hypotension has a ruptured aneurysm until imaging or ultrasound says otherwise** — and a retroperitoneal rupture can tamponade for hours before becoming catastrophic.",
+          "tags": ["disc:anatomy", "sys:cardiovascular", "high-yield", "source-corrected"],
+          "links": ["inferior-vena-cava", "kidney-anatomy", "adrenal-anatomy", "large-intestine-anatomy", "pancreas-anatomy", "hypertension", "peritoneum"]
+        },
+        {
+          "id": "inferior-vena-cava",
+          "title": "Inferior vena cava",
+          "subtitle": "L5 to the right atrium · valveless, and to the right of everything",
+          "aka": ["inferior vena cava", "IVC", "caval opening", "common iliac veins", "hepatic veins", "renal veins", "lumbar veins", "right gonadal vein", "right suprarenal vein", "IVC filter", "retrohepatic IVC", "Budd-Chiari syndrome", "caval obstruction", "azygos"],
+          "status": { "label": "ANATOMY", "tone": "teal" },
+          "summary": "Largest vein in the body. No valves, and dangerous to injure.",
+          "facts": [
+            { "label": "Formation and course", "value": "Formed at **L5** by the union of the **right and left common iliac veins**, just to the right of the midline. Ascends on the right of the vertebral column and the right of the aorta, grooves the bare area of the liver, passes through the **caval opening in the central tendon of the diaphragm at T8**, and enters the right atrium after a very short intrapericardial course." },
+            { "label": "It has no valves", "value": "The IVC and its main tributaries are **valveless**. Right heart pressure is therefore transmitted straight back into the venous system — which is why the **JVP reflects right atrial pressure**, why tricuspid regurgitation produces a pulsatile liver, and why IVC diameter and its respiratory collapse are used to estimate filling status on ultrasound." },
+            { "label": "The T8 opening is different from the aortic hiatus", "value": "The caval opening lies **within the central tendon**, so its margins are fibrous. On inspiration the descending diaphragm **stretches the opening and holds it open**, augmenting venous return. Contrast this with the aorta, which passes behind the diaphragm at T12 and is unaffected." },
+            { "label": "Tributaries", "value": "**Common iliac veins** (formation) · **lumbar veins, four pairs** · **right gonadal vein** · **renal veins** · **right suprarenal vein** · **inferior phrenic veins** · **hepatic veins**, the last tributaries before the diaphragm." },
+            { "label": "The left-sided asymmetry", "value": "**The left gonadal and left suprarenal veins do not drain into the IVC** — they drain into the **left renal vein**, which then crosses the aorta to reach the cava. The extra length and the crossing point are the anatomical basis of nutcracker syndrome and of the left-sided predominance of varicocele." },
+            { "label": "Relations", "value": "**Anteriorly** — right lobe of liver, epiploic foramen and portal triad, **first and third parts of the duodenum**, head of pancreas, right gonadal artery, root of the mesentery. **Posteriorly** — bodies of L3–L5, right psoas major, right crus, right renal and right suprarenal arteries, and the right sympathetic trunk." },
+            { "label": "It receives no portal blood", "value": "Blood from the gut reaches the IVC **only after passing through the liver** — portal vein, sinusoids, hepatic veins, IVC. This is the entire basis of first-pass metabolism, and the reason a drug given rectally low in the anal canal partly bypasses the liver by draining to the systemic circulation instead." },
+            { "label": "Congenital variants", "value": "**Left-sided IVC** (about 0.5%), draining into the left renal vein; **duplicated IVC** (about 0.3%); and **azygos continuation** with an absent hepatic segment. All matter before retroperitoneal surgery or IVC filter placement, and all are easily missed if the CT is not looked at deliberately." }
+          ],
+          "table": {
+            "cols": ["", "Inferior vena cava", "Abdominal aorta"],
+            "rows": [
+              ["Diaphragm level", "**T8 — through the central tendon**", "**T12 — behind the diaphragm, between the crura**"],
+              ["Effect of inspiration", "Opening stretched — venous return augmented", "Unaffected"],
+              ["Position", "Right of the midline", "Left of the midline"],
+              ["Begins / ends", "Formed at L5, ends at the right atrium", "Enters at T12, bifurcates at L4"],
+              ["Valves", "**None**", "Not applicable"],
+              ["Wall", "Thin — injury bleeds torrentially and is hard to repair", "Thick — clamps and holds sutures"]
+            ]
+          },
+          "warning": "IVC injury is one of the highest-mortality injuries in trauma surgery, and the **retrohepatic segment is the worst of it** — it cannot be reached without mobilising the liver, and it is the bleeding that **continues despite a Pringle manoeuvre**. Two further points. Chronic IVC obstruction — by tumour, thrombus or pregnancy — produces bilateral leg oedema with **dilated collateral veins on the abdominal wall in which flow runs upwards**, which distinguishes it from portal hypertension, where flow radiates away from the umbilicus. And in late pregnancy, supine positioning allows the gravid uterus to compress the IVC and cut venous return — **aortocaval compression** — so a pregnant patient should be tilted to the left, including during resuscitation.",
+          "tags": ["disc:anatomy", "sys:cardiovascular", "high-yield"],
+          "links": ["abdominal-aorta", "liver-anatomy", "kidney-anatomy", "adrenal-anatomy", "first-pass-metabolism", "peritoneum"]
+        }
+      ]
+    }
+  ]
+}

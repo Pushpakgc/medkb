@@ -196,9 +196,15 @@ in `img/`.
 
 The source is written for Indian and US practice, at Indian postgraduate entrance
 level. It is reliable on mechanism and classification and unreliable on current
-management. **Eleven substantive errors** have been found so far; each correction
+management. **Nineteen substantive errors** have been found so far; each correction
 carries the `source-corrected` tag and states the discrepancy in its `warning`
-panel, so nothing is silently overridden. Search `source-corrected` to review them.
+panel, so nothing is silently overridden. Search `source-corrected` to review them,
+or run `./tools/brief.sh` for the live count — the table below is maintained by hand
+and has drifted before.
+
+Batch 5 (`dr.aish_studies`, abdominal anatomy) was a better source than batch 1–2:
+sound on structure and relations, but with five hard anatomical errors, all of the
+kind that matter in an operation rather than in a viva.
 
 | Batch | Entry | Problem with the source |
 |---|---|---|
@@ -213,6 +219,12 @@ panel, so nothing is silently overridden. Search `source-corrected` to review th
 | 2 | `laxatives` | liquid paraffin for the elderly; oral sodium phosphate prep |
 | 2 | `antitussives` | pholcodine listed; TGA-cancelled 2023, NMBA anaphylaxis risk |
 | 2 | `vomiting-physiology` | retching defined as respiratory muscles only |
+| 5 | `gallbladder-anatomy` | Calot's triangle borders inverted — cystic duct is **lateral**, common hepatic duct **medial**; also conflates Calot's triangle with the hepatocystic triangle |
+| 5 | `pancreas-anatomy` | tail called retroperitoneal — it is **intraperitoneal**, in the splenorenal ligament |
+| 5 | `kidney-anatomy` | hilar order given as artery–vein–pelvis; correct front to back is **vein, artery, pelvis** |
+| 5 | `large-intestine-anatomy` | three taeniae named "taenia coli, omentalis, libera" — correct is **mesocolica, omentalis, libera** |
+| 5 | `abdominal-aorta` | median sacral artery listed as paired (it is **unpaired**); middle suprarenal filed under parietal rather than as the third **paired visceral** branch |
+| 5 | `stomach-anatomy` | lesser curvature given as commonest peptic ulcer site — true of gastric ulcers only; **duodenal ulcers are commoner overall** |
 
 The MCQ/PYQ posters are deliberately skipped — they drill Indian entrance-exam
 recall and add nothing for GSSE or FRACS.

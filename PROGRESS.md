@@ -1,9 +1,10 @@
 # Progress log — what is done, what is next
 
-Read this first in a new session, alongside `CONTENT.md` (the standard) and
-`MEDKB-SPEC.md` (the build spec). It exists so nobody has to re-derive where we got to.
+Read this first in a new session, then run `./tools/brief.sh`. Open `CONTENT.md`
+(the standard) and `MEDKB-SPEC.md` (the build spec) only when you need them — see
+**Working cheaply** below for why that matters.
 
-Last updated: August 2026 · **96 entries**
+Last updated: August 2026 · **110 entries**
 
 ---
 
@@ -32,6 +33,7 @@ then a backup, then the books.
 |---|---|---|
 | Pharmacology — general, ANS, CVS, resp, GI, CNS, endocrine | 84 | `pharm-*.json` |
 | Conditions — cardiovascular | 9 | `cond-cvs.json` |
+| Anatomy — abdomen | 13 | `anat-abdo.json` |
 | Physiology — cardiovascular | 2 | `physio-cvs.json` |
 | Clinical — cardiovascular | 2 | `clin-cvs.json` |
 | Pre-op guide | — | `preop.html`, standalone, sealed off |
@@ -40,19 +42,18 @@ then a backup, then the books.
 heart failure, hypertension, atrial fibrillation, valvular heart disease,
 cardiomyopathies, cardiogenic shock.
 
+**Anatomy chapters built:** regions of the abdomen, peritoneum, stomach, liver,
+gallbladder and biliary tree, pancreas, spleen, small intestine, large intestine,
+kidneys and ureters, adrenal glands, abdominal aorta, inferior vena cava.
+
 ---
 
-## Remaining screenshots — 56
+## Remaining screenshots — 41
 
 **Cardiology (8)** — IMG_7558 congenital heart disease · 7560 cardiac biomarkers
 (partly done) · 7561 cardiac drugs · 7562 cardiac emergencies (partly done) ·
 7563 high-yield ECG patterns · 7564 mnemonics · 7565 case-based learning ·
 7566 rapid review · 7567 femur (lower limb, orphan).
-
-**Abdominal anatomy (14)** — IMG_7575–7588 roughly: nine quadrants, liver, gallbladder,
-pancreas, spleen, kidneys, stomach, small intestine, large intestine, adrenals, IVC,
-abdominal aorta, peritoneum. **Do these next** — most directly useful to a general
-surgical trainee, and they cross-link into the GI pharmacology already built.
 
 **Upper limb (33)** — bones (clavicle, scapula, humerus, radius, ulna, carpals), joints
 (shoulder, elbow, wrist, MCP), brachial plexus, nerves (axillary, radial, ulnar, median)
@@ -76,6 +77,48 @@ Myocardial infarction and heart failure are the reference examples. Match them.
 
 ---
 
+## Working cheaply — read this before starting a batch
+
+Pushpak asked for the same output at lower cost. Each session was spending most of
+its budget before writing a single entry: re-reading the same reference files, and
+reading screenshots at four times the resolution needed. Both are now fixed, and the
+fix only works if the next session actually follows it.
+
+**1. Orient with `./tools/brief.sh`, not by reading files.** It prints the entry
+count, every file with its entry ids, the view structure, the source-correction list
+and the standing rules — about sixty lines. It replaces reading `PROGRESS.md` in
+full, `CONTENT.md`, `data/index.json` (475 lines, seven near-identical `order`
+arrays) and grepping the data files for ids. Open `CONTENT.md` only when you are
+about to touch pre-op, tagging or the calculators, and then read only that section.
+
+**2. Prepare screenshots before reading them.**
+
+    python3 tools/prep-shots.py 7558 7567     # then read ./.shots/*.jpg
+
+Images cost roughly in proportion to their area. The raw screenshots are
+1170 × 2532 and only the middle ~45% is the poster — the rest is the iOS status bar,
+the account header, the like row and the next post bleeding in. The script finds the
+poster automatically, crops to it and downscales to 1000px wide: **a 66% cut, and
+the result is more legible than the uncropped downscale, not less.** Never read the
+originals in `1st batch/`. `.shots/` is gitignored.
+
+**3. Don't verify by re-reading.** `Write` and `Edit` fail loudly if they fail at
+all, so re-opening a file you just wrote to check it is pure cost. Let
+`./tools/gates.sh` do the checking — that is what it is for.
+
+**4. One carousel per batch, one `Write` per file.** Build the whole data file in a
+single write rather than appending entry by entry. Ask the scope question up front,
+then work straight through.
+
+**5. Query the data with `node`/`python3`, not by reading JSON.** A one-line script
+that prints ids, or greps for a tag, costs a fraction of reading a 60 KB file — and
+it is what `brief.sh` already does for the common cases.
+
+Applied to the next batch, this should cut the cost of a session by roughly half
+without changing what comes out of it.
+
+---
+
 ## Standing rules — do not quietly break these
 
 1. **Pre-op is sealed.** `preop.html` is a separate page with its own CSS and data.
@@ -85,7 +128,8 @@ Myocardial infarction and heart failure are the reference examples. Match them.
    the primary home in grouped views.
 3. **Distinctive terms go in `aka`** — search does not index `facts` or `body`.
 4. **Flag source errors** rather than propagating them. Tag `source-corrected` and
-   explain the discrepancy in the `warning`. Fifteen so far.
+   explain the discrepancy in the `warning`. Nineteen so far — run
+   `./tools/brief.sh` for the live count rather than trusting this number.
 5. **Australian practice** — AMH, eTG, ANZCA, RACS. Creatinine µmol/L.
 6. Run `./tools/push.sh "message"` — it clears git locks, runs gates, commits, pushes.
 
@@ -93,7 +137,7 @@ Myocardial infarction and heart failure are the reference examples. Match them.
 
 ## Outstanding tasks
 
-- [ ] Finish the 56 screenshots
+- [ ] Finish the 41 screenshots — cardiology (8) then upper limb (33)
 - [ ] **Backup and second remote** — before any book figures go in. Pushpak has accepted
       takedown risk; that only makes sense with a working recovery position.
       Plan: `tools/backup.sh` producing a timestamped zip; `RESTORE.md`; a mirror
