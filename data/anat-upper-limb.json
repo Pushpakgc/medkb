@@ -1,0 +1,564 @@
+{
+  "id": "anat-upper-limb",
+  "title": "Anatomy · Upper limb",
+  "blurb": "Plexus, nerves, bones and joints — written around what gets injured.",
+  "tone": "teal",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Brachial plexus and nerves",
+      "entries": [
+        {
+          "id": "brachial-plexus",
+          "title": "Brachial plexus",
+          "subtitle": "roots · trunks · divisions · cords · branches",
+          "aka": [
+            "brachial plexus",
+            "roots trunks divisions cords branches",
+            "Randy Travis Drinks Cold Beer",
+            "upper trunk",
+            "middle trunk",
+            "lower trunk",
+            "lateral cord",
+            "medial cord",
+            "posterior cord",
+            "MARMU",
+            "long thoracic nerve",
+            "dorsal scapular nerve",
+            "suprascapular nerve",
+            "thoracodorsal nerve",
+            "C5 C6 C7 C8 T1",
+            "winged scapula"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Five roots to five terminal branches. Learn the levels, not the wiring.",
+          "facts": [
+            {
+              "label": "Mnemonic — the five levels",
+              "value": "**Randy Travis Drinks Cold Beer** — **R**oots, **T**runks, **D**ivisions, **C**ords, **B**ranches. Five roots, three trunks, six divisions, three cords, five terminal branches."
+            },
+            {
+              "label": "Roots",
+              "value": "**Anterior rami of C5 to T1**, emerging between the anterior and middle scalene muscles. C4 and T2 contribute variably — a **prefixed** plexus takes C4, a **postfixed** plexus takes T2."
+            },
+            {
+              "label": "Trunks — named by position",
+              "value": "**Upper = C5 + C6. Middle = C7. Lower = C8 + T1.** They lie in the posterior triangle of the neck, above the clavicle. The upper trunk is the most superficial and the most exposed to traction."
+            },
+            {
+              "label": "Divisions — where flexors and extensors separate",
+              "value": "Each trunk splits into an anterior and a posterior division, behind the clavicle. **Anterior divisions supply flexor compartments; posterior divisions supply extensor compartments.** This is the single organising idea of the whole plexus."
+            },
+            {
+              "label": "Cords — named by their relation to the axillary artery",
+              "value": "**Lateral cord** = anterior divisions of upper and middle trunks. **Medial cord** = anterior division of the lower trunk. **Posterior cord** = all three posterior divisions. Lateral, medial and posterior describe where each sits **relative to the second part of the axillary artery**, not their embryology."
+            },
+            {
+              "label": "Mnemonic — the five terminal branches",
+              "value": "**MARMU** — **M**usculocutaneous (lateral cord), **A**xillary (posterior cord), **R**adial (posterior cord), **M**edian (lateral **and** medial cords), **U**lnar (medial cord). The median nerve is the only one with a dual origin, which is why it forms the **M** over the axillary artery."
+            },
+            {
+              "label": "The collateral branches worth knowing",
+              "value": "**From the roots — long thoracic nerve (C5–C7)** to serratus anterior, and **dorsal scapular (C5)** to the rhomboids. **From the upper trunk — suprascapular nerve (C5, C6)** to supraspinatus and infraspinatus. **From the posterior cord — thoracodorsal nerve** to latissimus dorsi, and the upper and lower subscapular nerves."
+            },
+            {
+              "label": "Long thoracic nerve and the winged scapula",
+              "value": "It runs **superficially on serratus anterior** on the chest wall, which makes it uniquely vulnerable — to axillary dissection during mastectomy, to chest drain insertion, and to blunt trauma. Injury causes **winging of the scapula**, most obvious when the patient pushes against a wall."
+            },
+            {
+              "label": "Where a lesion sits changes everything",
+              "value": "**Supraclavicular lesions affect trunks and divisions** — Erb's and Klumpke's palsies. **Infraclavicular lesions affect cords and terminal branches**, and tend to produce mixed patterns that follow no single named nerve."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Level",
+              "Number",
+              "Formed from",
+              "Named by"
+            ],
+            "rows": [
+              [
+                "**Roots**",
+                "5",
+                "Anterior rami C5–T1",
+                "Their spinal origin"
+              ],
+              [
+                "**Trunks**",
+                "3",
+                "Roots",
+                "**Position** — upper, middle, lower"
+              ],
+              [
+                "**Divisions**",
+                "6",
+                "Trunks",
+                "Anterior (flexor) or posterior (extensor)"
+              ],
+              [
+                "**Cords**",
+                "3",
+                "Divisions",
+                "**Relation to the axillary artery**"
+              ],
+              [
+                "**Terminal branches**",
+                "5",
+                "Cords",
+                "The nerve itself — MARMU"
+              ]
+            ]
+          },
+          "warning": "The plexus lies in the operative field of neck dissection, first rib resection, axillary clearance and shoulder surgery, and it is also the structure most often injured by **malpositioning under anaesthesia** — an abducted, externally rotated arm stretches the upper trunk. Document neurology before and after any of these. Note too that a **lower trunk lesion may carry Horner's syndrome**, because the T1 root travels with the sympathetic outflow; ptosis, miosis and anhidrosis in a plexus injury localise the lesion to the root level and imply avulsion rather than traction.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "axillary-nerve",
+            "radial-nerve",
+            "ulnar-nerve",
+            "median-nerve",
+            "erbs-and-klumpkes-palsy"
+          ],
+          "image": {
+            "src": "./img/figures/fig-brachial-plexus.webp",
+            "caption": "Roots, trunks, divisions, cords and the five terminal branches in one schema. **Netter, *Atlas of Human Anatomy* — “Brachial Plexus: Schema”.**"
+          }
+        },
+        {
+          "id": "axillary-nerve",
+          "title": "Axillary nerve",
+          "subtitle": "C5, C6 · posterior cord · the deltoid nerve",
+          "aka": [
+            "axillary nerve",
+            "circumflex nerve",
+            "quadrangular space",
+            "regimental badge",
+            "regimental badge sign",
+            "surgical neck of humerus",
+            "deltoid",
+            "teres minor",
+            "posterior circumflex humeral artery",
+            "shoulder dislocation"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Wraps the surgical neck of humerus. Injured by dislocation and by fracture.",
+          "facts": [
+            {
+              "label": "Origin and course",
+              "value": "The terminal continuation of the **posterior cord (C5, C6)**, below the lower border of subscapularis. It passes **backwards through the quadrangular space** with the posterior circumflex humeral artery, then **winds around the surgical neck of the humerus** deep to deltoid, dividing into anterior and posterior branches."
+            },
+            {
+              "label": "The quadrangular space",
+              "value": "**Superior — teres minor. Inferior — teres major. Medial — long head of triceps. Lateral — surgical neck of the humerus.** Contents are the **axillary nerve and the posterior circumflex humeral artery**."
+            },
+            {
+              "label": "Motor supply",
+              "value": "**Deltoid** — abduction of the arm from roughly **15° to 90°**, the supraspinatus initiating the first 15°. **Teres minor** — lateral rotation. That is the whole motor territory."
+            },
+            {
+              "label": "Sensory supply",
+              "value": "The **superior lateral cutaneous nerve of the arm**, supplying the skin over the lower deltoid — the **regimental badge** area."
+            },
+            {
+              "label": "How it is injured",
+              "value": "**Anterior shoulder dislocation** and **fracture of the surgical neck of the humerus** are the two classic mechanisms, because the nerve is tethered against the bone at exactly that point. Also iatrogenic — deltoid-splitting approaches, deltoid muscle flaps, and shoulder arthroscopy portals."
+            },
+            {
+              "label": "The examination that takes five seconds",
+              "value": "Test **sensation over the regimental badge area** before and after reducing any shoulder. It is a pure sensory test needing no effort from a patient in pain, and it is the reason axillary nerve injury is documented rather than discovered later. Testing abduction is unreliable acutely — it hurts too much."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Nerve",
+              "Roots",
+              "Muscles",
+              "Main action lost"
+            ],
+            "rows": [
+              [
+                "**Axillary**",
+                "**C5, C6**",
+                "Deltoid, teres minor",
+                "**Abduction 15–90°**, lateral rotation"
+              ],
+              [
+                "Musculocutaneous",
+                "C5, C6, C7",
+                "Biceps, brachialis, coracobrachialis",
+                "Elbow flexion and supination"
+              ],
+              [
+                "Radial",
+                "C5–T1",
+                "Triceps and all extensors",
+                "Elbow, wrist and finger extension"
+              ],
+              [
+                "Suprascapular",
+                "C5, C6",
+                "Supraspinatus, infraspinatus",
+                "Abduction 0–15°, lateral rotation"
+              ]
+            ]
+          },
+          "warning": "**A patient who cannot abduct after a shoulder dislocation does not necessarily have an axillary nerve injury** — pain, a rotator cuff tear and a greater tuberosity fracture all produce the same finding. The sensory patch is the discriminator, and it must be tested **before** reduction, or an injury caused by the dislocation cannot be distinguished from one caused by the reduction.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "brachial-plexus",
+            "radial-nerve",
+            "erbs-and-klumpkes-palsy"
+          ],
+          "image": {
+            "src": "./img/figures/fig-axillary-nerve.webp",
+            "caption": "The posterior shoulder — the axillary nerve entering the quadrangular space and winding round the surgical neck. **Netter, *Atlas of Human Anatomy* — “Radial Nerve in Arm and Nerves of Posterior Shoulder: Posterior View”.**"
+          }
+        },
+        {
+          "id": "radial-nerve",
+          "title": "Radial nerve",
+          "subtitle": "C5–T1 · posterior cord · the extensor nerve",
+          "aka": [
+            "radial nerve",
+            "spiral groove",
+            "radial groove",
+            "posterior interosseous nerve",
+            "PIN",
+            "Saturday night palsy",
+            "crutch palsy",
+            "wrist drop",
+            "SARM",
+            "brachioradialis",
+            "supinator",
+            "anatomical snuffbox sensory",
+            "finger drop",
+            "humeral shaft fracture"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "The extensor nerve. Spirals round the humerus, so shaft fractures injure it.",
+          "facts": [
+            {
+              "label": "Origin and course",
+              "value": "The largest branch of the plexus, from the **posterior cord (C5–T1)**. It passes into the posterior compartment of the arm, running in the **spiral (radial) groove of the humerus with the profunda brachii artery**, pierces the lateral intermuscular septum to enter the anterior compartment, and lies in the cubital fossa **deep to brachioradialis**, where it divides."
+            },
+            {
+              "label": "The two terminal branches",
+              "value": "**Superficial branch — purely sensory**, running under brachioradialis to supply the dorsolateral hand. **Deep branch — purely motor**, which passes between the two heads of supinator and continues as the **posterior interosseous nerve (PIN)** to supply the extensor compartment of the forearm."
+            },
+            {
+              "label": "Motor supply",
+              "value": "**In the arm** — triceps brachii and anconeus. **In the forearm** — brachioradialis, extensor carpi radialis longus and brevis, supinator, and via the **posterior interosseous nerve** every remaining extensor of the wrist, fingers and thumb."
+            },
+            {
+              "label": "Sensory supply",
+              "value": "The **superficial branch supplies the dorsum of the lateral three and a half digits and the adjacent dorsolateral hand** — but **only as far as the proximal phalanges**. The nail beds and distal phalanges are median and ulnar territory. The most reliable place to test it is the **dorsal web space between thumb and index finger**, over the anatomical snuff box."
+            },
+            {
+              "label": "Level of injury changes the picture",
+              "value": "**In the axilla** — crutch palsy: triceps weak, wrist drop, sensory loss. **In the spiral groove** — the commonest: **triceps spared** (its branches leave proximally), wrist drop present, sensory loss present. **Posterior interosseous nerve** — **no sensory loss at all**, and finger drop rather than true wrist drop."
+            },
+            {
+              "label": "Why a PIN lesion is not a true wrist drop",
+              "value": "**Extensor carpi radialis longus is supplied by the radial nerve proper, before the deep branch arises.** So in a PIN palsy the wrist still extends — but it deviates **radially**, because the ulnar-side extensors are paralysed while ECRL is not. The visible problem is **inability to extend the fingers at the MCP joints**."
+            },
+            {
+              "label": "Mnemonic — the branches",
+              "value": "**SARM** — **S**uperficial branch, posterior cutaneous nerve of the **A**rm, nerve to triceps and anconeus (**R**), and **M**uscular branches. A rough aid — the level-based list above is what actually gets examined."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Level of lesion",
+              "Triceps",
+              "Wrist",
+              "Fingers",
+              "Sensory loss"
+            ],
+            "rows": [
+              [
+                "**Axilla** (crutch palsy)",
+                "**Weak**",
+                "**Drop**",
+                "Cannot extend",
+                "**Yes** — dorsolateral hand and posterior arm"
+              ],
+              [
+                "**Spiral groove** (humeral shaft fracture, Saturday night palsy)",
+                "**Spared**",
+                "**Drop**",
+                "Cannot extend",
+                "**Yes** — dorsolateral hand"
+              ],
+              [
+                "**Posterior interosseous nerve**",
+                "Spared",
+                "**Extends, but deviates radially**",
+                "**Finger drop**",
+                "**None**"
+              ],
+              [
+                "Superficial branch alone",
+                "Spared",
+                "Normal",
+                "Normal",
+                "Dorsolateral hand only"
+              ]
+            ]
+          },
+          "warning": "**Source correction — two errors on the same poster.** It labels the continuation of the deep branch as the **anterior** interosseous nerve and gives its supply as flexor pollicis longus, the lateral half of flexor digitorum profundus and pronator quadratus. That is the **anterior** interosseous nerve, which is a branch of the **median** nerve supplying flexors. The radial nerve's deep branch continues as the **posterior** interosseous nerve, supplying extensors — and the same poster refers correctly to posterior interosseous nerve syndrome two panels later, so it contradicts itself. The poster also gives the radial sensory territory as the **dorsal one and a half digits** while listing thumb, index, middle and half the ring finger — that is **three and a half digits**. Clinically: in a humeral shaft fracture, document radial nerve function before and after any manipulation. Most such palsies are neurapraxia and recover, but the distinction between a nerve injured by the fracture and one injured by its treatment is only available if someone examined first.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "brachial-plexus",
+            "axillary-nerve",
+            "median-nerve",
+            "wrist-drop"
+          ],
+          "image": {
+            "src": "./img/figures/fig-radial-nerve.webp",
+            "caption": "The radial nerve dividing into superficial and deep branches, the deep branch passing through supinator as the **posterior** interosseous nerve. **Netter, *Atlas of Human Anatomy* — “Radial Nerve in Forearm and Hand”.**"
+          }
+        },
+        {
+          "id": "ulnar-nerve",
+          "title": "Ulnar nerve",
+          "subtitle": "C8, T1 · medial cord · the nerve of the intrinsic hand",
+          "aka": [
+            "ulnar nerve",
+            "medial cord",
+            "Guyon's canal",
+            "cubital tunnel",
+            "funny bone",
+            "medial epicondyle",
+            "Froment's sign",
+            "Wartenberg's sign",
+            "ulnar paradox",
+            "claw hand",
+            "hypothenar",
+            "interossei",
+            "adductor pollicis",
+            "flexor carpi ulnaris",
+            "MASFU"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Supplies almost every intrinsic hand muscle. Grip and pinch depend on it.",
+          "facts": [
+            {
+              "label": "Origin and course",
+              "value": "The largest terminal branch of the **medial cord (C8, T1**, occasionally C7). It descends on the medial side of the arm, **passes behind the medial epicondyle** in the cubital tunnel — the funny bone — enters the forearm between the two heads of flexor carpi ulnaris, and reaches the wrist to pass **through Guyon's canal, superficial to the flexor retinaculum**."
+            },
+            {
+              "label": "The two tunnels",
+              "value": "**Cubital tunnel** at the elbow — bounded by the medial epicondyle, the olecranon and the two heads of FCU. **Guyon's canal** at the wrist — pisiform medially, hook of hamate laterally, with the flexor retinaculum as its floor and palmar carpi ulnaris as its roof. Compression at either produces ulnar neuropathy, and the level determines the pattern."
+            },
+            {
+              "label": "Motor supply — forearm",
+              "value": "Only two muscles: **flexor carpi ulnaris**, and the **medial half of flexor digitorum profundus** — the half serving the ring and little fingers."
+            },
+            {
+              "label": "Motor supply — hand",
+              "value": "Nearly everything intrinsic: **all interossei** (dorsal abduct, palmar adduct), the **medial two lumbricals**, all **hypothenar** muscles, **adductor pollicis**, and the **deep head of flexor pollicis brevis**. The thenar eminence and the lateral two lumbricals are median territory — that is the whole division of labour in the hand."
+            },
+            {
+              "label": "Sensory supply",
+              "value": "**Palmar and dorsal surfaces of the medial one and a half digits** and the corresponding medial palm. The **dorsal cutaneous branch leaves 5–8 cm proximal to the wrist**, so it is spared in a lesion at Guyon's canal — **preserved sensation over the dorsum of the medial hand localises the lesion to the wrist rather than the elbow**."
+            },
+            {
+              "label": "The ulnar paradox",
+              "value": "**A lesion at the elbow produces a *less* deformed claw than a lesion at the wrist.** At the elbow the medial half of flexor digitorum profundus is also paralysed, so the ring and little fingers cannot flex at the interphalangeal joints and the claw is blunted. At the wrist, FDP still works and its unopposed pull flexes the IP joints fully. **The uglier hand has the better prognosis** — and paradoxically, clawing worsens as an elbow lesion recovers."
+            },
+            {
+              "label": "Froment's sign",
+              "value": "Ask the patient to grip a sheet of paper between thumb and index finger. With **adductor pollicis** paralysed they substitute **flexor pollicis longus** (median), so the **thumb interphalangeal joint flexes**. A positive sign is that visible flexion."
+            },
+            {
+              "label": "Wartenberg's sign",
+              "value": "The little finger sits **abducted** away from the others, because the third palmar interosseous — which adducts it — is paralysed while extensor digiti minimi is not. The patient notices it catching on pockets."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Lesion site",
+              "FCU / FDP",
+              "Intrinsics",
+              "Dorsal hand sensation",
+              "Claw"
+            ],
+            "rows": [
+              [
+                "**Elbow** (cubital tunnel)",
+                "**Weak**",
+                "Weak",
+                "**Lost**",
+                "**Less marked** — the paradox"
+              ],
+              [
+                "**Wrist** (Guyon's canal)",
+                "Spared",
+                "Weak",
+                "**Preserved**",
+                "**More marked**"
+              ],
+              [
+                "Deep branch in the hand",
+                "Spared",
+                "Weak",
+                "Preserved",
+                "Weak pinch, minimal claw"
+              ]
+            ]
+          },
+          "warning": "The ulnar nerve is the most commonly injured nerve in the upper limb from **positioning**, because it lies subcutaneously behind the medial epicondyle with almost no padding. An anaesthetised arm resting on a hard edge, or an elbow flexed for a long operation, is enough. Pad the elbow, keep it slightly flexed and supinated, and document any pre-existing symptoms — post-operative ulnar neuropathy is common, disabling out of proportion to its cause, and frequently attributed to the operation when the position was responsible.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "brachial-plexus",
+            "median-nerve",
+            "claw-hand",
+            "radial-nerve"
+          ],
+          "image": {
+            "src": "./img/figures/fig-ulnar-nerve.webp",
+            "caption": "The ulnar nerve behind the medial epicondyle, through Guyon's canal, to the intrinsic muscles. **Netter, *Atlas of Human Anatomy* — “Ulnar Nerve”.**"
+          }
+        },
+        {
+          "id": "median-nerve",
+          "title": "Median nerve",
+          "subtitle": "C6–T1 · lateral and medial cords · the nerve of pinch",
+          "aka": [
+            "median nerve",
+            "LAFPLOAF",
+            "anterior interosseous nerve",
+            "AIN",
+            "pronator teres",
+            "carpal tunnel",
+            "hand of benediction",
+            "ape hand",
+            "thenar",
+            "OK sign",
+            "opponens pollicis",
+            "abductor pollicis brevis",
+            "pinch grip",
+            "supracondylar fracture"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "The nerve of pinch and of the thenar eminence. Lost precision, not power.",
+          "facts": [
+            {
+              "label": "Origin and course",
+              "value": "Formed by the **lateral and medial cords (C6–T1)**, whose two roots straddle the axillary artery as the letter **M**. It runs down the arm **lateral to the brachial artery**, crosses to become **medial** at the cubital fossa, passes **between the two heads of pronator teres**, descends between flexor digitorum superficialis and profundus, and enters the hand **through the carpal tunnel**."
+            },
+            {
+              "label": "It gives no branches in the arm",
+              "value": "The median nerve supplies nothing above the elbow. Every branch arises in the forearm or the hand, which is why arm-level lesions are rare and forearm-level lesions dominate."
+            },
+            {
+              "label": "Motor supply — forearm",
+              "value": "**All the flexors except flexor carpi ulnaris and the medial half of flexor digitorum profundus** — those two are ulnar. So: pronator teres, flexor carpi radialis, palmaris longus, flexor digitorum superficialis, and via the anterior interosseous nerve, flexor pollicis longus, the lateral half of FDP and pronator quadratus."
+            },
+            {
+              "label": "Motor supply — hand",
+              "value": "Mnemonic **LOAF** — the **L**ateral two **l**umbricals, **O**pponens pollicis, **A**bductor pollicis brevis, and **F**lexor pollicis brevis (superficial head). These are the thenar muscles that position the thumb for pinch."
+            },
+            {
+              "label": "Sensory supply",
+              "value": "**Palmar surface of the lateral three and a half digits**, and the dorsal skin of their **distal phalanges** — including the nail beds. The **palmar cutaneous branch** arises proximal to the wrist and passes **superficial to the flexor retinaculum**, so it is **spared in carpal tunnel syndrome** — which is why the central palm keeps its sensation while the fingers do not."
+            },
+            {
+              "label": "Anterior interosseous nerve syndrome",
+              "value": "A **purely motor** branch — flexor pollicis longus, lateral half of flexor digitorum profundus, pronator quadratus. Injury gives **no sensory loss** and a characteristic sign: the patient **cannot make an 'OK' sign**, because they cannot flex the interphalangeal joint of the thumb or the distal interphalangeal joint of the index finger, so the circle becomes a triangle."
+            },
+            {
+              "label": "Hand of benediction versus ape hand",
+              "value": "**Hand of benediction** appears on *attempting to make a fist* with a **high (proximal) median lesion** — the index and middle fingers stay extended because their flexors are paralysed. **Ape hand** is the resting posture with **thenar wasting**, the thumb pulled into the plane of the palm because opponens is lost. High lesion gives both; carpal tunnel gives thenar wasting alone."
+            },
+            {
+              "label": "Mnemonic — the branches",
+              "value": "**LAFPLOAF** — **L**ateral root, **A**nterior interosseous nerve, **F**lexor carpi radialis, **P**almaris longus, **L**umbricals (1 and 2), **O**pponens pollicis, **A**bductor pollicis brevis, **F**lexor pollicis brevis."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Lesion",
+              "Site",
+              "Motor loss",
+              "Sensory loss",
+              "Sign"
+            ],
+            "rows": [
+              [
+                "**High median**",
+                "Elbow, supracondylar fracture",
+                "Forearm flexors **and** thenar",
+                "Lateral 3½ digits **and central palm**",
+                "**Hand of benediction** on making a fist"
+              ],
+              [
+                "**Anterior interosseous**",
+                "Proximal forearm",
+                "FPL, lateral FDP, pronator quadratus",
+                "**None**",
+                "**Cannot make an OK sign**"
+              ],
+              [
+                "**Carpal tunnel**",
+                "Wrist",
+                "Thenar muscles only",
+                "Lateral 3½ digits, **palm spared**",
+                "Thenar wasting, Phalen's and Tinel's"
+              ]
+            ]
+          },
+          "warning": "**Supracondylar fracture of the humerus in a child is the classic median nerve injury**, and the anterior interosseous branch is the part most often affected — which means **there may be no sensory loss to find**. Ask the child to make an OK sign; if the thumb and index cannot form a circle, the nerve is involved. The same fracture threatens the **brachial artery**, so the neurological examination never stands alone: check the radial pulse, capillary refill, and for pain on passive finger extension, which is the earliest sign of a developing **compartment syndrome and Volkmann's ischaemic contracture**.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "brachial-plexus",
+            "ulnar-nerve",
+            "radial-nerve",
+            "carpal-tunnel-syndrome"
+          ],
+          "image": {
+            "src": "./img/figures/fig-median-nerve.webp",
+            "caption": "The median nerve between the heads of pronator teres and through the carpal tunnel to the thenar muscles. **Netter, *Atlas of Human Anatomy* — “Median Nerve”.**"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,9 @@
     "cond-cvs.json",
     "physio-cvs.json",
     "clin-cvs.json",
-    "anat-abdo.json"
+    "anat-abdo.json",
+    "anat-upper-limb.json",
+    "cond-msk.json"
   ],
   "pages": [
     {
@@ -482,6 +484,23 @@
         "Clinical"
       ],
       "image": "./img/subj-autonomic.webp"
+    },
+    {
+      "id": "sys-musculoskeletal",
+      "title": "Musculoskeletal",
+      "blurb": "Upper limb — plexus, nerves and the injuries that localise them.",
+      "tone": "amber",
+      "match": "sys:musculoskeletal",
+      "groupBy": "disc",
+      "order": [
+        "Anatomy",
+        "Physiology",
+        "Pathology",
+        "Microbiology",
+        "Pharmacology",
+        "Conditions",
+        "Clinical"
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@ Read this first in a new session, then run `./tools/brief.sh`. Open `CONTENT.md`
 (the standard) and `MEDKB-SPEC.md` (the build spec) only when you need them — see
 **Working cheaply** below for why that matters.
 
-Last updated: August 2026 · **126 entries**
+Last updated: August 2026 · **135 entries**
 
 ---
 
@@ -36,6 +36,8 @@ then a backup, then the books.
 | Anatomy — abdomen | 13 | `anat-abdo.json` + 13 Netter figures |
 | Physiology — cardiovascular | 2 | `physio-cvs.json` |
 | Clinical — cardiovascular | 5 | `clin-cvs.json` |
+| Anatomy — upper limb (nerves) | 5 | `anat-upper-limb.json` + 5 Netter figures |
+| Conditions — musculoskeletal | 4 | `cond-msk.json` + 2 Netter figures |
 | Pre-op guide | — | `preop.html`, standalone, sealed off |
 
 **Condition chapters built:** myocardial infarction, ECG evolution, cardiac biomarkers,
@@ -80,11 +82,24 @@ fact whose label says what it is for. Eleven existing entries carry one.
   fully worked through.**
 - 7567 femur is a lower-limb orphan, unrelated to cardiology.
 
-**Upper limb (33)** — bones (clavicle, scapula, humerus, radius, ulna, carpals), joints
-(shoulder, elbow, wrist, MCP), brachial plexus, nerves (axillary, radial, ulnar, median)
-with palsies (carpal tunnel, wrist drop, claw hand, Erb's and Klumpke's), arteries
-(subclavian, axillary, brachial, radial, ulnar), cubital fossa, rotator cuff,
-anatomical snuff box.
+**Upper limb — four separate carousels, 35 slides (IMG_7589–7623), not one.**
+Mapped with a contact sheet of title strips rather than by reading each slide —
+see `tools/prep-shots.py` and the "Working cheaply" note.
+
+| Carousel | Slides | Status |
+|---|---|---|
+| Nerves (7595–7603) | 9 | **Done — batch 8** |
+| Bones & regions (7610–7623) | 14 | Bones, brachial plexus (done), axillary artery, cubital fossa, rotator cuff, snuff box |
+| Joints (7589–7594) | 6 | Overview, shoulder, elbow, wrist, MCP |
+| Arteries (7604–7609) | 6 | Brachial, subclavian, axillary, radial, ulnar |
+
+**Roughly 23 entries remain.** Suggested order: bones (8), joints (5), arteries (5),
+regions (3 — cubital fossa, rotator cuff, snuff box). Note `brachial-plexus` is
+already built from slide 7619, and the axillary artery appears in **two** carousels
+(7607 and 7620) — build it once.
+
+**`sys-musculoskeletal` is now wired** and visible on the home grid. It still has
+no banner image — see the artwork recipe in CONTENT.md.
 
 Pushpak will drop future uploads into a **subfolder** so new material is unambiguous.
 

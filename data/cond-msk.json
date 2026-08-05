@@ -1,0 +1,476 @@
+{
+  "id": "cond-msk",
+  "title": "Conditions · Musculoskeletal",
+  "blurb": "Nerve injury syndromes of the upper limb, and what localises them.",
+  "tone": "red",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "Nerve injury syndromes",
+      "entries": [
+        {
+          "id": "carpal-tunnel-syndrome",
+          "title": "Carpal tunnel syndrome",
+          "subtitle": "median nerve compression at the wrist",
+          "aka": [
+            "carpal tunnel syndrome",
+            "CTS",
+            "median nerve compression",
+            "flexor retinaculum",
+            "transverse carpal ligament",
+            "Phalen's test",
+            "Tinel's sign",
+            "Durkan's test",
+            "thenar wasting",
+            "nocturnal paraesthesia",
+            "carpal tunnel release",
+            "Some Lovers Try Positions That They Cant Handle"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Commonest entrapment neuropathy. Wakes the patient; shaking the hand relieves it.",
+          "facts": [
+            {
+              "label": "The tunnel",
+              "value": "**Floor and walls** — the carpal arch: scaphoid and trapezium laterally, pisiform and hook of hamate medially. **Roof** — the **flexor retinaculum (transverse carpal ligament)**. It is an unyielding fibro-osseous space, which is why any increase in its contents raises pressure on the softest structure in it."
+            },
+            {
+              "label": "Contents — ten structures",
+              "value": "**Nine tendons and one nerve.** Four tendons of flexor digitorum superficialis, four of flexor digitorum profundus, one of flexor pollicis longus, and the **median nerve**, which lies most superficially, immediately under the retinaculum. That superficial position is precisely why it is the structure that suffers."
+            },
+            {
+              "label": "Risk factors",
+              "value": "Most cases are idiopathic. **Pregnancy** (usually resolving after delivery), **hypothyroidism**, **diabetes**, **rheumatoid arthritis**, **obesity**, acromegaly, amyloidosis, and any local cause — distal radius fracture, lunate dislocation, ganglion, tenosynovitis. Repetitive wrist use is a weaker association than commonly believed."
+            },
+            {
+              "label": "Symptoms",
+              "value": "**Numbness, tingling and burning in the lateral three and a half digits**, characteristically **worse at night** and waking the patient, who **shakes the hand for relief** — the flick sign. Later there is clumsiness, dropping objects, and loss of fine pinch."
+            },
+            {
+              "label": "Why the palm is spared",
+              "value": "The **palmar cutaneous branch of the median nerve arises proximal to the wrist and passes superficial to the flexor retinaculum**, outside the tunnel. So **sensation over the central palm is preserved**. Numbness that includes the palm points to a lesion proximal to the wrist, not carpal tunnel syndrome."
+            },
+            {
+              "label": "Signs",
+              "value": "**Thenar wasting** and weakness of **abductor pollicis brevis** — tested by thumb abduction against resistance perpendicular to the palm, the purest median motor test. **Phalen's test** — wrist flexion for 60 seconds reproduces symptoms. **Tinel's sign** — percussion over the tunnel causes tingling. **Durkan's carpal compression test** is more sensitive than either."
+            },
+            {
+              "label": "Investigation",
+              "value": "The diagnosis is **clinical**. **Nerve conduction studies** confirm it, grade severity, and exclude a proximal lesion or polyneuropathy — useful before surgery and when the picture is atypical, but a normal study does not exclude the diagnosis."
+            },
+            {
+              "label": "Management",
+              "value": "**Conservative** — nocturnal wrist splint in neutral, activity modification, and treatment of any underlying cause. **Corticosteroid injection** gives good short-term relief and helps predict surgical response. **Surgical division of the flexor retinaculum**, open or endoscopic, for persistent symptoms, and **without delay if there is thenar wasting or constant numbness** — those indicate axonal loss, which recovers slowly and often incompletely."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Carpal tunnel syndrome",
+              "C6 radiculopathy",
+              "Pronator teres syndrome"
+            ],
+            "rows": [
+              [
+                "Site of compression",
+                "Wrist",
+                "Cervical spine",
+                "Proximal forearm"
+              ],
+              [
+                "**Palm sensation**",
+                "**Spared**",
+                "Variable",
+                "**Involved**"
+              ],
+              [
+                "Neck movement",
+                "No effect",
+                "**Reproduces symptoms**",
+                "No effect"
+              ],
+              [
+                "Night waking",
+                "**Characteristic**",
+                "Less typical",
+                "Uncommon"
+              ],
+              [
+                "Forearm flexor weakness",
+                "**No**",
+                "Possible",
+                "**Yes**"
+              ],
+              [
+                "Phalen's / Tinel's at wrist",
+                "**Positive**",
+                "Negative",
+                "Negative"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster lists the **tendon of flexor carpi radialis** among the carpal tunnel contents. It is not one — FCR runs in its **own separate compartment**, within a split in the lateral attachment of the flexor retinaculum, outside the tunnel proper. The standard answer is **nine tendons plus the median nerve**. Clinically, the trap is the opposite direction: **thenar wasting with constant numbness is not mild disease**, it is established axonal loss, and continuing to splint at that point wastes the window in which surgery restores function.",
+          "tags": [
+            "disc:condition",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "median-nerve",
+            "ulnar-nerve",
+            "claw-hand",
+            "brachial-plexus"
+          ],
+          "image": {
+            "src": "./img/figures/fig-carpal-tunnel-syndrome.webp",
+            "caption": "Cutaneous territories at the wrist and hand — note the palmar branch area, spared in carpal tunnel syndrome. **Netter, *Atlas of Human Anatomy* — “Cutaneous Innervation of Wrist and Hand”.**"
+          }
+        },
+        {
+          "id": "wrist-drop",
+          "title": "Wrist drop",
+          "subtitle": "radial nerve palsy · and the lesion level that explains it",
+          "aka": [
+            "wrist drop",
+            "radial nerve palsy",
+            "Saturday night palsy",
+            "crutch palsy",
+            "spiral groove",
+            "humeral shaft fracture",
+            "finger drop",
+            "posterior interosseous nerve syndrome",
+            "PIN palsy",
+            "neurapraxia"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Extensors fail, so the wrist hangs. The level decides what else is lost.",
+          "facts": [
+            {
+              "label": "What it is",
+              "value": "Inability to actively extend the wrist and the metacarpophalangeal joints, so the hand **hangs in flexion and pronation**. It is a sign, not a diagnosis — the useful work is localising the lesion."
+            },
+            {
+              "label": "Causes",
+              "value": "**Humeral shaft fracture** — the nerve is tethered in the spiral groove. **Saturday night palsy** — compression from sleeping with the arm over a chair back, classically after alcohol. **Crutch palsy** — pressure in the axilla. Also tourniquet injury, injection, lead poisoning, leprosy and vasculitis."
+            },
+            {
+              "label": "Localising by what is spared",
+              "value": "**Triceps weak → the lesion is in the axilla.** **Triceps spared but sensory loss present → spiral groove**, the commonest, because the branches to triceps leave before the groove. **No sensory loss at all → posterior interosseous nerve**, which is purely motor."
+            },
+            {
+              "label": "Grip is weak, and that is not a median or ulnar problem",
+              "value": "Finger flexion needs the wrist held in extension for the long flexors to work at length. With the wrist dropped, **grip strength collapses even though every flexor is intact**. Splinting the wrist in extension restores useful grip immediately, which is both a treatment and a demonstration of the mechanism."
+            },
+            {
+              "label": "Sensory territory",
+              "value": "Loss over the **dorsolateral hand and the dorsum of the lateral three and a half digits, as far as the proximal phalanges**. The most reliable spot to test is the **dorsal web space between thumb and index finger**. Loss is often small and inconsistent because of overlap from the median and ulnar nerves."
+            },
+            {
+              "label": "Management",
+              "value": "**Most are neurapraxia and recover** over weeks to a few months. A **cock-up wrist splint** maintains function and prevents fixed flexion contracture while waiting, with physiotherapy to preserve passive range. Nerve conduction studies at **3–4 weeks** distinguish neurapraxia from axonal loss. Exploration is reserved for open injuries, lesions that appear after manipulation of a fracture, and failure to recover."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Level",
+              "Triceps",
+              "Wrist extension",
+              "Finger extension",
+              "Sensory loss"
+            ],
+            "rows": [
+              [
+                "**Axilla** — crutch palsy",
+                "**Weak**",
+                "Lost",
+                "Lost",
+                "Dorsolateral hand **and posterior arm**"
+              ],
+              [
+                "**Spiral groove** — fracture, Saturday night palsy",
+                "**Spared**",
+                "Lost",
+                "Lost",
+                "Dorsolateral hand"
+              ],
+              [
+                "**Posterior interosseous**",
+                "Spared",
+                "**Present, but radially deviated**",
+                "**Lost — finger drop**",
+                "**None**"
+              ],
+              [
+                "Superficial radial branch alone",
+                "Spared",
+                "Normal",
+                "Normal",
+                "Dorsolateral hand only"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster's table gives **posterior interosseous nerve palsy** as a cause of wrist drop. It is not — **extensor carpi radialis longus is supplied by the radial nerve proper, proximal to the deep branch**, so in a PIN lesion the wrist still extends, merely deviating **radially** because the ulnar-side extensors are out. The deficit is **finger drop at the MCP joints**, not wrist drop, and the absence of sensory loss is the other clue. Separately: in a humeral shaft fracture, **document radial nerve function before and after every manipulation**. A palsy present before reduction is usually neurapraxia and recovers; one appearing afterwards raises the question of entrapment in the fracture and may need exploration — and that distinction only exists if someone examined first.",
+          "tags": [
+            "disc:condition",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "radial-nerve",
+            "brachial-plexus",
+            "claw-hand",
+            "carpal-tunnel-syndrome"
+          ]
+        },
+        {
+          "id": "claw-hand",
+          "title": "Claw hand",
+          "subtitle": "ulnar palsy · and the paradox that localises it",
+          "aka": [
+            "claw hand",
+            "ulnar claw",
+            "main en griffe",
+            "ulnar paradox",
+            "Froment's sign",
+            "Wartenberg's sign",
+            "cubital tunnel syndrome",
+            "Guyon's canal syndrome",
+            "interossei",
+            "lumbricals",
+            "adductor pollicis",
+            "hypothenar wasting"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "MCP joints hyperextend, IP joints flex. Ring and little fingers worst.",
+          "facts": [
+            {
+              "label": "The deformity",
+              "value": "**Hyperextension at the metacarpophalangeal joints with flexion at the interphalangeal joints**, most marked in the **ring and little fingers**. It is the resting posture of a hand that has lost its intrinsic muscles."
+            },
+            {
+              "label": "Why it happens",
+              "value": "The **lumbricals and interossei flex the MCP joints and extend the IP joints** — the opposite of what the long tendons do. Paralyse them and the long extensors hyperextend the MCPs unopposed, while the long flexors flex the IPs unopposed. The claw is the hand's mechanics without its intrinsic balance."
+            },
+            {
+              "label": "Why only two fingers",
+              "value": "The **lateral two lumbricals are median-supplied** and survive an ulnar lesion, so the index and middle fingers keep their intrinsic balance. Only the **medial two lumbricals** — ring and little — are ulnar. A **combined median and ulnar lesion produces a complete claw** across all four fingers."
+            },
+            {
+              "label": "The ulnar paradox",
+              "value": "**The more proximal the lesion, the less deformed the hand.** A lesion at the elbow also paralyses the **medial half of flexor digitorum profundus**, so the ring and little fingers cannot flex at the DIP joints and the claw is blunted. A lesion at the wrist spares FDP, whose unopposed pull flexes the IP joints fully and produces a **more striking claw**. **The uglier hand has the better prognosis** — and clawing paradoxically *worsens* as a proximal lesion recovers."
+            },
+            {
+              "label": "Froment's sign",
+              "value": "Ask the patient to hold a sheet of paper between thumb and index finger and pull. With **adductor pollicis** paralysed they recruit **flexor pollicis longus**, which is median-supplied, and the **thumb interphalangeal joint visibly flexes**. It is the most reliable bedside test of ulnar motor function."
+            },
+            {
+              "label": "Wartenberg's sign",
+              "value": "The little finger rests **abducted** and the patient cannot adduct it, because the third palmar interosseous is paralysed while extensor digiti minimi is not. Patients describe the finger catching on pocket edges."
+            },
+            {
+              "label": "Causes by level",
+              "value": "**Elbow** — cubital tunnel syndrome, medial epicondyle fracture, prolonged elbow flexion or pressure, cubitus valgus with tardy ulnar palsy. **Wrist** — Guyon's canal compression from a ganglion, hook of hamate fracture, or handlebar pressure in cyclists. Also **leprosy**, still the commonest cause worldwide of a pure ulnar neuropathy."
+            },
+            {
+              "label": "Management",
+              "value": "Treat the cause — **avoid elbow flexion and direct pressure**, night splinting in extension, and decompression or anterior transposition at the elbow if conservative measures fail. **Ganglion excision** at Guyon's canal. **Tendon transfers** restore function in established palsy, and hand therapy prevents fixed contracture in the meantime."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Lesion site",
+              "FDP (medial half)",
+              "Claw",
+              "Dorsal hand sensation",
+              "Localising clue"
+            ],
+            "rows": [
+              [
+                "**Elbow** — cubital tunnel",
+                "**Paralysed**",
+                "**Less marked**",
+                "**Lost**",
+                "Weak FCU; the paradox"
+              ],
+              [
+                "**Wrist** — Guyon's canal",
+                "Spared",
+                "**More marked**",
+                "**Preserved**",
+                "Dorsal branch leaves proximal to the wrist"
+              ],
+              [
+                "Deep branch in the palm",
+                "Spared",
+                "Minimal",
+                "Preserved",
+                "**Purely motor** — weak pinch, no numbness"
+              ],
+              [
+                "Combined median and ulnar",
+                "Both halves",
+                "**Complete, all four fingers**",
+                "Extensive",
+                "Whole hand intrinsic loss"
+              ]
+            ]
+          },
+          "warning": "**The poster has the ulnar paradox backwards**, implying that a lesion in the arm produces clawing of all four ulnar-side digits while a wrist lesion produces less. It is the other way round: **a proximal lesion paralyses flexor digitorum profundus too, so the interphalangeal joints cannot flex and the claw is *reduced*.** Getting this the wrong way round inverts the localisation — you would place a wrist lesion at the elbow and vice versa. Remember it as: **the worse the hand looks, the more distal the lesion, and the better the outlook.**",
+          "tags": [
+            "disc:condition",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "ulnar-nerve",
+            "median-nerve",
+            "carpal-tunnel-syndrome",
+            "brachial-plexus"
+          ]
+        },
+        {
+          "id": "erbs-and-klumpkes-palsy",
+          "title": "Erb's and Klumpke's palsy",
+          "subtitle": "upper trunk C5–C6 versus lower trunk C8–T1",
+          "aka": [
+            "Erb's palsy",
+            "Erb-Duchenne palsy",
+            "Klumpke's palsy",
+            "waiter's tip",
+            "porter's tip",
+            "brachial plexus birth injury",
+            "shoulder dystocia",
+            "upper trunk lesion",
+            "lower trunk lesion",
+            "Horner's syndrome",
+            "obstetric brachial plexus palsy",
+            "root avulsion"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Traction injuries at opposite ends of the plexus, with opposite pictures.",
+          "facts": [
+            {
+              "label": "The two mechanisms are mirror images",
+              "value": "**Erb's** — forcible **increase in the angle between the neck and shoulder**, stretching the upper trunk. Shoulder dystocia at delivery, a fall onto the shoulder, a motorcycle injury. **Klumpke's** — forcible **abduction of the arm above the head**, stretching the lower trunk. Breech delivery with the arm extended, or grabbing at something while falling."
+            },
+            {
+              "label": "Erb's palsy — the waiter's tip",
+              "value": "**Upper trunk, C5–C6.** Paralysis of deltoid, supraspinatus, infraspinatus, teres minor, biceps and brachialis. The arm hangs **adducted and medially rotated, elbow extended, forearm pronated, wrist slightly flexed** — the **waiter's tip position**. Sensory loss over the lateral arm. **The hand is normal.**"
+            },
+            {
+              "label": "Klumpke's palsy — the clawed hand",
+              "value": "**Lower trunk, C8–T1.** Paralysis of the intrinsic hand muscles and the long finger flexors, producing a **claw hand** with wasting. Sensory loss along the **medial forearm and hand**. **The shoulder and elbow are normal** — the reciprocal of Erb's."
+            },
+            {
+              "label": "Horner's syndrome localises the lesion",
+              "value": "The **T1 root carries the sympathetic outflow to the head**. **Ptosis, miosis and anhidrosis with a lower trunk palsy indicate the lesion is at root level — usually pre-ganglionic root avulsion rather than a stretch injury.** That distinction matters enormously: avulsion does not recover spontaneously and needs early surgical assessment for nerve transfer."
+            },
+            {
+              "label": "Which is commoner",
+              "value": "**Erb's is far commoner**, particularly as an obstetric injury after shoulder dystocia in a macrosomic infant. Klumpke's is rare in isolation and, when present, should raise suspicion of a severe traction injury or avulsion."
+            },
+            {
+              "label": "Prognosis",
+              "value": "**Erb's has the better outlook** — most obstetric cases recover substantially in the first months with physiotherapy. Failure to regain **biceps function by 3–6 months** is the usual trigger for surgical referral. Klumpke's recovers less reliably, and hand function is harder to reconstruct than shoulder function."
+            },
+            {
+              "label": "Management",
+              "value": "**Physiotherapy from the outset** to maintain passive range and prevent contracture — in Erb's, an internal rotation contracture and glenohumeral dysplasia are the main long-term threats. Splinting where useful. **Surgery** — nerve grafting or transfer for avulsion or failed recovery, and later tendon transfers or osteotomy for established deformity."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Erb's palsy",
+              "Klumpke's palsy"
+            ],
+            "rows": [
+              [
+                "Level",
+                "**Upper trunk, C5–C6**",
+                "**Lower trunk, C8–T1**"
+              ],
+              [
+                "Mechanism",
+                "Neck–shoulder angle increased",
+                "**Arm abducted above the head**"
+              ],
+              [
+                "Shoulder",
+                "**Adducted, medially rotated**",
+                "Normal"
+              ],
+              [
+                "Elbow",
+                "**Extended**",
+                "Normal"
+              ],
+              [
+                "Forearm",
+                "**Pronated**",
+                "Normal"
+              ],
+              [
+                "Hand",
+                "**Normal**",
+                "**Claw hand, wasted intrinsics**"
+              ],
+              [
+                "Sensory loss",
+                "Lateral arm",
+                "**Medial forearm and hand**"
+              ],
+              [
+                "Position",
+                "**Waiter's tip**",
+                "Claw"
+              ],
+              [
+                "Horner's syndrome",
+                "No",
+                "**May be present — implies avulsion**"
+              ],
+              [
+                "Prognosis",
+                "**Better**",
+                "Worse"
+              ]
+            ]
+          },
+          "warning": "**Look for Horner's syndrome in every lower plexus injury.** A drooping eyelid and small pupil on the affected side turn a stretch injury into a probable **pre-ganglionic root avulsion** — which will not recover on its own, and where the window for nerve transfer is measured in months. It is easy to miss in a distressed infant while attention is on the arm. In an adult with a traction injury, the same finding, together with an absent or flail arm and severe pain, should prompt urgent specialist referral rather than watchful waiting.",
+          "tags": [
+            "disc:condition",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "brachial-plexus",
+            "claw-hand",
+            "axillary-nerve",
+            "ulnar-nerve",
+            "median-nerve"
+          ],
+          "image": {
+            "src": "./img/figures/fig-erbs-and-klumpkes-palsy.webp",
+            "caption": "The nerves of the upper limb in continuity, from plexus to hand. **Netter, *Atlas of Human Anatomy* — “Nerves of Upper Limb”.**"
+          }
+        }
+      ]
+    }
+  ]
+}
