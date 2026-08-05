@@ -50,15 +50,33 @@ else
 fi
 
 echo "── pushing"
-if git push -q 2>/tmp/medkb-push.log; then
-  echo "   pushed to $(git remote get-url origin 2>/dev/null | sed 's|.*github.com[:/]||;s|\.git$||')"
+REMOTES="$(git remote)"
+[ -z "$REMOTES" ] && { echo "   no remotes configured"; exit 1; }
+
+FAILED=0
+for R in $REMOTES; do
+  if git push -q "$R" 2>/tmp/medkb-push.log; then
+    echo "   ✓ $R  →  $(git remote get-url "$R" | sed 's|https://||;s|\.git$||')"
+  else
+    echo "   ✗ $R FAILED:"
+    sed 's/^/       /' /tmp/medkb-push.log | head -6
+    FAILED=1
+  fi
+done
+
+if [ "$(echo "$REMOTES" | wc -w | tr -d ' ')" -lt 2 ]; then
   echo ""
-  echo "   Live in about a minute: https://pushpakgc.github.io/medkb/"
-else
-  echo "   PUSH FAILED:"
-  sed 's/^/     /' /tmp/medkb-push.log | head -8
+  echo "   Only one remote. That is a single point of failure for $(git rev-list --count HEAD) commits."
+  echo "   Add a mirror (see RESTORE.md):"
+  echo "     git remote add mirror https://codeberg.org/<you>/medkb.git && git push -u mirror main"
+fi
+
+if [ "$FAILED" = "1" ]; then
   echo ""
   echo "   The commit is saved locally. Open GitHub Desktop and click Push origin,"
   echo "   or re-authenticate: GitHub Desktop > Settings > Accounts > Sign in."
   exit 1
 fi
+
+echo ""
+echo "   Live in about a minute: https://pushpakgc.github.io/medkb/"
