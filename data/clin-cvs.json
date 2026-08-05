@@ -283,6 +283,404 @@
           ]
         }
       ]
+    },
+    {
+      "title": "ECG interpretation",
+      "entries": [
+        {
+          "id": "ecg-conduction-blocks",
+          "title": "Bundle branch and AV block on the ECG",
+          "subtitle": "WiLLiaM and MaRRoW · and why LBBB ruins ST analysis",
+          "aka": [
+            "bundle branch block",
+            "LBBB",
+            "left bundle branch block",
+            "RBBB",
+            "right bundle branch block",
+            "WiLLiaM MaRRoW",
+            "WILLIAM MARROW",
+            "rSR",
+            "bunny ears",
+            "fascicular block",
+            "hemiblock",
+            "bifascicular block",
+            "trifascicular block",
+            "Sgarbossa criteria",
+            "AV block",
+            "Wenckebach",
+            "Mobitz"
+          ],
+          "status": {
+            "label": "CLINICAL",
+            "tone": "teal"
+          },
+          "summary": "Look at V1 first. Its shape names the block in one glance.",
+          "facts": [
+            {
+              "label": "Mnemonic — the two bundle branch blocks",
+              "value": "**WiLLiaM MaRRoW.** **W**illia**M** = **L**BBB: a **W** shape in **V1** and an **M** shape in **V6**. **M**arro**W** = **R**BBB: an **M** in **V1** and a **W** in **V6**. Look at V1 first — its shape alone usually settles it."
+            },
+            {
+              "label": "Right bundle branch block",
+              "value": "QRS **over 120 ms**, an **rSR′ pattern in V1–V2** — the 'bunny ears' or 'rabbit ears' — a slurred **S wave in I and V6**, and secondary T wave inversion in the right precordial leads. Often benign and found in normal hearts; also seen in pulmonary embolism, cor pulmonale, ASD and ischaemia."
+            },
+            {
+              "label": "Left bundle branch block",
+              "value": "QRS **over 120 ms**, **broad notched or monophasic R in I, aVL, V5–V6**, **deep S in V1–V2**, **absent septal Q waves in the lateral leads**, and appropriate discordance — the ST segment and T wave point **opposite** to the main QRS deflection. Almost always signifies underlying structural heart disease."
+            },
+            {
+              "label": "Why LBBB matters more than RBBB",
+              "value": "Left bundle branch block **reverses the normal direction of septal depolarisation**, which distorts both the QRS and everything that follows it. **ST segments and T waves cannot be interpreted normally**, so LBBB conceals ischaemia — and this is the single commonest reason an infarct is missed on the ECG."
+            },
+            {
+              "label": "Sgarbossa criteria — finding infarction inside an LBBB",
+              "value": "**Concordant ST elevation of 1 mm or more** in any lead — highly specific. **Concordant ST depression of 1 mm or more in V1–V3.** **Excessively discordant ST elevation**, defined by the modified criteria as an ST/S ratio of ≤ −0.25. **They rule in, not out** — a negative Sgarbossa does not exclude infarction, so a convincing history still warrants urgent assessment."
+            },
+            {
+              "label": "Is new LBBB a STEMI equivalent?",
+              "value": "**No longer automatically.** Older teaching treated new or presumed-new LBBB as a STEMI equivalent, but current guidance treats it as it would any suspected ACS, with the **Sgarbossa criteria and clinical picture** driving the decision on urgent reperfusion. In practice, ischaemic symptoms with a new LBBB and haemodynamic instability still warrant immediate cardiology involvement."
+            },
+            {
+              "label": "Fascicular and multifascicular block",
+              "value": "The left bundle divides into anterior and posterior fascicles. **Left anterior fascicular block → left axis deviation**; **left posterior fascicular block → right axis deviation** (rarer, and its supply is more robust). **Bifascicular block** is RBBB plus a fascicular block. **Trifascicular block** adds first degree AV block — an indication that conduction is failing broadly, with a real risk of progression to complete block."
+            },
+            {
+              "label": "Reading the AV blocks",
+              "value": "Measure the PR interval across several beats and ask what it is doing. **Constant and long, all conducted** — first degree. **Lengthening, then a drop** — Mobitz I. **Constant, then a sudden drop** — Mobitz II. **No relationship at all between P and QRS** — complete block. Count the P waves and the QRS complexes separately; the mismatch is the diagnosis."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "RBBB",
+              "LBBB"
+            ],
+            "rows": [
+              [
+                "V1",
+                "**rSR′ — M shape**",
+                "**Deep S — W shape**"
+              ],
+              [
+                "V6",
+                "**Slurred S — W shape**",
+                "**Broad R — M shape**"
+              ],
+              [
+                "QRS",
+                "Over 120 ms",
+                "Over 120 ms"
+              ],
+              [
+                "Septal Q in I, V6",
+                "Preserved",
+                "**Absent**"
+              ],
+              [
+                "Significance",
+                "Often benign; PE, ASD, cor pulmonale",
+                "**Usually structural heart disease**"
+              ],
+              [
+                "ST interpretation",
+                "Usable with care",
+                "**Unreliable — use Sgarbossa**"
+              ]
+            ]
+          },
+          "warning": "**A new left bundle branch block in a patient with chest pain deserves cardiology involvement even when the ST segments look unremarkable** — appropriate discordance can mask a substantial infarct, and the Sgarbossa criteria are specific but insensitive. The mirror-image error is also common: **treating chronic LBBB as an emergency**. Compare with an old ECG whenever one exists; that single comparison resolves more of these than any criterion.",
+          "tags": [
+            "disc:clinical",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "cardiac-ecg-basics",
+            "mi-ecg-evolution",
+            "myocardial-infarction",
+            "bradyarrhythmias",
+            "ecg-arrhythmia-recognition",
+            "ecg-chamber-and-metabolic"
+          ]
+        },
+        {
+          "id": "ecg-arrhythmia-recognition",
+          "title": "Recognising arrhythmia on the ECG",
+          "subtitle": "a fixed order of questions, every time",
+          "aka": [
+            "arrhythmia recognition",
+            "rate rhythm axis",
+            "AV dissociation",
+            "capture beat",
+            "fusion beat",
+            "sawtooth",
+            "flutter waves",
+            "delta wave",
+            "short PR",
+            "WPW",
+            "Brugada",
+            "long QT",
+            "QTc",
+            "Bazett",
+            "concordance",
+            "irregularly irregular"
+          ],
+          "status": {
+            "label": "CLINICAL",
+            "tone": "teal"
+          },
+          "summary": "Rate, rhythm, P waves, PR, QRS width. In that order, always.",
+          "facts": [
+            {
+              "label": "The order of questions",
+              "value": "**1. Rate.** **2. Regular or irregular?** **3. Are there P waves, and is there one before every QRS?** **4. What is the PR interval doing?** **5. Is the QRS narrow or broad?** Asked in that order, this identifies almost every rhythm without pattern recognition — which matters at 3 am when pattern recognition fails."
+            },
+            {
+              "label": "Calculating rate",
+              "value": "**300 divided by the number of large squares between R waves** for a regular rhythm. For an irregular one, **count the QRS complexes on a 10-second rhythm strip and multiply by 6**. A standard strip at 25 mm/s: one large square is 0.2 s, one small square 0.04 s."
+            },
+            {
+              "label": "Normal intervals",
+              "value": "**PR 120–200 ms** (3–5 small squares). **QRS under 120 ms** (3 small squares). **QTc under 440 ms in men, under 460 ms in women**, using Bazett's formula — QT divided by the square root of the RR interval in seconds. QTc over 500 ms carries a meaningful risk of torsades."
+            },
+            {
+              "label": "Atrial fibrillation",
+              "value": "**Irregularly irregular with no discernible P waves** and a chaotic fibrillatory baseline. The single most reliable feature is the irregularity — measure several RR intervals and confirm none repeat. Rate depends entirely on AV nodal conduction."
+            },
+            {
+              "label": "Atrial flutter",
+              "value": "**Sawtooth flutter waves, best seen in II, III, aVF and V1, at an atrial rate near 300.** Conduction is usually a fixed ratio, so **2:1 gives a ventricular rate near 150** and 4:1 near 75. **Any regular narrow tachycardia at almost exactly 150 should raise flutter**, and vagal manoeuvres or adenosine will unmask the waves."
+            },
+            {
+              "label": "Distinguishing VT from SVT with aberrancy",
+              "value": "Features favouring **ventricular tachycardia**: **AV dissociation** — independent P waves marching through; **capture beats** — an occasional normal narrow complex; **fusion beats** — a hybrid; **QRS over 160 ms**; **extreme axis deviation** (northwest axis); and **precordial concordance**, where all chest leads point the same way. Any one of these is strong evidence."
+            },
+            {
+              "label": "Wolff–Parkinson–White",
+              "value": "**Short PR under 120 ms, a delta wave** — a slurred upstroke to the QRS — and a **widened QRS**. It reflects an accessory pathway pre-exciting the ventricle. It matters mainly because of what must **not** be given if the patient develops atrial fibrillation: any AV nodal blocking drug."
+            },
+            {
+              "label": "Patterns not to miss",
+              "value": "**Brugada** — coved ST elevation in V1–V2 with an incomplete RBBB pattern; a cause of sudden cardiac death in a structurally normal heart. **Long QT** — congenital or drug-induced, predisposing to torsades. **Arrhythmogenic right ventricular cardiomyopathy** — epsilon waves and T inversion in V1–V3 in a young patient with syncope on exertion."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Rhythm",
+              "Rate",
+              "Regularity",
+              "P waves",
+              "QRS"
+            ],
+            "rows": [
+              [
+                "Sinus rhythm",
+                "60–100",
+                "Regular",
+                "One before every QRS",
+                "Narrow"
+              ],
+              [
+                "**Atrial fibrillation**",
+                "Variable",
+                "**Irregularly irregular**",
+                "**Absent**",
+                "Narrow"
+              ],
+              [
+                "**Atrial flutter**",
+                "Often **150** at 2:1",
+                "Regular",
+                "**Sawtooth at 300**",
+                "Narrow"
+              ],
+              [
+                "**SVT (AVNRT)**",
+                "150–250",
+                "Regular",
+                "Hidden or retrograde",
+                "Narrow"
+              ],
+              [
+                "**Ventricular tachycardia**",
+                "100–250",
+                "Regular",
+                "**Dissociated**",
+                "**Broad**"
+              ],
+              [
+                "**Ventricular fibrillation**",
+                "Chaotic",
+                "**None**",
+                "None",
+                "None identifiable"
+              ],
+              [
+                "**Torsades de pointes**",
+                "200–250",
+                "Polymorphic",
+                "None",
+                "**Broad, twisting axis**"
+              ]
+            ]
+          },
+          "warning": "**A broad-complex tachycardia is ventricular tachycardia until proven otherwise**, and in a patient with prior infarction or known ischaemic heart disease the probability exceeds 90%. Diagnosing SVT with aberrancy is a decision to be made by someone who can be wrong safely — the cost of treating VT as SVT is far higher than the reverse. Note too that **haemodynamic stability does not distinguish them**: a well-looking patient with a broad regular tachycardia at 180 is still in VT until an expert says otherwise.",
+          "tags": [
+            "disc:clinical",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "cardiac-ecg-basics",
+            "tachyarrhythmias",
+            "atrial-fibrillation",
+            "bradyarrhythmias",
+            "ecg-conduction-blocks",
+            "antiarrhythmics",
+            "cardiac-arrest"
+          ]
+        },
+        {
+          "id": "ecg-chamber-and-metabolic",
+          "title": "Hypertrophy, metabolic and other ECG patterns",
+          "subtitle": "what the ECG says about chambers, electrolytes and drugs",
+          "aka": [
+            "left ventricular hypertrophy",
+            "LVH",
+            "right ventricular hypertrophy",
+            "RVH",
+            "Sokolow-Lyon",
+            "strain pattern",
+            "P pulmonale",
+            "P mitrale",
+            "peaked T waves",
+            "U wave",
+            "Osborn wave",
+            "J wave",
+            "reverse tick",
+            "digoxin effect",
+            "S1Q3T3",
+            "pericarditis ECG",
+            "PR depression",
+            "electrical alternans",
+            "pacing spike",
+            "low voltage"
+          ],
+          "status": {
+            "label": "CLINICAL",
+            "tone": "teal"
+          },
+          "summary": "The ECG reports on chamber size, electrolytes, drugs and temperature.",
+          "facts": [
+            {
+              "label": "Left ventricular hypertrophy",
+              "value": "**Sokolow–Lyon: the S wave in V1 plus the R wave in V5 or V6 exceeding 35 mm.** Supporting features are left axis deviation, delayed R wave progression, and a **strain pattern** — downsloping ST depression with asymmetric T inversion in the lateral leads. Voltage criteria are **insensitive**, and falsely positive in thin young people with a close chest wall."
+            },
+            {
+              "label": "Right ventricular hypertrophy",
+              "value": "**Dominant R wave in V1**, right axis deviation, deep S waves in V5–V6, and right-sided strain with T inversion in V1–V3. Causes are pulmonary hypertension, pulmonary stenosis, chronic lung disease and a longstanding left-to-right shunt."
+            },
+            {
+              "label": "Atrial abnormality",
+              "value": "**P pulmonale** — a tall peaked P wave over 2.5 mm in lead II, indicating **right** atrial enlargement. **P mitrale** — a broad bifid P wave over 120 ms in lead II, indicating **left** atrial enlargement, classically in mitral stenosis."
+            },
+            {
+              "label": "Potassium",
+              "value": "**High: tall peaked T waves → flattened P → widened QRS → sine wave.** **Low: flattened T waves, ST depression, prominent U waves**, and a long QU interval predisposing to torsades. The U wave is the giveaway — a small deflection after the T, best seen in the precordial leads."
+            },
+            {
+              "label": "Calcium",
+              "value": "**Hypocalcaemia prolongs the QT. Hypercalcaemia shortens it.** Both act largely on the ST segment rather than the T wave itself, so the T looks normal while its position shifts."
+            },
+            {
+              "label": "Pericarditis",
+              "value": "**Widespread concave (saddle-shaped) ST elevation** across multiple territories, **PR segment depression**, and — the most specific sign — **PR elevation and ST depression in aVR**. The key discriminator from infarction: pericarditis **does not respect a coronary territory** and shows **no reciprocal change**."
+            },
+            {
+              "label": "Pulmonary embolism",
+              "value": "The commonest ECG finding is **sinus tachycardia**, and a normal ECG is common. **S1Q3T3** — a deep S in I, a Q wave and inverted T in III — is the classic pattern but appears in well under a fifth of cases. **T wave inversion in V1–V4** reflecting right heart strain is more frequent and more useful. The ECG neither rules PE in nor out."
+            },
+            {
+              "label": "Drugs and temperature",
+              "value": "**Digoxin effect** — downsloping 'reverse tick' ST depression with a shortened QT, a sign of *use*, not toxicity; **digoxin toxicity** causes almost any arrhythmia, classically atrial tachycardia with block or bidirectional VT. **Hypothermia** — **J (Osborn) waves**, a positive deflection at the J point, with bradycardia and a long QT."
+            },
+            {
+              "label": "Low voltage and electrical alternans",
+              "value": "**Low voltage** — under 5 mm in the limb leads or 10 mm in the chest leads — occurs with pericardial effusion, obesity, emphysema, and infiltrative disease. **Electrical alternans**, beat-to-beat QRS amplitude variation, is specific for a large effusion with the heart swinging in the fluid, and **with hypotension it means tamponade**."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Finding",
+              "Pattern",
+              "Think of"
+            ],
+            "rows": [
+              [
+                "**Tall peaked T**",
+                "Narrow, symmetric, tented",
+                "**Hyperkalaemia**"
+              ],
+              [
+                "**U wave**",
+                "Deflection after the T",
+                "**Hypokalaemia**"
+              ],
+              [
+                "Prolonged QT",
+                "QTc over 440 / 460 ms",
+                "Hypocalcaemia, hypokalaemia, drugs, congenital"
+              ],
+              [
+                "Short QT",
+                "—",
+                "**Hypercalcaemia**, digoxin"
+              ],
+              [
+                "**Widespread saddle ST elevation**",
+                "Concave, **PR depression**, no reciprocal change",
+                "**Pericarditis**"
+              ],
+              [
+                "**J (Osborn) wave**",
+                "Notch at the J point",
+                "**Hypothermia**"
+              ],
+              [
+                "Reverse tick ST depression",
+                "Downsloping, short QT",
+                "**Digoxin effect** — not toxicity"
+              ],
+              [
+                "**Electrical alternans**",
+                "Alternating QRS amplitude",
+                "**Large effusion — tamponade if hypotensive**"
+              ],
+              [
+                "S1Q3T3",
+                "S in I, Q and inverted T in III",
+                "Pulmonary embolism — **uncommon and non-specific**"
+              ]
+            ]
+          },
+          "warning": "**Widespread ST elevation is not automatically pericarditis, and localised ST elevation is not automatically infarction.** The discriminators are territory and reciprocal change: infarction respects a coronary territory and produces reciprocal depression elsewhere; pericarditis does neither and depresses the PR segment. Getting this wrong in either direction is harmful — anticoagulating pericarditis, or sending an infarct home with ibuprofen. Where doubt remains, **the troponin, the echocardiogram and a previous ECG resolve it far more reliably than the trace alone.**",
+          "tags": [
+            "disc:clinical",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "cardiac-ecg-basics",
+            "mi-ecg-evolution",
+            "ecg-conduction-blocks",
+            "electrolyte-emergencies",
+            "cardiac-tamponade",
+            "digoxin",
+            "cardiomyopathies",
+            "congenital-heart-disease"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1033,6 +1033,251 @@
             "heart-failure",
             "cardiac-cycle"
           ]
+        },
+        {
+          "id": "tachyarrhythmias",
+          "title": "Tachyarrhythmias",
+          "subtitle": "narrow or broad · regular or irregular",
+          "aka": [
+            "tachyarrhythmia",
+            "tachycardia",
+            "SVT",
+            "supraventricular tachycardia",
+            "AVNRT",
+            "atrial flutter",
+            "ventricular tachycardia",
+            "VT",
+            "ventricular fibrillation",
+            "VF",
+            "torsades de pointes",
+            "adenosine",
+            "synchronised cardioversion",
+            "vagal manoeuvre",
+            "Valsalva",
+            "WPW",
+            "Wolff-Parkinson-White",
+            "pre-excited AF",
+            "capture beat",
+            "fusion beat"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Two questions sort almost all of them: QRS width, and regularity.",
+          "facts": [
+            {
+              "label": "The two questions",
+              "value": "**Is the QRS narrow or broad?** Narrow means the ventricles are being activated through the normal conducting system, so the origin is supraventricular. Broad means it is not — ventricular in origin, or supraventricular with aberrancy. **Is it regular or irregular?** Those two answers place almost every tachyarrhythmia."
+            },
+            {
+              "label": "The overriding question — is the patient stable?",
+              "value": "**Adverse features: shock, syncope, myocardial ischaemia, or heart failure.** Any of them, and the answer is **synchronised DC cardioversion**, not a drug. Sedate if conscious. Chemical cardioversion is for the stable patient with time."
+            },
+            {
+              "label": "Why cardioversion must be synchronised",
+              "value": "The shock is timed to the R wave. An **unsynchronised** shock landing on the T wave — the vulnerable period of repolarisation — can precipitate **ventricular fibrillation**. The exception is VF and pulseless VT, where there is no organised R wave to synchronise to and the shock is deliberately unsynchronised."
+            },
+            {
+              "label": "Supraventricular tachycardia",
+              "value": "Regular, narrow, **150–250 per minute**, abrupt onset and offset. Usually **AV nodal re-entry**. Treat with **vagal manoeuvres first** — the modified Valsalva, with legs raised at the end, is substantially more effective than the standard version — then **adenosine 6 mg rapid IV push with a flush, escalating to 12 mg**."
+            },
+            {
+              "label": "Atrial flutter",
+              "value": "**Sawtooth flutter waves at about 300 per minute**, conducting in a fixed ratio. **2:1 conduction gives a ventricular rate close to 150** — so a regular narrow tachycardia at exactly 150 is flutter until proven otherwise. Adenosine will not usually cardiovert it, but transient AV block **unmasks the flutter waves**, which is diagnostically useful."
+            },
+            {
+              "label": "Ventricular tachycardia",
+              "value": "Broad and regular. Features favouring VT over SVT with aberrancy: **AV dissociation**, **capture and fusion beats**, QRS over 160 ms, **extreme axis deviation**, and **concordance** across the precordial leads. In the stable patient, **amiodarone 300 mg IV over 20–60 minutes**; if unstable, synchronised cardioversion."
+            },
+            {
+              "label": "Torsades de pointes",
+              "value": "Polymorphic VT with a **twisting axis**, occurring on a background of **prolonged QT**. Treat with **magnesium sulfate 2 g IV**, correct potassium, stop the offending drug, and consider overdrive pacing. Causes include class Ia and III antiarrhythmics, macrolides, antipsychotics, ondansetron, and hypokalaemia and hypomagnesaemia."
+            },
+            {
+              "label": "The single most important rule",
+              "value": "**A broad-complex tachycardia is ventricular tachycardia until proven otherwise** — and in a patient with known ischaemic heart disease or previous infarction, the probability is above 90%. Treating VT as SVT is far more dangerous than the reverse."
+            }
+          ],
+          "table": {
+            "cols": [
+              "QRS",
+              "Rhythm",
+              "Likely diagnosis",
+              "Stable-patient treatment"
+            ],
+            "rows": [
+              [
+                "**Narrow**",
+                "Regular",
+                "SVT (AVNRT), atrial flutter with fixed block",
+                "Vagal manoeuvres → **adenosine 6 then 12 mg**"
+              ],
+              [
+                "**Narrow**",
+                "**Irregular**",
+                "**Atrial fibrillation**, flutter with variable block, multifocal atrial tachycardia",
+                "Rate control — beta-blocker or diltiazem; anticoagulate"
+              ],
+              [
+                "**Broad**",
+                "Regular",
+                "**Ventricular tachycardia**, SVT with aberrancy",
+                "**Amiodarone 300 mg IV**"
+              ],
+              [
+                "**Broad**",
+                "**Irregular**",
+                "**Pre-excited AF**, polymorphic VT, **torsades**",
+                "**Expert help.** Torsades → magnesium. Pre-excited AF → cardioversion"
+              ]
+            ]
+          },
+          "warning": "**Verapamil given to a ventricular tachycardia mistaken for SVT causes profound hypotension and can be fatal.** If the complex is broad, do not reach for an AV nodal blocker on the assumption of aberrancy. The same logic applies with more force to **pre-excited atrial fibrillation in Wolff–Parkinson–White**: adenosine, verapamil, diltiazem, digoxin and beta-blockers all block the AV node preferentially, **driving conduction down the accessory pathway and precipitating ventricular fibrillation**. Irregular, broad and fast means expert help and electricity, not a drug from the usual list.",
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "atrial-fibrillation",
+            "bradyarrhythmias",
+            "cardiac-arrest",
+            "ecg-arrhythmia-recognition",
+            "antiarrhythmics",
+            "beta-blockers",
+            "calcium-channel-blockers",
+            "electrolyte-emergencies"
+          ]
+        },
+        {
+          "id": "bradyarrhythmias",
+          "title": "Bradyarrhythmias and heart block",
+          "subtitle": "when atropine works, and when it will not",
+          "aka": [
+            "bradycardia",
+            "bradyarrhythmia",
+            "sinus bradycardia",
+            "heart block",
+            "first degree heart block",
+            "Mobitz I",
+            "Wenckebach",
+            "Mobitz II",
+            "complete heart block",
+            "third degree block",
+            "atropine",
+            "transcutaneous pacing",
+            "isoprenaline",
+            "sick sinus syndrome",
+            "Stokes-Adams"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Where the block sits decides whether atropine helps at all.",
+          "facts": [
+            {
+              "label": "Definition and the real question",
+              "value": "A rate below 60. The question is never the number but **whether it is causing harm** — adverse features are **shock, syncope, myocardial ischaemia and heart failure**. An asymptomatic rate of 45 in an athlete needs nothing."
+            },
+            {
+              "label": "Where the block sits",
+              "value": "**Above the bundle of His** — AV nodal — is vagally innervated, responds to atropine, and has a reliable junctional escape at 40–60 with a narrow QRS. **Below the His** — infranodal — is not vagally innervated, **does not respond to atropine**, and escapes at 20–40 with a broad QRS. This single distinction drives management."
+            },
+            {
+              "label": "First degree",
+              "value": "PR over 200 ms, every beat conducted. Benign in isolation and needs no treatment."
+            },
+            {
+              "label": "Mobitz I (Wenckebach)",
+              "value": "**Progressive PR lengthening then a dropped QRS.** Usually AV nodal, often vagal or drug-related, and generally benign. **Responds to atropine.** Common after inferior infarction, where it is usually transient."
+            },
+            {
+              "label": "Mobitz II",
+              "value": "**Constant PR, then a sudden dropped QRS without warning.** Usually **infranodal** and therefore **does not respond reliably to atropine**. It progresses unpredictably to complete block and **needs pacing**."
+            },
+            {
+              "label": "Third degree (complete)",
+              "value": "**No relationship between P waves and QRS complexes** — atrial and ventricular activity are independent. The escape rhythm determines survival: narrow and 40–60 is junctional and relatively stable; **broad and 20–40 is ventricular and precarious**. Needs pacing."
+            },
+            {
+              "label": "Causes",
+              "value": "**Drugs** — beta-blockers, non-dihydropyridine calcium channel blockers, digoxin, amiodarone. **Ischaemia** — the right coronary supplies the AV node in about 90%, so **inferior infarction commonly causes block**. **Metabolic** — hyperkalaemia, hypothyroidism, hypothermia. **Raised intracranial pressure** via the Cushing reflex. **Degenerative** conduction disease in the elderly. Also vagal stimulation, including surgical traction on the peritoneum or eye."
+            },
+            {
+              "label": "Management ladder",
+              "value": "**Atropine 600 micrograms IV**, repeated to a maximum of **3 mg**. If ineffective or the block is infranodal: **transcutaneous pacing** — which needs analgesia and sedation, because it hurts — or an **isoprenaline or adrenaline infusion** as a bridge. Then **transvenous pacing** and cardiology."
+            },
+            {
+              "label": "Why atropine can make Mobitz II worse",
+              "value": "Atropine speeds the **sinus** node. In infranodal block the diseased tissue below cannot follow, so **more P waves arrive and a smaller proportion conduct** — the atrial rate rises while the ventricular rate falls or stays the same. Have pacing ready before giving it."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Block",
+              "ECG",
+              "Usual level",
+              "Atropine?",
+              "Pacing?"
+            ],
+            "rows": [
+              [
+                "First degree",
+                "PR over 200 ms, all conducted",
+                "AV node",
+                "Not needed",
+                "No"
+              ],
+              [
+                "**Mobitz I**",
+                "**PR lengthens, then a drop**",
+                "AV node",
+                "**Yes**",
+                "Rarely"
+              ],
+              [
+                "**Mobitz II**",
+                "**PR constant, sudden drop**",
+                "**Infranodal**",
+                "**Unreliable — may worsen**",
+                "**Yes**"
+              ],
+              [
+                "**Third degree**",
+                "**P and QRS independent**",
+                "Either",
+                "Only if narrow escape",
+                "**Yes**"
+              ],
+              [
+                "Sinus bradycardia",
+                "Normal P before every QRS, rate under 60",
+                "Sinus node",
+                "Yes if symptomatic",
+                "Rarely"
+              ]
+            ]
+          },
+          "warning": "**Bradycardia with a broad QRS should prompt an immediate potassium.** Hyperkalaemia produces bradycardia, conduction block and QRS widening, and it is treated with calcium and insulin–dextrose rather than atropine and pacing — pacing a hyperkalaemic heart often fails to capture until the potassium is corrected. Consider also **beta-blocker or calcium channel blocker overdose**, where high-dose insulin euglycaemic therapy and glucagon have a place, and **digoxin toxicity**, which needs digoxin-specific antibody rather than the usual ladder.",
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "tachyarrhythmias",
+            "cardiac-arrest",
+            "ecg-conduction-blocks",
+            "electrolyte-emergencies",
+            "beta-blockers",
+            "calcium-channel-blockers",
+            "digoxin",
+            "myocardial-infarction"
+          ]
         }
       ]
     },
@@ -1575,6 +1820,650 @@
             "dopamine",
             "beta-blockers",
             "nitrates"
+          ]
+        },
+        {
+          "id": "aortic-dissection",
+          "title": "Aortic dissection",
+          "subtitle": "Stanford A and B · the great mimic",
+          "aka": [
+            "aortic dissection",
+            "dissection",
+            "Stanford A",
+            "Stanford B",
+            "DeBakey",
+            "tearing chest pain",
+            "pulse deficit",
+            "intimal flap",
+            "aortic intramural haematoma",
+            "widened mediastinum",
+            "interarm blood pressure difference"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Blood splits the aortic media. Mortality rises about 1% per hour untreated.",
+          "facts": [
+            {
+              "label": "Mechanism",
+              "value": "An intimal tear lets blood enter the **media**, splitting it longitudinally to create a false lumen. The flap can occlude any branch it crosses — which is why dissection presents as almost any vascular catastrophe."
+            },
+            {
+              "label": "Stanford classification — the one that decides treatment",
+              "value": "**Type A involves the ascending aorta** regardless of where the tear is, and is a **surgical emergency**. **Type B does not**, and is managed medically unless complicated. Two thirds are type A."
+            },
+            {
+              "label": "Risk factors",
+              "value": "**Hypertension is present in about 70%** and is by far the commonest. Also **Marfan and Loeys–Dietz syndromes, bicuspid aortic valve, coarctation, Turner syndrome, vasculitis, cocaine or amphetamine use, pregnancy** (usually third trimester), and prior aortic surgery or instrumentation."
+            },
+            {
+              "label": "The pain",
+              "value": "**Sudden, maximal at onset, tearing or ripping, and it migrates** as the dissection propagates. Anterior chest pain suggests ascending; interscapular back pain suggests descending. Contrast with infarction, where the pain builds over minutes."
+            },
+            {
+              "label": "Signs worth hunting for",
+              "value": "**Blood pressure difference of over 20 mmHg between arms**, a pulse deficit, a **new early diastolic murmur of aortic regurgitation**, focal neurology, and hypotension or shock — which in a type A means tamponade until proven otherwise."
+            },
+            {
+              "label": "How branch occlusion presents",
+              "value": "Coronary — **inferior myocardial infarction**, because the right coronary is most often involved. Carotid — stroke. Spinal — paraplegia. Renal — anuria and refractory hypertension. Mesenteric — abdominal pain out of proportion. Iliac — a cold, pulseless leg."
+            },
+            {
+              "label": "Investigation",
+              "value": "**CT angiography of the whole aorta** is the test of choice in the stable patient. **Transoesophageal echocardiography** is preferred when the patient is too unstable to move, and answers the type A question at the bedside. A normal chest radiograph does **not** exclude it — the mediastinum is widened in only about 60%."
+            },
+            {
+              "label": "D-dimer's role, and its limits",
+              "value": "A **normal** D-dimer within 24 hours of onset makes dissection unlikely and can support ruling out in a genuinely low-risk patient. It is **not** a rule-in test, and a raised value means nothing on its own."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Stanford type A",
+              "Stanford type B"
+            ],
+            "rows": [
+              [
+                "Involves",
+                "**Ascending aorta**",
+                "Descending only, distal to left subclavian"
+              ],
+              [
+                "Proportion",
+                "About two thirds",
+                "About one third"
+              ],
+              [
+                "Treatment",
+                "**Emergency surgical repair**",
+                "Medical, unless complicated"
+              ],
+              [
+                "Complication if untreated",
+                "Tamponade, aortic regurgitation, coronary occlusion, stroke",
+                "Malperfusion, rupture, refractory pain or hypertension"
+              ],
+              [
+                "Intervention if complicated",
+                "—",
+                "**TEVAR** (thoracic endovascular repair)"
+              ]
+            ]
+          },
+          "flowLabel": "Immediate management — tap a step",
+          "flow": [
+            {
+              "step": "1",
+              "title": "Suspect it, and say so out loud",
+              "tone": "red",
+              "detail": "The diagnosis is missed because the presentation is borrowed from something else. **Tearing pain, unequal pulses, or an infarct pattern with an odd story — think of it before reaching for antiplatelets.**"
+            },
+            {
+              "step": "2",
+              "title": "Analgesia and monitoring",
+              "tone": "amber",
+              "detail": "Opioid analgesia, two large-bore cannulas, arterial line, and blood pressure measured in **both arms**. Cross-match. Involve cardiothoracic surgery immediately if type A is possible."
+            },
+            {
+              "step": "3",
+              "title": "Beta-blocker first — always",
+              "tone": "red",
+              "detail": "**Esmolol or labetalol** to a target heart rate around **60** and systolic **100–120 mmHg**. The aim is to reduce **dP/dt**, the rate of rise of aortic pressure, because shear force is what propagates the dissection."
+            },
+            {
+              "step": "4",
+              "title": "Vasodilator second, never first",
+              "tone": "red",
+              "detail": "Add sodium nitroprusside or GTN **only once rate control is established**. A vasodilator alone causes **reflex tachycardia, which raises dP/dt and extends the dissection.** The order is not a preference; it is the whole point."
+            },
+            {
+              "step": "5",
+              "title": "Definitive treatment",
+              "tone": "violet",
+              "detail": "**Type A — theatre.** **Type B — medical management**, with TEVAR reserved for rupture, malperfusion, or refractory pain or hypertension."
+            }
+          ],
+          "warning": "**Aortic dissection is the reason a STEMI diagnosis deserves five seconds of doubt.** A type A dissection occluding the right coronary produces a genuine inferior infarct with genuine ST elevation — and **thrombolysis or full anticoagulation in that patient is frequently fatal**. Before treating, ask: was the pain maximal at onset and tearing rather than crescendo? Is there a blood pressure difference between arms, a pulse deficit, a new diastolic murmur, or pain radiating between the scapulae? Any of those, and the patient needs imaging before an antithrombotic.",
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "myocardial-infarction",
+            "cardiac-tamponade",
+            "hypertensive-emergency",
+            "beta-blockers",
+            "nitrates",
+            "thrombolytics",
+            "abdominal-aorta",
+            "heart-sounds"
+          ]
+        },
+        {
+          "id": "cardiac-tamponade",
+          "title": "Cardiac tamponade",
+          "subtitle": "obstructive shock · a clinical diagnosis",
+          "aka": [
+            "cardiac tamponade",
+            "tamponade",
+            "pericardial effusion",
+            "Beck's triad",
+            "pulsus paradoxus",
+            "electrical alternans",
+            "pericardiocentesis",
+            "Kussmaul's sign",
+            "IVC plethora",
+            "diastolic collapse"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Pericardial fluid stops the heart filling. Speed of accumulation matters most.",
+          "facts": [
+            {
+              "label": "The physiology",
+              "value": "Fluid in the pericardial sac raises intrapericardial pressure above the filling pressure of the right heart. **Diastolic filling fails, stroke volume falls, and output is maintained only by tachycardia** until that too fails. It is obstructive shock — the pump is fine, it simply cannot fill."
+            },
+            {
+              "label": "Volume matters far less than rate",
+              "value": "The pericardium stretches slowly. **A rapidly accumulating 150 mL can tamponade; a chronic effusion of 1–2 L may not.** This is why a small traumatic haemopericardium kills and a large malignant effusion may be tolerated for weeks."
+            },
+            {
+              "label": "Beck's triad",
+              "value": "**Hypotension, raised JVP, and muffled heart sounds.** All three together are present in a minority — classically in acute traumatic tamponade. **Do not wait for the full triad**; it is a teaching device, not a screening tool."
+            },
+            {
+              "label": "Pulsus paradoxus",
+              "value": "An **inspiratory fall in systolic pressure of more than 10 mmHg**. It is not truly paradoxical, merely exaggerated: inspiration increases right heart filling, and in a fixed pericardial volume the septum bows left and compromises the left ventricle. **Absent in aortic regurgitation, ASD and severe hypotension.**"
+            },
+            {
+              "label": "Causes",
+              "value": "**Trauma** — penetrating chest injury, cardiac rupture after infarction, iatrogenic from central line, pacing wire or PCI. **Malignancy** — lung, breast, lymphoma. **Infection** — tuberculous, purulent. **Inflammatory** — post-infarction, uraemic, post-cardiotomy, connective tissue disease. **Aortic dissection** rupturing into the pericardium."
+            },
+            {
+              "label": "ECG findings",
+              "value": "**Sinus tachycardia** and **low voltage complexes**. **Electrical alternans** — beat-to-beat variation in QRS amplitude as the heart swings within the fluid — is specific but uncommon."
+            },
+            {
+              "label": "Echocardiography confirms it",
+              "value": "**Right atrial systolic collapse** (sensitive) and **right ventricular diastolic collapse** (specific), a **plethoric inferior vena cava that does not collapse with inspiration**, and exaggerated respiratory variation in mitral and tricuspid inflow. Echo also guides the needle."
+            },
+            {
+              "label": "Management",
+              "value": "**Pericardiocentesis is the definitive treatment** — echo-guided, subxiphoid or apical. **Cautious fluid** may buy time in the hypovolaemic patient by raising filling pressure above pericardial pressure. Inotropes are a poor substitute for drainage. Traumatic tamponade usually needs **surgical drainage or thoracotomy**, not a needle."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Feature",
+              "Tamponade",
+              "Constrictive pericarditis",
+              "Tension pneumothorax"
+            ],
+            "rows": [
+              [
+                "Onset",
+                "Minutes to days",
+                "Months to years",
+                "Minutes"
+              ],
+              [
+                "JVP",
+                "**Raised, prominent x descent, absent y**",
+                "Raised, **prominent y descent**",
+                "Raised"
+              ],
+              [
+                "Kussmaul's sign",
+                "Usually **absent**",
+                "**Present**",
+                "Variable"
+              ],
+              [
+                "Pulsus paradoxus",
+                "**Present**",
+                "Uncommon",
+                "May be present"
+              ],
+              [
+                "Trachea",
+                "Central",
+                "Central",
+                "**Deviated away**"
+              ],
+              [
+                "Breath sounds",
+                "Normal",
+                "Normal",
+                "**Absent on affected side**"
+              ],
+              [
+                "Treatment",
+                "**Pericardiocentesis**",
+                "Pericardiectomy",
+                "**Needle then intercostal catheter**"
+              ]
+            ]
+          },
+          "warning": "**Positive pressure ventilation can arrest a tamponading patient.** Intubation raises intrathoracic pressure and abolishes the negative-pressure filling the patient is depending on, and induction drugs remove the sympathetic drive holding them up. If intubation is unavoidable, **drain first if at all possible**, and have the operator scrubbed and ready if not. Equally: in penetrating chest trauma with shock, **do not delay drainage to arrange imaging** — the diagnosis is clinical and the treatment is mechanical.",
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "cardiogenic-shock",
+            "aortic-dissection",
+            "cardiac-arrest",
+            "heart-sounds",
+            "myocardial-infarction",
+            "cardiac-cycle"
+          ]
+        },
+        {
+          "id": "cardiac-arrest",
+          "title": "Cardiac arrest",
+          "subtitle": "ANZCOR basic and advanced life support",
+          "aka": [
+            "cardiac arrest",
+            "CPR",
+            "BLS",
+            "ACLS",
+            "ALS",
+            "ANZCOR",
+            "DRSABCD",
+            "defibrillation",
+            "ventricular fibrillation",
+            "pulseless VT",
+            "asystole",
+            "PEA",
+            "pulseless electrical activity",
+            "return of spontaneous circulation",
+            "ROSC",
+            "H's and T's",
+            "targeted temperature management"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Two questions only: is it shockable, and what caused it?",
+          "facts": [
+            {
+              "label": "Basic life support — DRSABCD",
+              "value": "**D**anger, **R**esponse, **S**end for help, **A**irway, **B**reathing, **C**PR, **D**efibrillation. Assess breathing and pulse together for **no more than 10 seconds**; if in doubt, start compressions."
+            },
+            {
+              "label": "Compressions are the intervention",
+              "value": "**Rate 100–120 per minute, depth 5–6 cm, full recoil, 30:2** with two rescuers and an unprotected airway; **continuous once intubated**, at 10 breaths per minute. **Minimise interruptions** — coronary perfusion pressure falls within seconds of stopping and takes several compressions to rebuild. Change compressor every two minutes."
+            },
+            {
+              "label": "The single branch point",
+              "value": "**Shockable — ventricular fibrillation and pulseless ventricular tachycardia. Non-shockable — asystole and pulseless electrical activity.** Everything else in the algorithm follows from which of the two you are in."
+            },
+            {
+              "label": "Shockable rhythm sequence",
+              "value": "**Defibrillate immediately** (200 J biphasic), then **two minutes of CPR before any rhythm check**. **Adrenaline 1 mg IV after the second shock**, then every second cycle — roughly every 4 minutes. **Amiodarone 300 mg IV after the third shock.**"
+            },
+            {
+              "label": "Non-shockable rhythm sequence",
+              "value": "**Adrenaline 1 mg IV immediately**, then every second cycle. No shock — defibrillating asystole achieves nothing and costs compression time. The entire yield here is in finding a reversible cause."
+            },
+            {
+              "label": "Why PEA is different",
+              "value": "There is organised electrical activity with no output, which means **there is usually a mechanical or metabolic cause and it is often fixable**. PEA is the rhythm where the H's and T's earn their keep, and where bedside echocardiography during the rhythm check changes management most often."
+            },
+            {
+              "label": "Mnemonic — the reversible causes",
+              "value": "**H's:** **H**ypoxia, **H**ypovolaemia, **H**ydrogen ion (acidosis), **H**yper- or hypokalaemia and other metabolic causes, **H**ypothermia. **T's:** **T**ension pneumothorax, **T**amponade, **T**oxins, **T**hrombosis (pulmonary), **T**hrombosis (coronary)."
+            },
+            {
+              "label": "Post-resuscitation care",
+              "value": "**Targeted temperature management** and active avoidance of fever. **Avoid hyperoxia** — titrate to SpO₂ 94–98% once ROSC is achieved, as excess oxygen worsens reperfusion injury. Maintain normocapnia, treat the cause, and consider urgent coronary angiography. **Do not prognosticate early**; neurological assessment is unreliable for at least 72 hours."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Shockable — VF / pulseless VT",
+              "Non-shockable — asystole / PEA"
+            ],
+            "rows": [
+              [
+                "First action",
+                "**Defibrillate 200 J biphasic**",
+                "**CPR and adrenaline**"
+              ],
+              [
+                "Adrenaline",
+                "1 mg **after the second shock**, then every 2nd cycle",
+                "1 mg **immediately**, then every 2nd cycle"
+              ],
+              [
+                "Antiarrhythmic",
+                "**Amiodarone 300 mg after the third shock**",
+                "None"
+              ],
+              [
+                "Rhythm check",
+                "Every 2 minutes",
+                "Every 2 minutes"
+              ],
+              [
+                "Prognosis",
+                "Better — especially if witnessed and bystander CPR given",
+                "Worse"
+              ],
+              [
+                "Where the effort goes",
+                "Early defibrillation, minimal pauses",
+                "**Finding the reversible cause**"
+              ]
+            ]
+          },
+          "warning": "Two habits cost lives. **Interrupting compressions** — for prolonged pulse checks, intubation attempts, or moving the patient — collapses coronary perfusion pressure that took a dozen compressions to build; charge the defibrillator *during* compressions and pause only to deliver the shock. And **treating the monitor instead of the patient**: asystole on one lead may be fine ventricular fibrillation, and a flat trace should prompt a check of leads, gain and connections before the rhythm is accepted. Adrenaline improves return of spontaneous circulation more reliably than it improves survival with good neurological outcome — **the reversible cause is where the real benefit is.**",
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "tachyarrhythmias",
+            "bradyarrhythmias",
+            "cardiogenic-shock",
+            "cardiac-tamponade",
+            "electrolyte-emergencies",
+            "adrenaline",
+            "antiarrhythmics",
+            "myocardial-infarction"
+          ]
+        },
+        {
+          "id": "electrolyte-emergencies",
+          "title": "Electrolyte emergencies",
+          "subtitle": "the disturbances that stop the heart",
+          "aka": [
+            "hyperkalaemia",
+            "hypokalaemia",
+            "hypocalcaemia",
+            "hypercalcaemia",
+            "hypomagnesaemia",
+            "peaked T waves",
+            "sine wave",
+            "U wave",
+            "calcium gluconate",
+            "insulin dextrose",
+            "resonium",
+            "sodium zirconium",
+            "torsades",
+            "electrolyte",
+            "potassium"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Potassium and magnesium kill fastest. Both are correctable in minutes.",
+          "facts": [
+            {
+              "label": "Hyperkalaemia — why it matters most",
+              "value": "It is **common, rapidly lethal and entirely reversible**. Rising extracellular potassium raises the resting membrane potential, inactivating sodium channels and slowing conduction until the ventricle fibrillates or arrests. **The ECG, not the number, drives urgency** — but a potassium above 6.5 mmol/L needs treatment whatever the trace shows."
+            },
+            {
+              "label": "The hyperkalaemic ECG sequence",
+              "value": "**Tall peaked T waves** → flattened P waves and prolonged PR → **widened QRS** → the QRS merging with the T as a **sine wave** → ventricular fibrillation or asystole. The progression is not reliably stepwise, and a patient can arrest without passing through every stage."
+            },
+            {
+              "label": "Treating hyperkalaemia — three separate jobs",
+              "value": "**1. Protect the myocardium — calcium gluconate 10% 10 mL IV** (or calcium chloride centrally), onset within minutes, lasting 30–60. **2. Shift it into cells — insulin 10 units with 50 mL of 50% dextrose**, and **salbutamol 10–20 mg nebulised**. **3. Remove it from the body — sodium zirconium or resonium, and dialysis**, which is the only reliable route in renal failure."
+            },
+            {
+              "label": "The point most often missed",
+              "value": "**Calcium does not lower the potassium at all.** It stabilises the membrane and buys perhaps an hour. Giving it and stopping there is a common and dangerous error — shifting and removal must follow, and the potassium must be rechecked, because the shifting agents wear off and the potassium returns."
+            },
+            {
+              "label": "Hypokalaemia",
+              "value": "**Flattened T waves, ST depression, prominent U waves**, and a long QU interval predisposing to **torsades de pointes**. Replace potassium — and **replace magnesium at the same time**, because hypokalaemia is refractory to correction while magnesium is low. Peripheral infusion should not exceed 10 mmol/hour."
+            },
+            {
+              "label": "Magnesium",
+              "value": "**Hypomagnesaemia causes torsades**, refractory hypokalaemia and refractory hypocalcaemia. **Magnesium sulfate 2 g IV is the treatment for torsades regardless of the measured level**, and it is worth giving early in any arrhythmia that will not settle."
+            },
+            {
+              "label": "Calcium",
+              "value": "**Hypocalcaemia prolongs the QT** and causes tetany, perioral paraesthesia, and Chvostek's and Trousseau's signs. **Hypercalcaemia shortens the QT** and presents with the stones, bones, groans and psychic moans of hyperparathyroidism or malignancy. Correct severe hypercalcaemia with saline rehydration first, then a bisphosphonate."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Disturbance",
+              "ECG",
+              "First action"
+            ],
+            "rows": [
+              [
+                "**Hyperkalaemia**",
+                "**Tall peaked T → wide QRS → sine wave**",
+                "**Calcium gluconate**, then insulin–dextrose and salbutamol, then removal"
+              ],
+              [
+                "Hypokalaemia",
+                "Flat T, ST depression, **U waves**, long QU",
+                "Replace potassium **and magnesium**"
+              ],
+              [
+                "Hypocalcaemia",
+                "**Prolonged QT**, tetany",
+                "Calcium gluconate if symptomatic"
+              ],
+              [
+                "Hypercalcaemia",
+                "**Short QT**",
+                "Saline rehydration, then bisphosphonate"
+              ],
+              [
+                "Hypomagnesaemia",
+                "Long QT, **torsades**",
+                "**Magnesium sulfate 2 g IV**"
+              ],
+              [
+                "Hypernatraemia / hyponatraemia",
+                "Non-specific",
+                "Correct **slowly** — rapid correction of chronic hyponatraemia causes osmotic demyelination"
+              ]
+            ]
+          },
+          "warning": "**A normal potassium on a haemolysed sample is not reassurance, and a raised one may not be real** — but never assume haemolysis in a patient with a suggestive ECG. Treat first, repeat the sample second. Note also that **calcium is not a treatment for hyperkalaemia so much as a stay of execution**; if the shifting and removal steps do not follow within the hour, the patient is exactly where they started. In chronic hyponatraemia, **correcting faster than about 8 mmol/L per 24 hours risks osmotic demyelination** — a devastating and entirely iatrogenic injury.",
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "cardiac-arrest",
+            "bradyarrhythmias",
+            "tachyarrhythmias",
+            "ecg-chamber-and-metabolic",
+            "digoxin",
+            "creatinine-clearance"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Congenital heart disease",
+      "entries": [
+        {
+          "id": "congenital-heart-disease",
+          "title": "Congenital heart disease",
+          "subtitle": "shunt direction decides everything",
+          "aka": [
+            "congenital heart disease",
+            "CHD",
+            "ASD",
+            "atrial septal defect",
+            "VSD",
+            "ventricular septal defect",
+            "PDA",
+            "patent ductus arteriosus",
+            "AVSD",
+            "tetralogy of Fallot",
+            "TOF",
+            "transposition of the great arteries",
+            "TGA",
+            "coarctation of the aorta",
+            "Ebstein anomaly",
+            "tricuspid atresia",
+            "Eisenmenger syndrome",
+            "cyanotic",
+            "acyanotic",
+            "tet spell",
+            "machinery murmur",
+            "fixed split second heart sound",
+            "duct-dependent"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Left-to-right floods the lungs. Right-to-left bypasses them and causes cyanosis.",
+          "facts": [
+            {
+              "label": "The organising principle",
+              "value": "**Left-to-right shunts are acyanotic** — oxygenated blood is recirculated through the lungs, which are flooded. **Right-to-left shunts are cyanotic** — deoxygenated blood bypasses the lungs and enters the systemic circulation. Almost every clinical feature follows from which of the two is happening."
+            },
+            {
+              "label": "Why left-to-right shunts present late",
+              "value": "Pulmonary vascular resistance is high at birth and falls over the first weeks. **The shunt only becomes significant as resistance falls**, which is why a VSD murmur may be absent on the newborn check and obvious at six weeks, and why these children present with failure to thrive and recurrent chest infections rather than at delivery."
+            },
+            {
+              "label": "Eisenmenger syndrome",
+              "value": "Sustained high pulmonary flow causes **irreversible pulmonary vascular remodelling**. Pulmonary pressure eventually exceeds systemic and **the shunt reverses to right-to-left** — the patient becomes cyanotic, and the lesion becomes inoperable. **This is the reason significant left-to-right shunts are closed early**, and the reason a late presentation must be assessed for reversibility before anyone considers surgery."
+            },
+            {
+              "label": "Duct-dependent lesions",
+              "value": "Some lesions survive only while the ductus arteriosus stays open — **transposition, critical coarctation, pulmonary atresia, hypoplastic left heart**. These collapse at 1–2 days as the duct closes. **Prostaglandin E1 keeps it open** and is the emergency treatment while surgery is arranged."
+            },
+            {
+              "label": "Atrial septal defect",
+              "value": "Often asymptomatic into adulthood. **A fixed, widely split second heart sound** is the classic sign — fixed because the right ventricular volume load is constant regardless of respiration. The murmur is an **ejection systolic murmur at the upper left sternal edge from increased flow across the pulmonary valve**, not from the defect itself."
+            },
+            {
+              "label": "Ventricular septal defect",
+              "value": "**The commonest congenital cardiac lesion.** A **harsh pansystolic murmur at the lower left sternal border**, often with a thrill. **The smaller the defect, the louder the murmur** — a large defect equalises pressures and may be nearly silent, which is a trap. Small ones frequently close spontaneously."
+            },
+            {
+              "label": "Patent ductus arteriosus",
+              "value": "A **continuous machinery murmur** below the left clavicle, with **bounding pulses and a wide pulse pressure**. Common in prematurity. Closed with **indomethacin or ibuprofen** in the neonate — the opposite pharmacology to prostaglandin, which keeps it open."
+            },
+            {
+              "label": "Tetralogy of Fallot",
+              "value": "The commonest **cyanotic** lesion beyond infancy. Four components: **pulmonary stenosis, ventricular septal defect, overriding aorta, right ventricular hypertrophy** — and the degree of pulmonary stenosis determines severity. **Tet spells** are acute hypercyanotic episodes relieved by squatting, which raises systemic vascular resistance and reduces right-to-left shunting."
+            },
+            {
+              "label": "Syndromic associations",
+              "value": "**Down syndrome → atrioventricular septal defect.** **Turner syndrome → coarctation of the aorta and bicuspid aortic valve.** **DiGeorge (22q11) → conotruncal anomalies** — truncus arteriosus, interrupted arch, tetralogy. **Marfan → aortic root dilatation and regurgitation.** **Congenital rubella → PDA and pulmonary stenosis.**"
+            }
+          ],
+          "table": {
+            "cols": [
+              "Lesion",
+              "Shunt",
+              "Murmur or sign",
+              "Key point"
+            ],
+            "rows": [
+              [
+                "**ASD**",
+                "L → R",
+                "**Fixed split S2**, ejection systolic at ULSE",
+                "Often silent until adulthood; paradoxical embolism"
+              ],
+              [
+                "**VSD**",
+                "L → R",
+                "**Harsh pansystolic at LLSE**, thrill",
+                "**Commonest lesion**; small defects are the loudest"
+              ],
+              [
+                "**PDA**",
+                "L → R",
+                "**Continuous machinery murmur**, bounding pulses",
+                "Indomethacin closes it; prostaglandin keeps it open"
+              ],
+              [
+                "AVSD",
+                "L → R",
+                "Features of ASD plus VSD",
+                "**Strongly associated with Down syndrome**"
+              ],
+              [
+                "**Tetralogy of Fallot**",
+                "**R → L**",
+                "Ejection systolic at ULSE, **single S2**",
+                "**Tet spells relieved by squatting**"
+              ],
+              [
+                "**TGA**",
+                "**R → L**",
+                "Often no murmur",
+                "**Cyanosis within hours; duct-dependent — needs prostaglandin**"
+              ],
+              [
+                "Coarctation",
+                "Obstructive",
+                "**Radiofemoral delay**, upper limb hypertension",
+                "Turner syndrome; rib notching on chest radiograph"
+              ],
+              [
+                "Pulmonary stenosis",
+                "Obstructive",
+                "Ejection systolic at ULSE, ejection click",
+                "Exertional dyspnoea, syncope"
+              ]
+            ]
+          },
+          "warning": "**Once Eisenmenger physiology is established, the shunt must never be closed** — the right ventricle depends on it to decompress, and closure causes acute right ventricular failure and death. These patients also tolerate **systemic vasodilatation extremely badly**: anything that drops systemic vascular resistance increases right-to-left shunting and deepens cyanosis, which makes anaesthesia genuinely high-risk. In duct-dependent lesions the reflex to give high-flow oxygen is also wrong — **oxygen is a pulmonary vasodilator and encourages ductal closure**, so it is titrated, not maximised, until the diagnosis is known.",
+          "tags": [
+            "disc:condition",
+            "sys:cardiovascular",
+            "high-yield"
+          ],
+          "links": [
+            "valvular-heart-disease",
+            "heart-sounds",
+            "heart-failure",
+            "cardiac-cycle",
+            "ecg-chamber-and-metabolic",
+            "cardiomyopathies"
           ]
         }
       ]

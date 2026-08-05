@@ -4,7 +4,7 @@ Read this first in a new session, then run `./tools/brief.sh`. Open `CONTENT.md`
 (the standard) and `MEDKB-SPEC.md` (the build spec) only when you need them — see
 **Working cheaply** below for why that matters.
 
-Last updated: August 2026 · **116 entries**
+Last updated: August 2026 · **126 entries**
 
 ---
 
@@ -32,15 +32,22 @@ then a backup, then the books.
 | Area | Entries | Files |
 |---|---|---|
 | Pharmacology — general, ANS, CVS, resp, GI, CNS, endocrine | 90 | `pharm-*.json` |
-| Conditions — cardiovascular | 9 | `cond-cvs.json` |
+| Conditions — cardiovascular | 16 | `cond-cvs.json` |
 | Anatomy — abdomen | 13 | `anat-abdo.json` + 13 Netter figures |
 | Physiology — cardiovascular | 2 | `physio-cvs.json` |
-| Clinical — cardiovascular | 2 | `clin-cvs.json` |
+| Clinical — cardiovascular | 5 | `clin-cvs.json` |
 | Pre-op guide | — | `preop.html`, standalone, sealed off |
 
 **Condition chapters built:** myocardial infarction, ECG evolution, cardiac biomarkers,
 heart failure, hypertension, atrial fibrillation, valvular heart disease,
-cardiomyopathies, cardiogenic shock.
+cardiomyopathies, cardiogenic shock, aortic dissection, cardiac tamponade,
+cardiac arrest, electrolyte emergencies, tachyarrhythmias, bradyarrhythmias and
+heart block, congenital heart disease.
+
+**ECG entries built (batch 7):** bundle branch and AV block, arrhythmia
+recognition, hypertrophy/metabolic/other patterns. These sit in `clin-cvs.json`
+alongside the near-empty `cardiac-ecg-basics`, which is now the odd one out and
+could absorb or hand off its table.
 
 **Anatomy chapters built:** regions of the abdomen, peritoneum, stomach, liver,
 gallbladder and biliary tree, pancreas, spleen, small intestine, large intestine,
@@ -68,10 +75,9 @@ fact whose label says what it is for. Eleven existing entries carry one.
 - 7564 mnemonics, 7565 case vignettes and 7566 rapid review carry **no new facts**;
   they restate the other slides. Per the standing decision on drill material they
   were not made into entries. The **mnemonics were harvested** instead — see below.
-- 7558 congenital heart disease, 7562 cardiac emergencies (tamponade, dissection,
-  arrest) and 7563 ECG patterns hold **real unbuilt content** and were deliberately
-  deferred when the batch was scoped down to the drug classes. **These are the
-  strongest remaining cardiology candidates** if the system is revisited.
+- 7558 congenital heart disease, 7562 cardiac emergencies and 7563 ECG patterns
+  were built in **batch 7** — ten entries. **Cardiology source material is now
+  fully worked through.**
 - 7567 femur is a lower-limb orphan, unrelated to cardiology.
 
 **Upper limb (33)** — bones (clavicle, scapula, humerus, radius, ulna, carpals), joints
