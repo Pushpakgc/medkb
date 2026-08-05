@@ -559,6 +559,854 @@
           }
         }
       ]
+    },
+    {
+      "title": "Arteries",
+      "entries": [
+        {
+          "id": "subclavian-artery",
+          "title": "Subclavian artery",
+          "subtitle": "three parts, divided by scalenus anterior",
+          "aka": [
+            "subclavian artery",
+            "scalenus anterior",
+            "vertebral artery",
+            "internal thoracic artery",
+            "thyrocervical trunk",
+            "costocervical trunk",
+            "dorsal scapular artery",
+            "brachiocephalic trunk",
+            "thoracic outlet syndrome",
+            "subclavian steal",
+            "VIT C and D"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Three parts, named by scalenus anterior. Most branches leave the first.",
+          "facts": [
+            {
+              "label": "Origin differs left and right",
+              "value": "The **right** subclavian arises from the **brachiocephalic trunk** behind the right sternoclavicular joint. The **left** arises **directly from the arch of the aorta**, so it is longer and has a thoracic course the right one lacks — which matters in aortic surgery and in coarctation."
+            },
+            {
+              "label": "The three parts",
+              "value": "Defined entirely by **scalenus anterior**. **First part** — from origin to the medial border of the muscle. **Second part** — behind the muscle. **Third part** — from its lateral border to the outer border of the first rib, where it becomes the **axillary artery**."
+            },
+            {
+              "label": "Mnemonic — the branches",
+              "value": "**VIT C and D** — **V**ertebral, **I**nternal thoracic, **T**hyrocervical trunk (all from the first part), **C**ostocervical trunk, and **D**orsal scapular. Four from the first part, and the rest beyond it."
+            },
+            {
+              "label": "Vertebral artery",
+              "value": "The first and largest branch, ascending to enter the **transverse foramen of C6** and running up to the foramen magnum to form the basilar artery. It is the reason a subclavian problem can present as a neurological one."
+            },
+            {
+              "label": "Subclavian steal syndrome",
+              "value": "**Proximal subclavian stenosis** — before the vertebral origin — causes **retrograde flow down the vertebral artery** to supply the arm. Exercising that arm draws blood away from the brainstem, producing **dizziness, visual disturbance or syncope on using the limb**, together with a blood pressure difference between arms and a delayed radial pulse."
+            },
+            {
+              "label": "Relations that make it dangerous",
+              "value": "The **brachial plexus lies posterior and superior** to the artery; the **subclavian vein lies anterior and inferior**, separated from it by scalenus anterior. The **apex of the lung and the cervical pleura** lie behind and below the first part — which is why subclavian central line insertion risks pneumothorax, and why supraclavicular injuries can involve both artery and plexus."
+            },
+            {
+              "label": "Why the third part is the vulnerable one",
+              "value": "It is the most superficial, lying in the floor of the posterior triangle **immediately behind the clavicle**. A displaced clavicular fracture or a penetrating supraclavicular wound reaches it directly, and it is also the part compressed in **thoracic outlet syndrome**, between the clavicle and the first rib."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Part",
+              "Position relative to scalenus anterior",
+              "Branches"
+            ],
+            "rows": [
+              [
+                "**First**",
+                "**Medial** to the muscle",
+                "**Vertebral, internal thoracic, thyrocervical trunk** — and the costocervical trunk on the left"
+              ],
+              [
+                "**Second**",
+                "**Behind** the muscle",
+                "**Costocervical trunk** (on the right)"
+              ],
+              [
+                "**Third**",
+                "**Lateral** to the muscle",
+                "Dorsal scapular artery, when present"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster places the **costocervical trunk in the first part** on both sides, and lists the **superior intercostal artery as a direct branch of the subclavian**. Neither is right as stated. The costocervical trunk classically arises from the **second part on the right** and the first part on the left — the asymmetry is the examinable point. And the **superior intercostal artery is a branch *of* the costocervical trunk**, not of the subclavian itself. Clinically: the artery, the brachial plexus and the pleural apex are within a couple of centimetres of one another behind the clavicle, so a supraclavicular injury is a vascular, neurological and respiratory problem until all three are excluded.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "axillary-artery",
+            "brachial-plexus",
+            "brachial-artery",
+            "abdominal-aorta"
+          ],
+          "image": {
+            "src": "./img/figures/fig-subclavian-artery.webp",
+            "caption": "The arteries of the upper limb in continuity, from the subclavian to the palmar arches. **Netter, *Atlas of Human Anatomy* — “Arteries and Nerves of Upper Limb: Anterior View”.**"
+          }
+        },
+        {
+          "id": "axillary-artery",
+          "title": "Axillary artery",
+          "subtitle": "three parts, divided by pectoralis minor · 1–2–3 branches",
+          "aka": [
+            "axillary artery",
+            "pectoralis minor",
+            "superior thoracic artery",
+            "thoracoacromial artery",
+            "lateral thoracic artery",
+            "subscapular artery",
+            "anterior circumflex humeral",
+            "posterior circumflex humeral",
+            "axillary pulse",
+            "scapular anastomosis",
+            "Screw The Lawyer Save A Patient"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Three parts by pectoralis minor, with one, two and three branches.",
+          "facts": [
+            {
+              "label": "Extent",
+              "value": "Begins at the **outer border of the first rib** as the continuation of the subclavian artery, and ends at the **lower border of teres major**, where it becomes the brachial artery. Two bony and muscular landmarks, both easy to find at operation."
+            },
+            {
+              "label": "The three parts and the 1–2–3 rule",
+              "value": "**Pectoralis minor** divides it. **First part** is medial to the muscle and gives **one** branch. **Second part** lies behind it and gives **two**. **Third part** is lateral and gives **three**. The count is the whole memory aid."
+            },
+            {
+              "label": "Mnemonic — the six branches",
+              "value": "**Screw The Lawyer, Save A Patient** — **S**uperior thoracic (1st part) · **T**horacoacromial, **L**ateral thoracic (2nd part) · **S**ubscapular, **A**nterior circumflex humeral, **P**osterior circumflex humeral (3rd part)."
+            },
+            {
+              "label": "The vein is medial, always",
+              "value": "The **axillary vein lies medial to the artery throughout its course**, and slightly anterior. That constancy is what makes the vein the target for axillary and infraclavicular central access, and it is why the artery is approached from the lateral side."
+            },
+            {
+              "label": "The cords wrap around the second part",
+              "value": "The lateral, medial and posterior cords of the brachial plexus **take their names from their position around the second part** of this artery. The relationship is the reason plexus and artery are injured together, and the basis of the infraclavicular block."
+            },
+            {
+              "label": "Posterior circumflex humeral artery",
+              "value": "Passes with the **axillary nerve through the quadrangular space**, around the surgical neck of the humerus. Both are therefore at risk from the same injuries — anterior shoulder dislocation and surgical neck fracture."
+            },
+            {
+              "label": "The scapular anastomosis",
+              "value": "A rich collateral network around the scapula — **suprascapular and dorsal scapular arteries** (from the subclavian) anastomosing with the **subscapular and circumflex scapular arteries** (from the axillary). It means the **third part can be ligated with the limb surviving**, whereas ligation between the thyrocervical trunk and the subscapular artery cuts the circuit and threatens the arm."
+            },
+            {
+              "label": "Where the pulse is",
+              "value": "Palpated **against the head of the humerus in the floor of the axilla**, with the arm slightly abducted. It is the pulse to check in a shocked patient when the radial is impalpable, and in suspected axillary or brachial injury."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Part",
+              "Relation to pectoralis minor",
+              "Branches",
+              "Named branches"
+            ],
+            "rows": [
+              [
+                "**First**",
+                "Medial",
+                "**1**",
+                "Superior thoracic"
+              ],
+              [
+                "**Second**",
+                "**Behind**",
+                "**2**",
+                "Thoracoacromial, lateral thoracic"
+              ],
+              [
+                "**Third**",
+                "Lateral",
+                "**3**",
+                "**Subscapular** (largest), anterior and posterior circumflex humeral"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster's relations table places the **axillary vein posterior** to the artery in the second and third parts. The **vein is medial throughout**, lying slightly anterior — that is the constant relation, and mistaking it inverts the approach for both vascular control and central access. Two clinical points follow from the anatomy. **Lateral thoracic artery** supplies the breast and is encountered in axillary clearance. And the **third part is the site of the axillary pulse and of the classic injury from anterior shoulder dislocation** — the same mechanism that injures the axillary nerve, so check both.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "subclavian-artery",
+            "brachial-artery",
+            "axillary-nerve",
+            "brachial-plexus",
+            "rotator-cuff"
+          ],
+          "image": {
+            "src": "./img/figures/fig-axillary-artery.webp",
+            "caption": "The axillary artery, its six branches, and the scapular anastomosis that lets the third part be ligated safely. **Netter, *Atlas of Human Anatomy* — “Axillary Artery and Anastomoses Around Scapula”.**"
+          }
+        },
+        {
+          "id": "brachial-artery",
+          "title": "Brachial artery",
+          "subtitle": "the main artery of the arm · 3–2–2 branches",
+          "aka": [
+            "brachial artery",
+            "profunda brachii",
+            "deep brachial artery",
+            "superior ulnar collateral",
+            "inferior ulnar collateral",
+            "middle collateral artery",
+            "blood pressure measurement",
+            "supracondylar fracture",
+            "Volkmann's ischaemic contracture",
+            "bicipital aponeurosis",
+            "brachial pulse"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Runs with the median nerve, divides at the neck of the radius.",
+          "facts": [
+            {
+              "label": "Course",
+              "value": "Begins at the **lower border of teres major** as the continuation of the axillary artery, runs down the **medial side of the arm**, crosses in front of the medial epicondyle to lie in the cubital fossa, and **divides at the level of the neck of the radius** into the radial and ulnar arteries."
+            },
+            {
+              "label": "Its relationship with the median nerve",
+              "value": "The median nerve starts **lateral** to the artery in the upper arm, **crosses in front of it** at about mid-humerus, and lies **medial** to it in the cubital fossa. Knowing which side the nerve is on at which level is what keeps it safe during exposure."
+            },
+            {
+              "label": "In the cubital fossa",
+              "value": "The artery lies **medial to the biceps tendon and lateral to the median nerve**, deep to the **bicipital aponeurosis**. That aponeurosis is the structure that protects the artery from a careless venepuncture needle — and the reason a mistaken arterial puncture there is possible but uncommon."
+            },
+            {
+              "label": "Mnemonic — the branches, 3–2–2",
+              "value": "**Three collateral** — superior ulnar collateral, inferior ulnar collateral, middle collateral. **Two terminal** — radial and ulnar. **Two muscular** — profunda brachii and the nutrient artery to the humerus."
+            },
+            {
+              "label": "Profunda brachii",
+              "value": "The largest branch, arising high and accompanying the **radial nerve in the spiral groove**. The pairing is why a humeral shaft fracture threatens both, and why radial nerve palsy and deep arterial injury travel together."
+            },
+            {
+              "label": "The anastomosis around the elbow",
+              "value": "The collateral branches anastomose with the recurrent branches of the radial and ulnar arteries — **superior ulnar collateral with posterior ulnar recurrent, inferior ulnar collateral with anterior ulnar recurrent**, and the middle collateral with the radial recurrent. This network is why the forearm can survive ligation of the brachial artery **below** the profunda origin, and why ligation **above** it is far more dangerous."
+            },
+            {
+              "label": "Where the pulse is",
+              "value": "**Medial to the biceps tendon in the cubital fossa**, and in the upper arm along the medial border of biceps. It is the **auscultation point for blood pressure**, and the pulse checked in infant resuscitation, where the carotid is impractical."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Branch",
+              "Type",
+              "Note"
+            ],
+            "rows": [
+              [
+                "**Profunda brachii**",
+                "Muscular",
+                "**Accompanies the radial nerve in the spiral groove**"
+              ],
+              [
+                "Superior ulnar collateral",
+                "Collateral",
+                "Descends with the ulnar nerve to the elbow"
+              ],
+              [
+                "Inferior ulnar collateral",
+                "Collateral",
+                "Anastomoses with the anterior ulnar recurrent"
+              ],
+              [
+                "Middle collateral",
+                "Collateral",
+                "From profunda brachii; posterior compartment"
+              ],
+              [
+                "Nutrient artery",
+                "Muscular",
+                "Enters the nutrient foramen of the humerus"
+              ],
+              [
+                "**Radial artery**",
+                "**Terminal**",
+                "Lateral — at the neck of the radius"
+              ],
+              [
+                "**Ulnar artery**",
+                "**Terminal**",
+                "Medial — the larger of the two"
+              ]
+            ]
+          },
+          "warning": "**Supracondylar fracture of the humerus is the classic brachial artery injury**, and the combination that must be looked for is **arterial and nerve injury together** — the median nerve, and particularly its anterior interosseous branch, runs with the artery. Check the radial pulse, capillary refill, and above all for **pain on passive extension of the fingers**, which is the earliest sign of a forearm **compartment syndrome**. Untreated it becomes **Volkmann's ischaemic contracture** — a permanently clawed, fibrotic forearm from muscle necrosis. A pink, warm hand with an absent pulse still needs urgent vascular assessment; collateral flow can preserve appearance while the muscle compartment dies.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "axillary-artery",
+            "radial-artery",
+            "ulnar-artery",
+            "cubital-fossa",
+            "median-nerve",
+            "radial-nerve"
+          ]
+        },
+        {
+          "id": "radial-artery",
+          "title": "Radial artery",
+          "subtitle": "the lateral forearm artery · pulse, ABG and the snuff box",
+          "aka": [
+            "radial artery",
+            "radial pulse",
+            "Allen's test",
+            "modified Allen test",
+            "arterial blood gas",
+            "arterial line",
+            "radial forearm free flap",
+            "deep palmar arch",
+            "princeps pollicis",
+            "arteriovenous fistula",
+            "transradial access"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Smaller terminal branch of brachial. The most cannulated artery in medicine.",
+          "facts": [
+            {
+              "label": "Course",
+              "value": "Arises in the cubital fossa where the **brachial artery divides at the neck of the radius**. Runs down the **lateral forearm between brachioradialis and flexor carpi radialis**, lies superficially at the wrist against the distal radius, then **winds dorsally through the anatomical snuff box**, passes between the two heads of the first dorsal interosseous, and enters the palm to complete the **deep palmar arch**."
+            },
+            {
+              "label": "Why the pulse is where it is",
+              "value": "At the wrist it lies between the tendon of **flexor carpi radialis medially and the styloid process of the radius laterally**, covered only by skin and fascia, with bone directly behind it. Superficial, compressible against something hard — the two requirements for a palpable pulse and for arterial puncture."
+            },
+            {
+              "label": "The deep arch is radial, the superficial arch is ulnar",
+              "value": "The **radial artery mainly forms the deep palmar arch**; the **ulnar artery mainly forms the superficial palmar arch**. Each is completed by a contribution from the other, and that dual supply is the entire reason the hand tolerates loss of one vessel."
+            },
+            {
+              "label": "Allen's test",
+              "value": "Compress both radial and ulnar arteries, have the patient clench and open the fist until the palm blanches, then **release the ulnar artery alone**. Colour should return within **5–10 seconds**, confirming the ulnar supply and the palmar arches can perfuse the hand alone. It is performed before radial arterial line insertion, arterial blood gas sampling, radial artery harvest and transradial catheterisation."
+            },
+            {
+              "label": "Branches",
+              "value": "In the forearm — **radial recurrent** (to the elbow anastomosis), muscular branches, and the **palmar carpal branch**. At the wrist — the **superficial palmar branch**, which contributes to the superficial arch. In the hand — the **dorsal carpal branch**, **princeps pollicis** to the thumb, **radialis indicis** to the index finger, and the deep palmar arch itself."
+            },
+            {
+              "label": "Uses",
+              "value": "**Arterial blood gas sampling and arterial line insertion** — the default site. **Transradial coronary angiography**, now preferred over femoral access for its lower bleeding risk. **Radial forearm free flap** in reconstruction. And the **radial artery as a coronary bypass conduit**, where it outlasts a saphenous vein graft."
+            },
+            {
+              "label": "Nerve relation",
+              "value": "In the **upper forearm the superficial branch of the radial nerve lies lateral to the artery**; lower down the nerve leaves it to pass dorsally under brachioradialis. In the snuff box the nerve is **superficial to the artery** — which is why it is the structure injured by a badly placed cannula there."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Site",
+              "Relation",
+              "Clinical use"
+            ],
+            "rows": [
+              [
+                "Cubital fossa",
+                "Deep to brachioradialis",
+                "Origin at the neck of the radius"
+              ],
+              [
+                "Mid-forearm",
+                "Between brachioradialis and FCR; radial nerve lateral",
+                "Radial forearm flap harvest"
+              ],
+              [
+                "**Distal wrist**",
+                "**Lateral to FCR tendon, on the distal radius**",
+                "**Pulse, ABG, arterial line, transradial access**"
+              ],
+              [
+                "**Anatomical snuff box**",
+                "On scaphoid and trapezium, deep to EPL",
+                "Alternative puncture site; scaphoid relations"
+              ],
+              [
+                "Palm",
+                "Between the heads of the first dorsal interosseous",
+                "Completes the **deep palmar arch**"
+              ]
+            ]
+          },
+          "warning": "**Do the Allen test before you take the artery, not after.** An incomplete palmar arch is present in a meaningful minority, and in those people radial harvest or a thrombosed arterial line can cause **critical hand ischaemia**. The other recurring error is anatomical: the poster gives the radial artery's origin as being **at the lower border of teres major**, which is where the **brachial** artery begins — the radial artery arises further down, at the **neck of the radius**. Note also that **radial artery spasm is common** during transradial access and can mimic occlusion.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "brachial-artery",
+            "ulnar-artery",
+            "anatomical-snuff-box",
+            "cubital-fossa",
+            "radial-nerve"
+          ],
+          "image": {
+            "src": "./img/figures/fig-radial-artery.webp",
+            "caption": "The palmar arches — the deep arch from the radial artery, the superficial from the ulnar. **Netter, *Atlas of Human Anatomy* — “Arteries and Nerves of Hand: Palmar Views”.**"
+          }
+        },
+        {
+          "id": "ulnar-artery",
+          "title": "Ulnar artery",
+          "subtitle": "the larger terminal branch · superficial palmar arch",
+          "aka": [
+            "ulnar artery",
+            "ulnar pulse",
+            "common interosseous artery",
+            "anterior interosseous artery",
+            "posterior interosseous artery",
+            "superficial palmar arch",
+            "Guyon's canal",
+            "hypothenar hammer syndrome",
+            "ulnar recurrent"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "The larger terminal branch. Forms the superficial palmar arch.",
+          "facts": [
+            {
+              "label": "Course",
+              "value": "The **larger** of the two terminal branches of the brachial artery, arising at the neck of the radius. It passes **deep to the muscles of the common flexor origin**, runs down the medial forearm on flexor digitorum profundus, joins the **ulnar nerve in the middle third**, and enters the hand **superficial to the flexor retinaculum through Guyon's canal**, lateral to the nerve."
+            },
+            {
+              "label": "How it enters the forearm — and how it differs from the nerve",
+              "value": "The **ulnar artery passes deep to both heads of pronator teres**. The **median nerve passes between the two heads.** They are different routes through the same muscle, and confusing them is a common examination trap."
+            },
+            {
+              "label": "Common interosseous artery",
+              "value": "A short, large branch given off early, which divides almost immediately into the **anterior interosseous artery** (on the front of the interosseous membrane, with the anterior interosseous nerve) and the **posterior interosseous artery** (passing above the interosseous membrane into the extensor compartment). Together they supply the deep forearm."
+            },
+            {
+              "label": "Termination",
+              "value": "It crosses the flexor retinaculum and continues as the **superficial palmar arch**, which gives the **common palmar digital arteries** and therefore most of the blood supply to the fingers. A deep palmar branch completes the deep arch with the radial artery."
+            },
+            {
+              "label": "Where the pulse is",
+              "value": "On the **medial side of the wrist, lateral to the tendon of flexor carpi ulnaris** and just proximal to the pisiform. It is less reliably palpable than the radial pulse — an impalpable ulnar pulse in a well-perfused hand is common and not in itself abnormal."
+            },
+            {
+              "label": "Relation to the ulnar nerve",
+              "value": "In **Guyon's canal the artery lies lateral (radial) to the nerve**. Both pass superficial to the flexor retinaculum — which is what distinguishes the canal from the carpal tunnel beneath it, and why carpal tunnel release does not decompress the ulnar structures."
+            },
+            {
+              "label": "Hypothenar hammer syndrome",
+              "value": "Repeated blunt trauma to the hypothenar eminence — using the heel of the hand as a hammer, or vibrating tools — damages the ulnar artery where it lies over the hook of the hamate, causing **thrombosis or aneurysm** with digital ischaemia of the ring and little fingers. It is an occupational diagnosis that is easy to miss."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Radial artery",
+              "Ulnar artery"
+            ],
+            "rows": [
+              [
+                "Size",
+                "Smaller",
+                "**Larger**"
+              ],
+              [
+                "Course in forearm",
+                "Lateral, relatively superficial",
+                "**Medial, deep proximally**"
+              ],
+              [
+                "Companion nerve",
+                "Superficial branch of **radial** nerve",
+                "**Ulnar** nerve, in the middle third"
+              ],
+              [
+                "At the wrist",
+                "Lateral to FCR, on the radius",
+                "**Lateral to FCU, through Guyon's canal**"
+              ],
+              [
+                "Main arch formed",
+                "**Deep** palmar arch",
+                "**Superficial** palmar arch"
+              ],
+              [
+                "Chief clinical use",
+                "ABG, arterial line, transradial access",
+                "Assessed in **Allen's test**"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster lists the **superior ulnar collateral artery** among the branches of the ulnar artery. It is not — it is a branch of the **brachial** artery, which descends with the ulnar *nerve* to the elbow anastomosis. The ulnar artery's own recurrent branches are the **anterior and posterior ulnar recurrent** arteries. The poster also states that the ulnar artery **enters the forearm between the two heads of pronator teres**; it passes **deep to both heads** — passing between them is the route of the **median nerve**. Clinically, remember that the **superficial arch supplies most of the digits**, so ulnar artery injury at the wrist threatens the fingers more than the equivalent radial injury.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "radial-artery",
+            "brachial-artery",
+            "ulnar-nerve",
+            "claw-hand",
+            "cubital-fossa"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Regions and landmarks",
+      "entries": [
+        {
+          "id": "cubital-fossa",
+          "title": "Cubital fossa",
+          "subtitle": "the triangular hollow in front of the elbow",
+          "aka": [
+            "cubital fossa",
+            "antecubital fossa",
+            "bicipital aponeurosis",
+            "lacertus fibrosus",
+            "median cubital vein",
+            "venepuncture",
+            "TAN boundaries",
+            "brachialis",
+            "supinator",
+            "brachioradialis",
+            "pronator teres",
+            "blood pressure"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Where the brachial artery divides. The most punctured region in medicine.",
+          "facts": [
+            {
+              "label": "Boundaries",
+              "value": "A triangle. **Lateral — brachioradialis. Medial — pronator teres. Base (superior) — an imaginary line between the two humeral epicondyles.** The apex points distally, where brachioradialis and pronator teres meet."
+            },
+            {
+              "label": "Roof and floor",
+              "value": "**Roof** — skin, superficial fascia containing the **median cubital vein** and the medial and lateral cutaneous nerves of the forearm, then deep fascia reinforced medially by the **bicipital aponeurosis (lacertus fibrosus)**. **Floor** — **brachialis** proximally and **supinator** distally."
+            },
+            {
+              "label": "Contents, lateral to medial",
+              "value": "**Radial nerve** (in the lateral corner, often listed as just outside the fossa) · **biceps tendon** · **brachial artery** · **median nerve**. Remember it as **Really Need Beer To Be At My Nicest** — radial nerve, biceps tendon, brachial artery, median nerve, running lateral to medial."
+            },
+            {
+              "label": "The bicipital aponeurosis matters twice",
+              "value": "It **separates the median cubital vein in front from the brachial artery behind**, which is what makes venepuncture here safe. It is also the structure divided in exposure of the artery, and it can be a compressive element in pronator teres syndrome."
+            },
+            {
+              "label": "The median cubital vein",
+              "value": "Connects the cephalic and basilic veins across the fossa, superficial to the aponeurosis. It is **large, constant and well anchored by the fascia**, which is why it is the standard site for venepuncture and cannulation."
+            },
+            {
+              "label": "Where the artery divides",
+              "value": "The **brachial artery divides at the level of the neck of the radius**, at or just below the apex of the fossa, into the radial and ulnar arteries. The division is normally just distal to the fossa itself, though a high division is a recognised variant of real practical importance."
+            },
+            {
+              "label": "Clinical uses",
+              "value": "**Venepuncture and cannulation.** **Blood pressure auscultation** over the brachial artery, medial to the biceps tendon. **Arterial puncture** when radial access fails. Landmark for **elbow arthroscopy portals** and for the anterior approach to the elbow."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Boundary or layer",
+              "Structure"
+            ],
+            "rows": [
+              [
+                "**Lateral**",
+                "**Brachioradialis**"
+              ],
+              [
+                "**Medial**",
+                "**Pronator teres**"
+              ],
+              [
+                "**Base**",
+                "Line between the humeral epicondyles"
+              ],
+              [
+                "Apex",
+                "Where brachioradialis meets pronator teres, distally"
+              ],
+              [
+                "Roof",
+                "Skin, superficial fascia with **median cubital vein**, deep fascia, **bicipital aponeurosis**"
+              ],
+              [
+                "**Floor**",
+                "**Brachialis** proximally, **supinator** distally"
+              ]
+            ]
+          },
+          "warning": "**Source correction — two errors.** The poster lists the **ulnar nerve as the most medial content** of the cubital fossa. **The ulnar nerve is not in the fossa at all** — it passes **behind the medial epicondyle**, in the cubital tunnel, on the other side of the bone. Including it inverts the mental map of the region and makes nonsense of localising an ulnar lesion. Second, it gives the **lateral boundary as the tendon of biceps** and puts **brachioradialis in the floor**. Brachioradialis is the **lateral boundary**; the biceps tendon is a **content**; and the floor is **brachialis and supinator**. Practically: an aberrant **high division of the brachial artery** occurs in a small but real percentage, placing a superficial ulnar or radial artery immediately under the skin where a vein is expected — the reason to feel for a pulse before cannulating anything unexpected in this fossa.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "brachial-artery",
+            "radial-artery",
+            "ulnar-artery",
+            "median-nerve",
+            "radial-nerve",
+            "ulnar-nerve"
+          ]
+        },
+        {
+          "id": "rotator-cuff",
+          "title": "Rotator cuff",
+          "subtitle": "SITS · the dynamic stabilisers of the shoulder",
+          "aka": [
+            "rotator cuff",
+            "SITS",
+            "supraspinatus",
+            "infraspinatus",
+            "teres minor",
+            "subscapularis",
+            "suprascapular nerve",
+            "empty can test",
+            "Jobe test",
+            "lift-off test",
+            "impingement",
+            "painful arc",
+            "critical zone",
+            "pseudoparalysis",
+            "greater tubercle",
+            "lesser tubercle"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Four muscles holding the humeral head in a shallow socket.",
+          "facts": [
+            {
+              "label": "Mnemonic — the four muscles",
+              "value": "**SITS** — **S**upraspinatus, **I**nfraspinatus, **T**eres minor, **S**ubscapularis. All four arise from the scapula. **Three insert on the greater tubercle; only subscapularis inserts on the lesser tubercle** — and that one exception is the whole reason subscapularis is the medial rotator while the others rotate laterally."
+            },
+            {
+              "label": "Why the cuff exists",
+              "value": "The glenoid is shallow and covers only about a third of the humeral head — the joint trades stability for range. The cuff **compresses the head into the glenoid** during movement, resisting the upward pull of deltoid. They are **dynamic stabilisers**: the joint is stable because they are working, not because of its shape."
+            },
+            {
+              "label": "Actions",
+              "value": "**Supraspinatus — initiates abduction, roughly the first 15°**, after which deltoid takes over. **Infraspinatus and teres minor — lateral rotation.** **Subscapularis — medial rotation**, and the main anterior restraint."
+            },
+            {
+              "label": "Nerve supply",
+              "value": "**Supraspinatus and infraspinatus — suprascapular nerve (C5, C6).** **Teres minor — axillary nerve (C5, C6).** **Subscapularis — upper and lower subscapular nerves (C5, C6).** Teres minor being axillary is the detail worth holding: it fails alongside deltoid after a shoulder dislocation."
+            },
+            {
+              "label": "The critical zone",
+              "value": "Supraspinatus has an area of **relative avascularity roughly 1 cm proximal to its insertion**, where the tendon is squeezed between the humeral head and the acromion. It is where degeneration begins and where most tears occur — the anatomical reason supraspinatus is by far the commonest cuff tendon to fail."
+            },
+            {
+              "label": "Examination",
+              "value": "**Empty can (Jobe) test** — supraspinatus. **Resisted external rotation** — infraspinatus and teres minor. **Lift-off test** or belly press — subscapularis. **Painful arc between 60° and 120°** suggests impingement, because that is the range in which the tendon passes under the acromion."
+            },
+            {
+              "label": "Tears and pseudoparalysis",
+              "value": "Degenerate tears in the older patient are common and often manageable without surgery. A **massive tear presents as pseudoparalysis** — the patient cannot initiate abduction at all, though passive range is preserved and the deltoid works. Distinguishing that from axillary nerve palsy is why the regimental badge sensory patch is tested."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Muscle",
+              "Origin",
+              "Insertion",
+              "Nerve",
+              "Action"
+            ],
+            "rows": [
+              [
+                "**Supraspinatus**",
+                "Supraspinous fossa",
+                "**Greater tubercle** (superior facet)",
+                "**Suprascapular (C5, C6)**",
+                "**Initiates abduction 0–15°**"
+              ],
+              [
+                "**Infraspinatus**",
+                "Infraspinous fossa",
+                "Greater tubercle (middle facet)",
+                "Suprascapular (C5, C6)",
+                "Lateral rotation"
+              ],
+              [
+                "**Teres minor**",
+                "Lateral border of scapula",
+                "Greater tubercle (inferior facet)",
+                "**Axillary (C5, C6)**",
+                "Lateral rotation, weak adduction"
+              ],
+              [
+                "**Subscapularis**",
+                "Subscapular fossa",
+                "**Lesser tubercle** — the exception",
+                "Upper and lower subscapular (C5, C6)",
+                "**Medial rotation**"
+              ]
+            ]
+          },
+          "warning": "**A patient who cannot abduct the shoulder after trauma has three possible causes, and they are distinguished at the bedside.** A **massive cuff tear** gives pseudoparalysis with normal sensation. An **axillary nerve injury** gives loss of the regimental badge sensory patch. A **greater tuberosity fracture or dislocation** shows on imaging. Test the sensory patch, check passive range, and image before concluding it is 'just pain'. Note also that the **long head of biceps is not part of the cuff** but runs through the joint in the intertubercular groove, and is a frequent additional pain source that gets attributed to the cuff.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "axillary-nerve",
+            "brachial-plexus",
+            "axillary-artery",
+            "anatomical-snuff-box"
+          ],
+          "image": {
+            "src": "./img/figures/fig-rotator-cuff.webp",
+            "caption": "The cuff muscles around the shoulder, with supraspinatus passing under the acromion. **Netter, *Atlas of Human Anatomy* — “Muscles of Shoulder”.**"
+          }
+        },
+        {
+          "id": "anatomical-snuff-box",
+          "title": "Anatomical snuff box",
+          "subtitle": "the hollow on the dorsolateral wrist",
+          "aka": [
+            "anatomical snuff box",
+            "snuffbox",
+            "scaphoid fracture",
+            "abductor pollicis longus",
+            "extensor pollicis brevis",
+            "extensor pollicis longus",
+            "scaphoid",
+            "trapezium",
+            "cephalic vein",
+            "superficial branch of radial nerve",
+            "avascular necrosis",
+            "TEPFL",
+            "De Quervain's tenosynovitis",
+            "first extensor compartment",
+            "EPL rupture"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Tenderness here means a scaphoid fracture until imaging says otherwise.",
+          "facts": [
+            {
+              "label": "Where it is",
+              "value": "A triangular hollow on the **dorsolateral aspect of the wrist**, just distal to the radial styloid, most obvious when the **thumb is fully extended and abducted**."
+            },
+            {
+              "label": "Boundaries",
+              "value": "**Lateral (anterior) — the tendons of abductor pollicis longus and extensor pollicis brevis together. Medial (posterior) — the tendon of extensor pollicis longus. Floor — the scaphoid and trapezium**, with the styloid process of the radius proximally and the base of the first metacarpal distally. The **roof** is skin and fascia."
+            },
+            {
+              "label": "Contents",
+              "value": "**The radial artery**, crossing the floor obliquely — the most important structure. The **superficial branch of the radial nerve** runs in the roof, superficial to the artery. The **cephalic vein** begins here, at the roof."
+            },
+            {
+              "label": "Why scaphoid tenderness matters so much",
+              "value": "The **scaphoid forms the floor**, so a fracture is tender exactly here. The scaphoid's blood supply enters **distally and runs retrograde**, which means a fracture through the waist or proximal pole can **devascularise the proximal fragment** — giving avascular necrosis and non-union."
+            },
+            {
+              "label": "The imaging trap",
+              "value": "**Up to a third of scaphoid fractures are invisible on the initial radiograph.** So snuff box tenderness with a normal film is treated as a fracture: immobilise in a thumb spica and re-image at 10–14 days, or proceed to MRI or CT. Discharging on the strength of a normal first X-ray is the single commonest way this injury is missed."
+            },
+            {
+              "label": "Also worth eliciting",
+              "value": "Tenderness over the **scaphoid tubercle** on the palmar side, and **pain on longitudinal compression of the thumb**. Together with snuff box tenderness these raise the probability considerably; the absence of all three makes fracture unlikely."
+            },
+            {
+              "label": "Other clinical uses",
+              "value": "**Radial pulse palpation** in the box, pressing back against the scaphoid and trapezium. An **alternative site for arterial cannulation**, increasingly used in distal transradial access because it spares the forearm radial artery. And a landmark for dorsal approaches to the wrist and thumb base."
+            },
+            {
+              "label": "Mnemonic — the boundaries",
+              "value": "**TEPFL** — **T**endon of abductor pollicis longus (lateral), **E**xtensor pollicis brevis (lateral), **P**ulse of the radial artery (floor), **F**loor of scaphoid and trapezium, **L**ongus — extensor pollicis longus (medial)."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Element",
+              "Structure",
+              "Why it matters"
+            ],
+            "rows": [
+              [
+                "**Lateral border**",
+                "Abductor pollicis longus and extensor pollicis brevis",
+                "First extensor compartment — inflamed in De Quervain's tenosynovitis"
+              ],
+              [
+                "**Medial border**",
+                "Extensor pollicis longus",
+                "Ruptures after distal radius fracture — a late complication"
+              ],
+              [
+                "**Floor**",
+                "**Scaphoid and trapezium**",
+                "**Scaphoid fracture — tenderness, occult on X-ray, risk of avascular necrosis**"
+              ],
+              [
+                "Contents",
+                "**Radial artery**, superficial radial nerve, cephalic vein",
+                "Pulse point; nerve injured by cannulation here"
+              ],
+              [
+                "Roof",
+                "Skin and fascia",
+                "Superficial radial nerve lies in it, above the artery"
+              ]
+            ]
+          },
+          "warning": "**Snuff box tenderness after a fall on the outstretched hand is a scaphoid fracture until proven otherwise, and a normal radiograph does not prove otherwise.** Immobilise and re-image. A missed scaphoid fracture progresses to non-union, avascular necrosis of the proximal pole and, eventually, scaphoid non-union advanced collapse of the wrist — a poor outcome from an injury that is straightforward if caught. Note also that the **superficial branch of the radial nerve lies immediately under the skin in the roof**, which is why cannulation or surgery here readily produces a troublesome patch of numbness over the dorsum of the thumb.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "radial-artery",
+            "radial-nerve",
+            "cubital-fossa",
+            "ulnar-artery"
+          ]
+        }
+      ]
     }
   ]
 }
