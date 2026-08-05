@@ -267,9 +267,14 @@ function renderEntry(en) {
   if (en.body) h += '<div class="d-body">' + rich(en.body) + '</div>';
   if (en.warning) h += '<div class="warn">' + rich(en.warning) + '</div>';
 
-  if (en.image) {
-    h += '<figure class="figure"><img src="' + esc(en.image.src) + '" alt="' + esc(en.image.caption || en.title) + '" loading="lazy">' +
-      (en.image.caption ? '<figcaption>' + rich(en.image.caption) + '</figcaption>' : '') + '</figure>';
+  /* "image" is either one figure or an array of them — an entry may carry a
+     verified reference plate and an orientation render side by side. */
+  const figs = !en.image ? [] : (Array.isArray(en.image) ? en.image : [en.image]);
+  for (const fg of figs) {
+    if (!fg || !fg.src) continue;
+    h += '<figure class="figure' + (fg.kind ? ' fig-' + esc(fg.kind) : '') + '">' +
+      '<img src="' + esc(fg.src) + '" alt="' + esc(fg.caption || en.title) + '" loading="lazy">' +
+      (fg.caption ? '<figcaption>' + rich(fg.caption) + '</figcaption>' : '') + '</figure>';
   }
 
   if (en.layers && en.layers.length) {

@@ -141,6 +141,20 @@ responses at runtime, so a figure is cached the first time it is viewed and is
 available offline from then on. Banner images are small enough to precache; plates
 are not.
 
+**An entry may carry more than one figure.** `image` accepts either a single object
+or an array, so an entry can hold a verified reference plate *and* an exploded
+orientation render. Give the second one `"kind": "render"` — it lands as a CSS hook
+(`.fig-render`) for styling them differently later. Reference plate first.
+
+**AI-generated renders are labelled by the prompt, not by the model's judgement.**
+`tools/figure-prompts.md` holds one tailored prompt per anatomy entry, each stating
+the exact label list to use and forbidding invented labels or numbering. That clause
+exists because three of the five example renders carried label errors — invented
+numbers, misspellings, and one category error ("cardiac skeletal muscle fibers").
+**Proofread every render against its label list before wiring it in**, and discard
+any that contradicts an entry's `source-corrected` warning. A picture that
+contradicts the entry's own correction is worse than no picture.
+
 **Caption the plate, credit the plate.** Every figure names its source in bold at
 the end of the caption. Plate *numbers* are not cited — the text layer of the PDF
 returns unreliable ones (two entries came back with the same number, one out of
