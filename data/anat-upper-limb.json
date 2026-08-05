@@ -7,6 +7,818 @@
   "reviewed": "2026-08",
   "sections": [
     {
+      "title": "Bones",
+      "entries": [
+        {
+          "id": "upper-limb-bones",
+          "title": "Bones of the upper limb",
+          "subtitle": "the pectoral girdle and the thirty bones it carries",
+          "aka": [
+            "upper limb bones",
+            "pectoral girdle",
+            "shoulder girdle",
+            "appendicular skeleton",
+            "metacarpals",
+            "phalanges",
+            "how many bones in the upper limb",
+            "32 bones",
+            "30 bones"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Two girdle bones plus thirty in the free limb, per side.",
+          "facts": [
+            {
+              "label": "The count, and why sources disagree",
+              "value": "**The free upper limb has 30 bones**: humerus 1, radius 1, ulna 1, carpals 8, metacarpals 5, phalanges 14. **Add the pectoral girdle — clavicle and scapula — and the total is 32 per side.** Sources quoting 30 mean the free limb; those quoting 32 include the girdle. Both are right, and the difference is worth naming rather than memorising one."
+            },
+            {
+              "label": "The girdle is barely attached",
+              "value": "The upper limb connects to the axial skeleton at **one small synovial joint — the sternoclavicular**. Everything else is muscular. That single bony strut is what buys the shoulder its enormous range, and it is why **the clavicle is the most frequently fractured bone in the upper limb**: it is the only rigid link, and force travelling up the arm has nowhere else to go."
+            },
+            {
+              "label": "The scapulothoracic 'joint'",
+              "value": "The scapula glides on the chest wall over a plane of loose areolar tissue. It is **not a true synovial joint**, but it contributes about a third of shoulder elevation — the **scapulohumeral rhythm** of roughly 2° of glenohumeral movement for every 1° of scapular rotation. Lose it and abduction is limited whatever the shoulder joint does."
+            },
+            {
+              "label": "Phalanges — fourteen, not fifteen",
+              "value": "**Three phalanges in each finger, but only two in the thumb.** So 4 × 3 + 2 = 14. The thumb's missing middle phalanx is compensated by its saddle-shaped carpometacarpal joint, which gives it opposition instead."
+            },
+            {
+              "label": "The two rows and the two ends",
+              "value": "Proximally the limb hangs from the girdle; distally it ends in a hand designed for grip and precision. Between them, **the radius carries the hand and the ulna carries the elbow** — the radius articulates with the carpus and not the humeral trochlea, the ulna articulates with the trochlea and not the carpus. That division explains almost every forearm fracture pattern."
+            },
+            {
+              "label": "Ossification, in one line",
+              "value": "**The clavicle ossifies first — in the fifth to sixth week of intrauterine life — and fuses last, at around 22–25 years.** The carpals are the opposite: entirely cartilaginous at birth, ossifying over the first decade, which is what makes them useful for estimating skeletal age."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Region",
+              "Bones",
+              "Number"
+            ],
+            "rows": [
+              [
+                "**Pectoral girdle**",
+                "Clavicle, scapula",
+                "**2**"
+              ],
+              [
+                "Arm",
+                "Humerus",
+                "1"
+              ],
+              [
+                "Forearm",
+                "Radius, ulna",
+                "2"
+              ],
+              [
+                "**Carpus**",
+                "Scaphoid, lunate, triquetrum, pisiform, trapezium, trapezoid, capitate, hamate",
+                "**8**"
+              ],
+              [
+                "Metacarpus",
+                "Metacarpals I–V",
+                "5"
+              ],
+              [
+                "**Phalanges**",
+                "Three per finger, **two in the thumb**",
+                "**14**"
+              ],
+              [
+                "**Free limb total**",
+                "—",
+                "**30**"
+              ],
+              [
+                "**Including girdle**",
+                "—",
+                "**32**"
+              ]
+            ]
+          },
+          "warning": "The upper limb is built for **mobility at the cost of stability**, and every characteristic injury follows from that trade. The glenoid holds only about a third of the humeral head, so the shoulder is the **most commonly dislocated major joint**. The clavicle is the only bony strut to the trunk, so it is the **most commonly fractured**. And the scaphoid takes the load from the hand to the radius, so it is the **most commonly fractured carpal bone** — with a retrograde blood supply that punishes a missed diagnosis.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "clavicle",
+            "scapula",
+            "humerus",
+            "radius-bone",
+            "ulna-bone",
+            "carpal-bones",
+            "rotator-cuff"
+          ],
+          "image": {
+            "src": "./img/figures/fig-upper-limb-bones.webp",
+            "caption": "The bones of the wrist and hand — carpus, metacarpals and phalanges. **Netter, *Atlas of Human Anatomy* — “Bones of Wrist and Hand”.**"
+          }
+        },
+        {
+          "id": "clavicle",
+          "title": "Clavicle",
+          "subtitle": "the only bony strut between limb and trunk",
+          "aka": [
+            "clavicle",
+            "collar bone",
+            "collarbone",
+            "sternoclavicular joint",
+            "acromioclavicular joint",
+            "conoid ligament",
+            "trapezoid ligament",
+            "coracoclavicular ligament",
+            "subclavius",
+            "clavicle fracture",
+            "intramembranous ossification"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "First bone to ossify, last to fuse, most often fractured.",
+          "facts": [
+            {
+              "label": "Shape",
+              "value": "An S-shaped long bone lying horizontally at the root of the neck. The **medial two thirds are convex forwards; the lateral third is concave forwards**. The junction between the two curves is the weakest point — and the site of most fractures."
+            },
+            {
+              "label": "The two ends",
+              "value": "**Medial (sternal) end** — large and pyramidal, articulating with the manubrium at the **sternoclavicular joint**: synovial, saddle-shaped, with an articular disc, and the **only joint between the upper limb and the axial skeleton**. **Lateral (acromial) end** — flattened, articulating with the acromion at the **acromioclavicular joint**: synovial and plane."
+            },
+            {
+              "label": "It is a long bone that breaks all the rules",
+              "value": "The clavicle is the **only long bone to ossify by intramembranous ossification**, and it has **no medullary cavity**. It is also the **first bone in the body to begin ossifying** — fifth to sixth week of intrauterine life — and the **last to complete fusion**, at its medial epiphysis around 22–25 years. That late fusion is used in forensic age estimation."
+            },
+            {
+              "label": "Muscle attachments",
+              "value": "**Superior surface** — sternocleidomastoid medially, trapezius laterally, both easily palpable. **Anterior surface** — pectoralis major medially, deltoid laterally. **Inferior surface** — subclavius, in its groove."
+            },
+            {
+              "label": "The ligaments that matter after a fracture",
+              "value": "**Coracoclavicular ligament** — the conoid and trapezoid parts, running from the coracoid process to the undersurface of the lateral clavicle. It is the **main suspensory support of the limb**, and its integrity decides whether an acromioclavicular injury or a lateral-third fracture is stable. **Costoclavicular ligament** anchors the medial end to the first rib."
+            },
+            {
+              "label": "Why fractures displace the way they do",
+              "value": "In the classic middle-third fracture, **sternocleidomastoid pulls the medial fragment up**, while the **weight of the limb and pectoralis major pull the lateral fragment down and medially**. The result is the familiar step, and the reason a sling supports rather than reduces it."
+            },
+            {
+              "label": "What lies behind it",
+              "value": "The **subclavian vessels and the brachial plexus** pass immediately posterior, cushioned by subclavius. Injury to them is uncommon precisely because the muscle intervenes — but a severely displaced or posteriorly displaced medial fracture is a vascular emergency, and posterior sternoclavicular dislocation can compress the trachea and great vessels."
+            },
+            {
+              "label": "Mnemonic",
+              "value": "**CLS** — **C**urved bone, **L**inks sternum to scapula, **S**upports and transmits force from the limb to the axial skeleton."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Feature",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Curves",
+                "**Medial two thirds convex forwards, lateral third concave forwards**"
+              ],
+              [
+                "Medial joint",
+                "**Sternoclavicular** — synovial, saddle, with disc; the only limb-to-axial joint"
+              ],
+              [
+                "Lateral joint",
+                "Acromioclavicular — synovial, plane, with disc"
+              ],
+              [
+                "Ossification",
+                "**First to ossify (week 5–6 IUL), last to fuse (22–25 years)**; intramembranous"
+              ],
+              [
+                "Medullary cavity",
+                "**None**"
+              ],
+              [
+                "Commonest fracture site",
+                "**Junction of middle and lateral thirds**"
+              ],
+              [
+                "Behind it",
+                "Subclavian vessels, brachial plexus, cushioned by subclavius"
+              ]
+            ]
+          },
+          "warning": "Most middle-third clavicular fractures are managed in a sling and unite well. The ones that are not straightforward are worth recognising: **open fractures, skin tenting that threatens to perforate, neurovascular compromise, and significant shortening or comminution** all warrant surgical discussion. **Lateral-third fractures are the unstable group** — if the coracoclavicular ligament is torn, the fragment displaces and non-union is common. And a **posterior sternoclavicular dislocation is a genuine emergency**, because the medial end can compress the trachea, oesophagus or great vessels behind it.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "upper-limb-bones",
+            "scapula",
+            "subclavian-artery",
+            "brachial-plexus",
+            "humerus"
+          ],
+          "image": {
+            "src": "./img/figures/fig-clavicle.webp",
+            "caption": "The clavicle and the sternoclavicular joint, the only bony link between limb and axial skeleton. **Netter, *Atlas of Human Anatomy* — “Clavicle and Sternoclavicular Joint”.**"
+          }
+        },
+        {
+          "id": "scapula",
+          "title": "Scapula",
+          "subtitle": "a flat triangular bone floating on muscle",
+          "aka": [
+            "scapula",
+            "shoulder blade",
+            "acromion",
+            "coracoid process",
+            "glenoid cavity",
+            "glenoid fossa",
+            "spine of scapula",
+            "suprascapular notch",
+            "supraspinous fossa",
+            "infraspinous fossa",
+            "subscapular fossa",
+            "winged scapula",
+            "serratus anterior",
+            "scapulothoracic",
+            "SPINE"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Suspended on muscle over ribs 2 to 7. Two surfaces, three borders.",
+          "facts": [
+            {
+              "label": "Position",
+              "value": "A flat triangular bone on the **posterolateral chest wall, overlying ribs 2 to 7**. It has no bony attachment to the thorax at all — it is held entirely by muscle, which is what allows it to rotate, and what allows it to wing when a nerve fails."
+            },
+            {
+              "label": "Surfaces, borders, angles, processes",
+              "value": "**Two surfaces** — costal (subscapular fossa) and dorsal, divided by the spine into supraspinous and infraspinous fossae. **Three borders** — superior (with the suprascapular notch), medial (vertebral), lateral (axillary). **Three angles** — superior, inferior, lateral (bearing the glenoid). **Three processes** — spine, acromion, coracoid."
+            },
+            {
+              "label": "The glenoid cavity",
+              "value": "Shallow and pear-shaped, on the lateral angle. It accommodates only about **a third of the humeral head**, deepened a little by the fibrocartilaginous **glenoid labrum**. The shallowness is why the shoulder has such range and why it dislocates so readily — most often anteriorly."
+            },
+            {
+              "label": "Muscle attachments worth knowing",
+              "value": "**Costal surface — subscapularis**, and **serratus anterior along the medial border**. **Dorsal surface — supraspinatus and infraspinatus** in their fossae. **Medial border — rhomboid major and minor**, with **levator scapulae** above the spine. **Lateral border — teres minor and teres major**. **Coracoid — short head of biceps, coracobrachialis and pectoralis minor.** **Supraglenoid tubercle — long head of biceps; infraglenoid tubercle — long head of triceps.**"
+            },
+            {
+              "label": "Winged scapula",
+              "value": "**Serratus anterior holds the medial border against the chest wall** and protracts the scapula. Its nerve, the **long thoracic (C5–C7)**, runs superficially on the muscle and is vulnerable to axillary surgery, chest drains and blunt trauma. Paralysis produces **medial winging**, most obvious on pushing against a wall. **Trapezius palsy (accessory nerve) produces lateral winging** — a different nerve and a different appearance."
+            },
+            {
+              "label": "The coracoid process",
+              "value": "A beak-like projection from the upper anterior surface. It anchors the **coracoclavicular, coracoacromial and coracohumeral ligaments** and three muscles, and it is the landmark for the **infraclavicular brachial plexus block**. It has been called the 'lighthouse of the shoulder' because it orientates the surgeon to the neurovascular structures medial to it."
+            },
+            {
+              "label": "Ossification",
+              "value": "Primary centre in the body at about the **eighth week of intrauterine life**, with secondary centres appearing later — coracoid in the first year, and the acromion, glenoid and inferior angle in adolescence. **Fusion completes around 20–25 years**, and an unfused acromial centre (**os acromiale**) persists in a few per cent and can be mistaken for a fracture."
+            },
+            {
+              "label": "Mnemonic",
+              "value": "**SPINE** — **S**upraspinous fossa above, **P**rominent ridge (the spine itself), **I**nfraspinous fossa below, **N**erves and muscles supported, **E**nables shoulder movement."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Element",
+              "Number",
+              "Named"
+            ],
+            "rows": [
+              [
+                "Surfaces",
+                "2",
+                "Costal (subscapular fossa), dorsal (supra- and infraspinous fossae)"
+              ],
+              [
+                "Borders",
+                "3",
+                "Superior, medial (vertebral), lateral (axillary)"
+              ],
+              [
+                "Angles",
+                "3",
+                "Superior, inferior, **lateral — bears the glenoid**"
+              ],
+              [
+                "Processes",
+                "3",
+                "**Spine, acromion, coracoid**"
+              ],
+              [
+                "Articulations",
+                "3 true",
+                "Acromioclavicular, glenohumeral — plus the **scapulothoracic**, which is not a true joint"
+              ],
+              [
+                "Nerve at risk",
+                "—",
+                "**Long thoracic (C5–C7)** — medial winging"
+              ]
+            ]
+          },
+          "warning": "**A scapular fracture implies major force.** The bone is protected by muscle on both sides, so fracturing it usually means a high-energy mechanism — and the associated injuries matter more than the scapula itself: **rib fractures, pneumothorax, pulmonary contusion, brachial plexus and vascular injury, and head or spinal injury**. Treat a scapular fracture as a marker to look harder elsewhere. Note also the omission in most quick-reference material: **serratus anterior is the most clinically important muscle attached to this bone**, and it is frequently left off the attachment lists despite winging being the classic sign.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "clavicle",
+            "humerus",
+            "rotator-cuff",
+            "brachial-plexus",
+            "upper-limb-bones",
+            "axillary-artery"
+          ],
+          "image": {
+            "src": "./img/figures/fig-scapula.webp",
+            "caption": "The scapula and humerus from behind — spine, acromion, and the supraspinous and infraspinous fossae. **Netter, *Atlas of Human Anatomy* — “Humerus and Scapula: Posterior Views”.**"
+          }
+        },
+        {
+          "id": "humerus",
+          "title": "Humerus",
+          "subtitle": "the long bone of the arm, and three nerves against it",
+          "aka": [
+            "humerus",
+            "surgical neck",
+            "anatomical neck",
+            "greater tubercle",
+            "lesser tubercle",
+            "intertubercular groove",
+            "bicipital groove",
+            "deltoid tuberosity",
+            "spiral groove",
+            "radial groove",
+            "trochlea",
+            "capitulum",
+            "olecranon fossa",
+            "coronoid fossa",
+            "radial fossa",
+            "medial epicondyle",
+            "supracondylar fracture",
+            "FROG"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Three named necks and grooves, each with a nerve to match.",
+          "facts": [
+            {
+              "label": "Proximal end",
+              "value": "**Head** — hemispherical, facing medially, superiorly and posteriorly, articulating with the glenoid. **Anatomical neck** — the narrow groove around the base of the head, marking the old epiphyseal line. **Surgical neck** — the constriction *below* the tubercles, where the bone actually breaks. **Greater tubercle** — laterally, with three facets for supraspinatus, infraspinatus and teres minor. **Lesser tubercle** — anteriorly, for subscapularis. Between them the **intertubercular (bicipital) groove** carries the long head of biceps."
+            },
+            {
+              "label": "The three nerves and where they lie",
+              "value": "**Axillary nerve — around the surgical neck.** **Radial nerve — in the spiral (radial) groove of the shaft, with the profunda brachii.** **Median nerve and brachial artery — anterior to the distal humerus, at the supracondylar region.** **Ulnar nerve — behind the medial epicondyle.** Four levels, four nerves; every humeral fracture pattern maps onto one of them."
+            },
+            {
+              "label": "Shaft",
+              "value": "Triangular in cross section distally, with the **deltoid tuberosity** on the lateral surface and the **spiral groove** running obliquely down the posterior surface. The nutrient foramen is on the anteromedial surface, directed distally."
+            },
+            {
+              "label": "Distal end",
+              "value": "**Trochlea** — spool-shaped and medial, for the ulna. **Capitulum** — rounded and lateral, for the radial head. **Medial epicondyle** — prominent, giving the common flexor origin, with the ulnar nerve behind it. **Lateral epicondyle** — the common extensor origin."
+            },
+            {
+              "label": "Mnemonic — the distal fossae",
+              "value": "**FROG** — **F**ossae (radial, coronoid, olecranon), **R**idges (medial and lateral supracondylar), **O**lecranon fossa posteriorly, **G**roove (intertubercular). **Radial fossa above the capitulum** takes the radial head in flexion; **coronoid fossa above the trochlea** takes the coronoid process; **olecranon fossa posteriorly** takes the olecranon in extension."
+            },
+            {
+              "label": "Fracture patterns and their nerves",
+              "value": "**Surgical neck → axillary nerve** and the posterior circumflex humeral artery. **Mid-shaft → radial nerve**, giving wrist drop with triceps spared. **Supracondylar → brachial artery and median nerve**, particularly the anterior interosseous branch — the paediatric emergency. **Medial epicondyle → ulnar nerve.**"
+            },
+            {
+              "label": "Ossification",
+              "value": "Primary centre in the shaft at about the **eighth week of intrauterine life**. The **head appears in the first year** and is often visible at birth. The upper epiphysis fuses late, at **18–20 years**, and contributes about 80% of the bone's length — so proximal humeral growth plate injuries in children have great remodelling potential, while distal ones do not."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Site",
+              "Structure at risk",
+              "Deficit"
+            ],
+            "rows": [
+              [
+                "**Surgical neck**",
+                "**Axillary nerve**, posterior circumflex humeral artery",
+                "Loss of abduction 15–90°, numb regimental badge"
+              ],
+              [
+                "**Mid-shaft / spiral groove**",
+                "**Radial nerve**, profunda brachii",
+                "**Wrist drop, triceps spared**"
+              ],
+              [
+                "**Supracondylar**",
+                "**Brachial artery, median nerve (AIN)**",
+                "**Volkmann's contracture; cannot make an OK sign**"
+              ],
+              [
+                "**Medial epicondyle**",
+                "**Ulnar nerve**",
+                "Claw hand, weak pinch, Froment's sign"
+              ],
+              [
+                "Anatomical neck",
+                "Blood supply to the head",
+                "Avascular necrosis — rare fracture, serious consequence"
+              ]
+            ]
+          },
+          "warning": "**Supracondylar fracture in a child is the one to fear.** The brachial artery and median nerve lie directly in front of the distal fragment, and the complication that ruins the limb is **compartment syndrome progressing to Volkmann's ischaemic contracture**. The earliest sign is **pain on passive extension of the fingers**, not absence of a pulse — collateral flow can keep the hand pink while the forearm compartment dies. Document the radial pulse, capillary refill, and median, radial and ulnar function before and after any manipulation, and escalate rather than observe if pain is disproportionate.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "axillary-nerve",
+            "radial-nerve",
+            "median-nerve",
+            "ulnar-nerve",
+            "brachial-artery",
+            "wrist-drop",
+            "scapula",
+            "radius-bone"
+          ],
+          "image": {
+            "src": "./img/figures/fig-humerus.webp",
+            "caption": "Humerus and scapula from the front — tubercles, intertubercular groove and the glenoid. **Netter, *Atlas of Human Anatomy* — “Humerus and Scapula: Anterior Views”.**"
+          }
+        },
+        {
+          "id": "radius-bone",
+          "title": "Radius",
+          "subtitle": "the lateral forearm bone — it carries the hand",
+          "aka": [
+            "radius",
+            "radial head",
+            "radial tuberosity",
+            "radial styloid",
+            "ulnar notch",
+            "Colles fracture",
+            "Smith fracture",
+            "chauffeur's fracture",
+            "Hutchinson fracture",
+            "distal radius fracture",
+            "pronation",
+            "supination",
+            "RADIUS"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Lateral, on the thumb side. Articulates with the carpus, not the trochlea.",
+          "facts": [
+            {
+              "label": "Orientation",
+              "value": "The **lateral bone of the forearm, in line with the thumb**. Short and narrow proximally, broad distally — the opposite proportions to the ulna. It **articulates with the carpus and carries the hand**; the ulna does not."
+            },
+            {
+              "label": "Proximal end",
+              "value": "**Head** — disc-shaped, concave superiorly, articulating with the **capitulum** of the humerus and, at its rim, with the **radial notch of the ulna**. **Neck** below it. **Radial tuberosity** medially, the insertion of **biceps brachii** — which is why biceps is a powerful supinator, not just a flexor."
+            },
+            {
+              "label": "Distal end",
+              "value": "Broad, with a concave inferior articular surface for the **scaphoid and lunate**, the **ulnar notch** medially for the head of the ulna, and the **styloid process** laterally, giving attachment to the radial collateral ligament and brachioradialis. The **radial styloid lies about 1 cm distal to the ulnar styloid** — a relationship lost in a displaced Colles' fracture."
+            },
+            {
+              "label": "Pronation and supination",
+              "value": "The radius **rotates around a relatively fixed ulna**, at the proximal and distal radioulnar joints. In pronation it crosses over the ulna. This is why a forearm fracture that loses radial bow loses rotation, and why anatomical reduction matters more here than in many other long bones."
+            },
+            {
+              "label": "Distal radius fractures — three names worth separating",
+              "value": "**Colles' fracture** — extra-articular distal radius fracture with **dorsal** displacement, the 'dinner fork' deformity, typically after a fall on the outstretched hand in an older patient. **Smith's fracture** — the reverse, with **volar** displacement. **Chauffeur's (Hutchinson) fracture** — an oblique fracture of the **radial styloid**, named for the starting crank of an engine kicking back."
+            },
+            {
+              "label": "Mnemonic",
+              "value": "**RADIUS** — **R**adial tuberosity takes biceps, **A**rticulates with scaphoid and lunate, **D**istal end is broad with the styloid, **I**nterosseous border is medial, **U**-shaped articular surface inferiorly, **S**ide of the thumb."
+            },
+            {
+              "label": "Ossification",
+              "value": "Primary centre in the shaft at about the **eighth week of intrauterine life**. The **distal epiphysis appears at about 1 year and fuses at 17–20**, contributing most of the bone's length — so distal radial physeal injuries in children are common and remodel well."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Radius",
+              "Ulna"
+            ],
+            "rows": [
+              [
+                "Side",
+                "**Lateral — thumb side**",
+                "**Medial — little finger side**"
+              ],
+              [
+                "Proximally",
+                "Small head, **articulates with capitulum**",
+                "**Large olecranon, articulates with trochlea**"
+              ],
+              [
+                "Distally",
+                "**Broad, articulates with scaphoid and lunate**",
+                "Small head, **does not reach the carpus**"
+              ],
+              [
+                "Main role",
+                "**Carries the hand; rotates in pronation/supination**",
+                "**Forms the elbow; the stable axis**"
+              ],
+              [
+                "Classic fracture",
+                "**Colles', Smith's, chauffeur's**",
+                "Olecranon, Monteggia"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster labels a **fracture of the radial neck** as a 'chauffeur's fracture'. It is not — a **chauffeur's (Hutchinson) fracture is of the radial styloid**, at the distal end. Two clinical additions. A **distal radius fracture threatens the median nerve**, and acute carpal tunnel syndrome after one is a surgical emergency, not something to splint and review. And **extensor pollicis longus can rupture weeks after an undisplaced distal radius fracture**, as the tendon frays over the callus at Lister's tubercle — the patient returns unable to lift the thumb off a flat surface, long after the fracture was declared healed.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "ulna-bone",
+            "humerus",
+            "carpal-bones",
+            "radial-artery",
+            "median-nerve",
+            "anatomical-snuff-box"
+          ],
+          "image": {
+            "src": "./img/figures/fig-radius-bone.webp",
+            "caption": "Radius and ulna together, showing how the radius rotates about the ulna. **Netter, *Atlas of Human Anatomy* — “Bones of Forearm”.**"
+          }
+        },
+        {
+          "id": "ulna-bone",
+          "title": "Ulna",
+          "subtitle": "the medial forearm bone — it carries the elbow",
+          "aka": [
+            "ulna",
+            "olecranon",
+            "coronoid process",
+            "trochlear notch",
+            "semilunar notch",
+            "radial notch",
+            "ulnar tuberosity",
+            "ulnar styloid",
+            "Monteggia fracture",
+            "nightstick fracture",
+            "olecranon fracture",
+            "TFCC",
+            "ULNA"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Medial, longer proximally. Forms the elbow but not the wrist.",
+          "facts": [
+            {
+              "label": "Orientation",
+              "value": "The **medial bone of the forearm, on the little finger side**. Broad proximally and narrow distally — the mirror image of the radius. It **forms the elbow joint and takes no part in the wrist joint**."
+            },
+            {
+              "label": "Proximal end",
+              "value": "**Olecranon** — the large posterior projection forming the point of the elbow, into which **triceps** inserts. **Coronoid process** — projecting anteriorly, with the **ulnar tuberosity** below it for brachialis. Between them the **trochlear (semilunar) notch** grips the trochlea of the humerus. The **radial notch** lies laterally on the coronoid, for the head of the radius."
+            },
+            {
+              "label": "Why it forms the elbow",
+              "value": "The trochlear notch wraps the humeral trochlea through nearly 180°, making the **humeroulnar joint a true hinge** and the stable axis of the elbow. The radius contributes rotation, the ulna contributes stability — which is why an olecranon fracture destroys extension and a radial head fracture destroys rotation."
+            },
+            {
+              "label": "Distal end — and why it misses the carpus",
+              "value": "The small rounded **head** and the **styloid process** posteromedially. The head is separated from the carpus by the **triangular fibrocartilage complex (TFCC)**, the articular disc that arises from the ulnar notch of the radius. **So the ulna articulates with the disc, not with the carpal bones** — the radiocarpal joint is formed by the radius and the disc alone."
+            },
+            {
+              "label": "Muscle attachments",
+              "value": "**Triceps — olecranon. Brachialis — coronoid process and ulnar tuberosity. Anconeus — lateral olecranon.** On the shaft: flexor digitorum profundus and flexor carpi ulnaris anteriorly and medially, supinator and pronator quadratus at either end, and the extensors posteriorly."
+            },
+            {
+              "label": "Fracture patterns",
+              "value": "**Olecranon fracture** — triceps pulls the fragment proximally, and the patient cannot extend the elbow against gravity; usually needs fixation. **Nightstick fracture** — isolated ulnar shaft fracture from a direct blow to a raised forearm. **Monteggia fracture-dislocation** — proximal ulnar shaft fracture **with dislocation of the radial head**."
+            },
+            {
+              "label": "Mnemonic",
+              "value": "**ULNA** — **U**lna is medial, **L**onger proximally, **N**ot articulating with the carpals, **A**nchor for many muscles."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Feature",
+              "Ulna"
+            ],
+            "rows": [
+              [
+                "Position",
+                "**Medial**, little finger side"
+              ],
+              [
+                "Proximal",
+                "**Olecranon, coronoid, trochlear notch, radial notch**"
+              ],
+              [
+                "Elbow",
+                "**Humeroulnar joint — the hinge and the stable axis**"
+              ],
+              [
+                "Wrist",
+                "**Takes no part** — separated from the carpus by the TFCC"
+              ],
+              [
+                "Key insertions",
+                "Triceps (olecranon), brachialis (coronoid and tuberosity)"
+              ],
+              [
+                "Classic injuries",
+                "**Olecranon fracture, nightstick fracture, Monteggia**"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster states in the same panel that the ulna **'does not articulate with carpals'** and that it **'forms majority of wrist joint'**. Those cannot both be true, and the second is wrong: the **radiocarpal joint is formed by the distal radius and the articular disc**, and the ulna contributes nothing to it. The radius forms the majority. Clinically, the rule that saves limbs here is **always image the joint above and below a forearm fracture**: an isolated ulnar shaft fracture on the film is a **Monteggia until the radial head is shown to be located**, and a missed radial head dislocation in a child is a permanent disability from a treatable injury.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "radius-bone",
+            "humerus",
+            "ulnar-nerve",
+            "carpal-bones",
+            "upper-limb-bones"
+          ],
+          "image": {
+            "src": "./img/figures/fig-ulna-bone.webp",
+            "caption": "The bones of the elbow — the trochlear notch gripping the trochlea, and the radial head on the capitulum. **Netter, *Atlas of Human Anatomy* — “Bones of Elbow”.**"
+          }
+        },
+        {
+          "id": "carpal-bones",
+          "title": "Carpal bones",
+          "subtitle": "eight bones, two rows of four",
+          "aka": [
+            "carpal bones",
+            "carpus",
+            "scaphoid",
+            "lunate",
+            "triquetrum",
+            "pisiform",
+            "trapezium",
+            "trapezoid",
+            "capitate",
+            "hamate",
+            "hook of hamate",
+            "Some Lovers Try Positions That They Cant Handle",
+            "bone age",
+            "lunate dislocation",
+            "perilunate dislocation",
+            "scapholunate"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Two rows of four. Scaphoid fractures, lunate dislocates.",
+          "facts": [
+            {
+              "label": "Mnemonic — the eight, lateral to medial",
+              "value": "**Some Lovers Try Positions That They Can't Handle.** **Proximal row: S**caphoid, **L**unate, **T**riquetrum, **P**isiform. **Distal row: T**rapezium, **T**rapezoid, **C**apitate, **H**amate. Read lateral (thumb) to medial in each row."
+            },
+            {
+              "label": "Distinguishing features",
+              "value": "**Scaphoid** — boat-shaped, the largest of the proximal row, bridging both rows. **Lunate** — crescent-shaped. **Triquetrum** — pyramidal. **Pisiform** — a **sesamoid bone in the tendon of flexor carpi ulnaris**, and the only carpal that articulates with just one other. **Trapezium** — saddle-shaped facet for the thumb metacarpal. **Capitate** — the largest carpal, at the centre. **Hamate** — with its **hook**, forming the medial wall of Guyon's canal."
+            },
+            {
+              "label": "The joints",
+              "value": "The **radiocarpal joint** is formed by the distal radius and the articular disc above, and the **scaphoid, lunate and triquetrum** below — the pisiform lies in front and takes no part. Below that, the **midcarpal joint** runs between the two rows, and the carpometacarpal joints below that. **The thumb carpometacarpal joint — trapezium on first metacarpal — is a saddle joint**, and the source of opposition."
+            },
+            {
+              "label": "Scaphoid — why it dominates the clinical picture",
+              "value": "It is the **most commonly fractured carpal bone**, usually at the waist after a fall on the outstretched hand. Its **blood supply enters distally and runs retrograde**, so a waist or proximal pole fracture can devascularise the proximal fragment, giving **avascular necrosis and non-union**. Tenderness in the anatomical snuff box is the sign."
+            },
+            {
+              "label": "Lunate — the one that dislocates",
+              "value": "The **most commonly dislocated carpal bone**. On a lateral radiograph a dislocated lunate gives the **'spilled teacup' sign**; a perilunate dislocation leaves the lunate in place while the rest of the carpus displaces. Either can cause **acute carpal tunnel syndrome** by pushing forwards into the tunnel."
+            },
+            {
+              "label": "Ossification — the basis of bone age",
+              "value": "**The carpus is entirely cartilaginous at birth** — a neonatal wrist radiograph shows no carpal bones at all. They ossify over the first decade in a broadly predictable order: **capitate and hamate at 2–3 months, triquetrum at 2–3 years, lunate at 4, scaphoid and trapezium and trapezoid at 5–6, and pisiform last at 9–12 years.** Counting the visible centres is a standard method of **estimating skeletal age** in children."
+            },
+            {
+              "label": "What crosses them",
+              "value": "The **carpal arch** is bridged by the flexor retinaculum to form the **carpal tunnel** — scaphoid and trapezium laterally, pisiform and hook of hamate medially. **Guyon's canal** lies superficial to the retinaculum, between the pisiform and the hook of the hamate."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Bone",
+              "Row",
+              "Shape or feature",
+              "Clinical note"
+            ],
+            "rows": [
+              [
+                "**Scaphoid**",
+                "Proximal",
+                "Boat-shaped, bridges both rows",
+                "**Most fractured carpal; retrograde supply, avascular necrosis**"
+              ],
+              [
+                "**Lunate**",
+                "Proximal",
+                "Crescent",
+                "**Most dislocated carpal; 'spilled teacup'; acute carpal tunnel**"
+              ],
+              [
+                "Triquetrum",
+                "Proximal",
+                "Pyramidal",
+                "Second most fractured"
+              ],
+              [
+                "**Pisiform**",
+                "Proximal",
+                "**Sesamoid in flexor carpi ulnaris**",
+                "Medial wall of Guyon's canal"
+              ],
+              [
+                "Trapezium",
+                "Distal",
+                "Saddle facet for thumb",
+                "**Thumb CMC osteoarthritis — very common**"
+              ],
+              [
+                "Trapezoid",
+                "Distal",
+                "Small, wedge",
+                "Rarely injured"
+              ],
+              [
+                "**Capitate**",
+                "Distal",
+                "**Largest carpal**, central",
+                "Central axis of the wrist"
+              ],
+              [
+                "**Hamate**",
+                "Distal",
+                "**Hook** on palmar aspect",
+                "Hook fracture in racquet and club sports; ulnar nerve and artery"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster states that the carpal ossification centres appear **in foetal life**, listing them by month — and then contradicts itself by giving the pisiform at 12 years. **The carpus is entirely cartilaginous at birth.** All eight centres appear **after birth**, over roughly the first decade, and that is precisely why carpal ossification is used to estimate skeletal age. Clinically, the two injuries to hold onto are the **scaphoid fracture** — snuff box tenderness, often invisible on the first film, immobilise and re-image — and the **lunate or perilunate dislocation**, which is missed on the AP view and needs a **lateral radiograph**, where the normal radius–lunate–capitate line is disrupted.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "radius-bone",
+            "ulna-bone",
+            "anatomical-snuff-box",
+            "carpal-tunnel-syndrome",
+            "median-nerve",
+            "ulnar-nerve",
+            "upper-limb-bones"
+          ],
+          "image": {
+            "src": "./img/figures/fig-carpal-bones.webp",
+            "caption": "The eight carpal bones in their two rows. **Netter, *Atlas of Human Anatomy* — “Carpal Bones”.**"
+          }
+        }
+      ]
+    },
+    {
       "title": "Brachial plexus and nerves",
       "entries": [
         {
