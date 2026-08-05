@@ -163,5 +163,10 @@ without changing what comes out of it.
       remote on GitLab or Codeberg so `kbpush` sends to both; book figures kept in
       `img/figures/` so one folder can be deleted if ever challenged.
 - [ ] Cockcroft–Gault still tagged `unverified` — needs the MDCalc cross-check by hand.
+- [ ] **Six more subject banners** — conditions, clinical skills, respiratory,
+      autonomic nervous system, pathology, pre-op. Pushpak is finding the images;
+      drop them in and follow the recipe in CONTENT.md ("Subject card artwork").
+      Note the provenance caveat there — these are unverified stock images on a
+      public site, deliberately confined to `img/` so they can be removed wholesale.
 - [ ] Then the books, in order: Pathoma and Physiology (text), then Netter (figures),
       region by region starting with cardiovascular.

@@ -75,8 +75,16 @@ h1{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;
 /* ---------- SUBJECT CARDS ---------- */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:18px;}
 .subj{background:#fff;border:1px solid var(--line);border-top:5px solid var(--ink);
-  border-radius:var(--radius);padding:15px 16px;cursor:pointer;text-align:left;}
+  border-radius:var(--radius);padding:15px 16px;cursor:pointer;text-align:left;
+  overflow:hidden;}
 .subj:hover{border-color:var(--ink);}
+/* banner artwork bleeds to the card edges by cancelling the card padding */
+.subj-img{display:block;width:calc(100% + 32px);height:104px;object-fit:cover;
+  margin:-15px -16px 12px;background:var(--paper-2);}
+/* a reserved slot is a placeholder, not a control — flatten the affordances */
+.subj.reserved{cursor:default;opacity:.72;}
+.subj.reserved:hover{border-color:var(--line);}
+.subj.reserved .subj-img{filter:saturate(.55);}
 .subj h3{font-family:'Space Grotesk',sans-serif;font-size:17px;margin:0 0 4px;font-weight:700;}
 .subj p{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;line-height:1.45;}
 .subj .meta{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10.5px;color:var(--ink-faint);}

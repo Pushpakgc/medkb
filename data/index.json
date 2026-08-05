@@ -78,7 +78,8 @@
           "key": "micro",
           "title": "Antimicrobials"
         }
-      ]
+      ],
+      "image": "./img/subj-pharmacology.webp"
     },
     {
       "id": "microbiology",
@@ -132,7 +133,9 @@
           "key": "micro",
           "title": "Antimicrobials"
         }
-      ]
+      ],
+      "image": "./img/subj-microbiology.webp",
+      "reserved": true
     },
     {
       "id": "conditions",
@@ -240,7 +243,8 @@
           "key": "micro",
           "title": "Antimicrobials"
         }
-      ]
+      ],
+      "image": "./img/subj-anatomy.webp"
     },
     {
       "id": "physiology",
@@ -294,7 +298,8 @@
           "key": "micro",
           "title": "Antimicrobials"
         }
-      ]
+      ],
+      "image": "./img/subj-physiology.webp"
     },
     {
       "id": "pathology",
@@ -419,7 +424,8 @@
         "Pharmacology",
         "Conditions",
         "Clinical"
-      ]
+      ],
+      "image": "./img/subj-cardiovascular.webp"
     },
     {
       "id": "sys-respiratory",
@@ -453,7 +459,8 @@
         "Pharmacology",
         "Conditions",
         "Clinical"
-      ]
+      ],
+      "image": "./img/subj-gastrointestinal.webp"
     },
     {
       "id": "sys-autonomic",

@@ -98,7 +98,8 @@ function buildViews(defs) {
       .map(k => ({ title: titles[k], entries: buckets[k] }));
 
     return { id: def.id, title: def.title, blurb: def.blurb || '',
-             tone: def.tone || 'blue', sections, _virtual: true };
+             tone: def.tone || 'blue', image: def.image || '',
+             reserved: !!def.reserved, sections, _virtual: true };
   });
 }
 
@@ -174,25 +175,39 @@ function renderHome() {
   $('#crumb').innerHTML = '';
   /* a view with no matching entries yet is a reserved slot, not a broken card —
      it stays out of the grid until its first entry is tagged into it */
-  const shown = S.views.filter(v => v.sections.length)
+  /* ...unless it is explicitly marked "reserved": true in index.json, in which
+     case it is shown as a non-clickable placeholder card. Used for a subject
+     whose artwork and slot are ready before its first entry exists. */
+  const shown = S.views.filter(v => v.sections.length || v.reserved)
     .concat(S.subjects.filter(s => !s.hidden));
 
   /* "pages" in index.json are standalone HTML files that live alongside the app
      and are simply linked from the grid. They have their own CSS, their own
      script and their own data, so nothing here can affect them and nothing in
      them can affect this. Used for the pre-op guide. */
+  /* optional banner artwork, set per view as "image" in index.json */
+  const banner = s => s.image
+    ? '<img class="subj-img" src="' + esc(s.image) + '" alt="" loading="lazy" decoding="async">' : '';
+
   const pages = (S.pages || []).map(p =>
     '<a class="subj" style="border-top-color:var(--' + (p.tone || 'blue') + ')" href="' + esc(p.href) + '">' +
+      banner(p) +
       '<h3>' + esc(p.title) + '</h3>' +
       '<p>' + esc(p.blurb || '') + '</p>' +
       '<div class="meta">' + esc(p.meta || 'Standalone page') + '</div></a>').join('');
 
   const cards = shown.map(sub => {
     const n = (sub.sections || []).reduce((a, s) => a + (s.entries || []).length, 0);
-    return '<button class="subj" style="border-top-color:var(--' + (sub.tone || 'blue') + ')" ' +
-      'onclick="go(\'#/subject/' + sub.id + '\')">' +
+    const body = banner(sub) +
       '<h3>' + esc(sub.title) + '</h3>' +
-      '<p>' + esc(sub.blurb || '') + '</p>' +
+      '<p>' + esc(sub.blurb || '') + '</p>';
+    /* a reserved slot has nothing to route to yet — render it flat and inert
+       rather than as a button that leads to an empty page */
+    if (!n) return '<div class="subj reserved" style="border-top-color:var(--' +
+      (sub.tone || 'blue') + ')">' + body +
+      '<div class="meta">Reserved · no entries yet</div></div>';
+    return '<button class="subj" style="border-top-color:var(--' + (sub.tone || 'blue') + ')" ' +
+      'onclick="go(\'#/subject/' + sub.id + '\')">' + body +
       '<div class="meta">' + (sub.sections || []).length + ' sections · ' + n + ' entries</div></button>';
   }).join('');
   $('#view').innerHTML = (shown.length || pages)

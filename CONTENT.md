@@ -91,6 +91,45 @@ entry, and the pre-op subject should be somewhere you go deliberately, not somet
 that surfaces alongside it. `grep -c perioperativ data/pharm-*.json` should return 0
 for every file.
 
+## Subject card artwork
+
+A view in `data/index.json` may carry an `image`, rendered as a banner across the
+top of its card on the home grid:
+
+```json
+{ "id": "sys-cardiovascular", "image": "./img/subj-cardiovascular.webp" }
+```
+
+Files live in `img/`, named `subj-<slug>.webp`, **640 × 280, WebP, quality 82** —
+around 20–50 KB each. That is 2× the rendered size (the CSS box is 104 px tall with
+`object-fit:cover`), so they stay sharp on a retina phone without bloating the
+offline cache. Every one must also be added to `ASSETS` in `sw.js` or it will not
+be available offline.
+
+Six exist: pharmacology, anatomy, physiology, microbiology, cardiovascular,
+gastrointestinal. **Still needed:** conditions, clinical skills, respiratory,
+autonomic nervous system, pathology, pre-op.
+
+### Reserved cards
+
+`"reserved": true` on a view makes it appear on the home grid **before it has any
+entries**, as a flat, non-clickable placeholder reading "Reserved · no entries yet".
+Without it, an empty view stays hidden — the original and still-default behaviour,
+since a card that routes to an empty page is a bug, not a feature. Microbiology uses
+it so the slot and its artwork are visible ahead of the content. **Remove the flag
+once the subject has entries**; the card then becomes an ordinary button by itself.
+
+### Provenance — read this before adding more
+
+The rule elsewhere in this file is that **only images you own belong in `img/`**,
+and that rule was written for figures scanned out of textbooks. The six subject
+banners are stock-style images supplied by Pushpak whose licensing has **not** been
+verified, on a site that is **publicly served from GitHub Pages**. They are
+decorative, replaceable in minutes, and confined to one folder — so if provenance is
+ever challenged, deleting `img/` and the `image` keys removes every one of them
+without touching a single entry. That containment is deliberate, and it is the same
+pattern planned for book figures. Prefer genuinely free sources for replacements.
+
 ## Tagging rules — the thing to get right
 
 Every entry carries exactly one `disc:` tag and zero or more `sys:` tags.
