@@ -119,16 +119,61 @@ since a card that routes to an empty page is a bug, not a feature. Microbiology 
 it so the slot and its artwork are visible ahead of the content. **Remove the flag
 once the subject has entries**; the card then becomes an ordinary button by itself.
 
+## Entry figures
+
+An entry may carry one `image`, rendered as a captioned figure with a click-to-zoom
+lightbox. The engine and CSS for this already existed and were unused until the
+abdominal anatomy batch:
+
+```json
+"image": { "src": "./img/figures/fig-liver-anatomy.webp",
+           "caption": "What the plate shows. **Netter, *Atlas of Human Anatomy* — “Surfaces and Bed of Liver”.**" }
+```
+
+Files go in **`img/figures/`**, named `fig-<entry-id>.webp`, **1000 px wide, WebP
+quality 80** — 70–160 KB each. Regenerate them from the PDFs with `pdftoppm -r 150`
+and the mapping recorded in this file's history.
+
+**Figures are deliberately *not* in the service worker's `ASSETS` list.** Thirteen
+plates is 1.5 MB, and putting that in the install shell would make first load slow
+for content most people never open. The `fetch` handler already caches same-origin
+responses at runtime, so a figure is cached the first time it is viewed and is
+available offline from then on. Banner images are small enough to precache; plates
+are not.
+
+**Caption the plate, credit the plate.** Every figure names its source in bold at
+the end of the caption. Plate *numbers* are not cited — the text layer of the PDF
+returns unreliable ones (two entries came back with the same number, one out of
+range), so the running-head title is used instead, which is verifiable.
+
 ### Provenance — read this before adding more
 
-The rule elsewhere in this file is that **only images you own belong in `img/`**,
-and that rule was written for figures scanned out of textbooks. The six subject
-banners are stock-style images supplied by Pushpak whose licensing has **not** been
-verified, on a site that is **publicly served from GitHub Pages**. They are
-decorative, replaceable in minutes, and confined to one folder — so if provenance is
-ever challenged, deleting `img/` and the `image` keys removes every one of them
-without touching a single entry. That containment is deliberate, and it is the same
-pattern planned for book figures. Prefer genuinely free sources for replacements.
+The rule elsewhere in this file is that **only images you own belong in `img/`**.
+Two categories now break it, both knowingly, and the reasons differ.
+
+**Subject banners** (`img/subj-*.webp`) are stock-style images whose licensing has
+not been verified. Decorative, replaceable in minutes.
+
+**Entry figures** (`img/figures/fig-*.webp`) are pages from **Netter's *Atlas of
+Human Anatomy*, extracted from a PDF in `Books/` that carries a `mebooksfree.com`
+watermark** — that is, a pirated copy. Pushpak was told this explicitly and chose to
+publish anyway, having already accepted takedown risk in `PROGRESS.md`. Two things
+follow that a future session must not quietly undo:
+
+1. **The watermark is not cropped out.** Removing it would conceal provenance, which
+   is worse than the infringement it disguises. If the figures are published at all,
+   they are published as they are.
+2. **Every figure is credited** to Netter by name in its caption. Uncredited use
+   would add passing-off to the copyright problem for no benefit.
+
+The containment is real and is the reason the risk is bounded: **deleting
+`img/figures/` and the `image` keys removes every plate without touching a single
+entry**, and `tools/backup.sh` now proves the work itself survives independently of
+any hosting. If a complaint ever arrives, that is a ten-second remedy.
+
+If any of this is revisited, **Gray's Anatomy (1918) is public domain** and carries
+none of these problems — dated labelling, but free to publish, free to mirror, and
+free to leave in place.
 
 ## Tagging rules — the thing to get right
 

@@ -33,7 +33,7 @@ then a backup, then the books.
 |---|---|---|
 | Pharmacology — general, ANS, CVS, resp, GI, CNS, endocrine | 90 | `pharm-*.json` |
 | Conditions — cardiovascular | 9 | `cond-cvs.json` |
-| Anatomy — abdomen | 13 | `anat-abdo.json` |
+| Anatomy — abdomen | 13 | `anat-abdo.json` + 13 Netter figures |
 | Physiology — cardiovascular | 2 | `physio-cvs.json` |
 | Clinical — cardiovascular | 2 | `clin-cvs.json` |
 | Pre-op guide | — | `preop.html`, standalone, sealed off |
@@ -157,11 +157,14 @@ without changing what comes out of it.
 ## Outstanding tasks
 
 - [ ] Finish the 41 screenshots — cardiology (8) then upper limb (33)
-- [ ] **Backup and second remote** — before any book figures go in. Pushpak has accepted
-      takedown risk; that only makes sense with a working recovery position.
-      Plan: `tools/backup.sh` producing a timestamped zip; `RESTORE.md`; a mirror
-      remote on GitLab or Codeberg so `kbpush` sends to both; book figures kept in
-      `img/figures/` so one folder can be deleted if ever challenged.
+- [x] **Backup** — done. `tools/backup.sh` writes a git bundle (full history),
+      a zip and a plain copy of `data/` to `Desktop/Pharma/backups/`, keeping the
+      ten most recent. `RESTORE.md` has the recovery paths. **The bundle was
+      test-restored: 14 commits, 116 entries, 10 images came back intact.**
+- [ ] **Second remote — still outstanding, and only Pushpak can do it.** Create an
+      empty repo on Codeberg or GitLab, then `git remote add mirror <url>`.
+      `tools/push.sh` already pushes to every configured remote and nags while
+      there is only one.
 - [ ] Cockcroft–Gault still tagged `unverified` — needs the MDCalc cross-check by hand.
 - [ ] **Six more subject banners** — conditions, clinical skills, respiratory,
       autonomic nervous system, pathology, pre-op. Pushpak is finding the images;
