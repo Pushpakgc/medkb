@@ -22,7 +22,8 @@
       "blurb": "What to tell the patient about each medication before elective surgery.",
       "tone": "amber",
       "href": "./preop.html",
-      "meta": "Standalone guide · own page"
+      "meta": "Standalone guide · own page",
+      "image": "./img/subj-preop.webp"
     }
   ],
   "views": [
@@ -407,7 +408,8 @@
           "key": "micro",
           "title": "Antimicrobials"
         }
-      ]
+      ],
+      "image": "./img/subj-clinical.webp"
     },
     {
       "id": "sys-cardiovascular",
@@ -442,7 +444,8 @@
         "Pharmacology",
         "Conditions",
         "Clinical"
-      ]
+      ],
+      "image": "./img/subj-respiratory.webp"
     },
     {
       "id": "sys-gastrointestinal",
@@ -477,7 +480,8 @@
         "Pharmacology",
         "Conditions",
         "Clinical"
-      ]
+      ],
+      "image": "./img/subj-autonomic.webp"
     }
   ]
 }

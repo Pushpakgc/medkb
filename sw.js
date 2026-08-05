@@ -1,10 +1,12 @@
-const VERSION = 'medkb-v16';
+const VERSION = 'medkb-v17';
 const SHELL = VERSION + '-shell';
 const FONTS = VERSION + '-fonts';
 const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest',
   './icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon.png','./data/index.json','./preop.html',
-  './img/subj-pharmacology.webp','./img/subj-anatomy.webp','./img/subj-physiology.webp',
-  './img/subj-microbiology.webp','./img/subj-cardiovascular.webp','./img/subj-gastrointestinal.webp'];
+  './img/subj-anatomy.webp','./img/subj-autonomic.webp','./img/subj-cardiovascular.webp',
+  './img/subj-clinical.webp','./img/subj-gastrointestinal.webp','./img/subj-microbiology.webp',
+  './img/subj-pharmacology.webp','./img/subj-physiology.webp','./img/subj-preop.webp',
+  './img/subj-respiratory.webp'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL)
