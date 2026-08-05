@@ -4,7 +4,7 @@ Read this first in a new session, then run `./tools/brief.sh`. Open `CONTENT.md`
 (the standard) and `MEDKB-SPEC.md` (the build spec) only when you need them — see
 **Working cheaply** below for why that matters.
 
-Last updated: August 2026 · **150 entries**
+Last updated: August 2026 · **155 entries**
 
 ---
 
@@ -36,7 +36,7 @@ then a backup, then the books.
 | Anatomy — abdomen | 13 | `anat-abdo.json` + 13 Netter figures |
 | Physiology — cardiovascular | 2 | `physio-cvs.json` |
 | Clinical — cardiovascular | 5 | `clin-cvs.json` |
-| Anatomy — upper limb (bones, nerves, arteries, regions) | 20 | `anat-upper-limb.json` + 16 Netter figures |
+| Anatomy — upper limb (bones, joints, nerves, arteries, regions) | 25 | `anat-upper-limb.json` + 21 Netter figures |
 | Conditions — musculoskeletal | 4 | `cond-msk.json` + 2 Netter figures |
 | Pre-op guide | — | `preop.html`, standalone, sealed off |
 
@@ -67,7 +67,7 @@ fact whose label says what it is for. Eleven existing entries carry one.
 
 ---
 
-## Remaining screenshots — 33
+## Screenshots — COMPLETE
 
 **Cardiology (IMG_7558–7566) is closed.** It turned out to be slides 11–19 of a
 19-slide carousel, and the yield was smaller than the file count suggested:
@@ -92,12 +92,15 @@ see `tools/prep-shots.py` and the "Working cheaply" note.
 | Arteries (7604–7609) | 6 | **Done — batch 9** |
 | Regions (7621–7623) | 3 | **Done — batch 9** — cubital fossa, rotator cuff, snuff box |
 | Bones (7610–7618) | 9 | **Done — batch 10** (7 entries) |
-| Joints (7589–7594) | 6 | **Remaining — the last of the source material** |
+| Joints (7589–7594) | 6 | **Done — batch 11** (5 entries) |
 
-**Five entries remain: the joints carousel** — overview, shoulder, elbow, wrist,
-metacarpophalangeal. Slide 7590 carries a full classification table of all thirteen
-upper limb joints, which the overview entry should be built from. After that the
-screenshot source material is **completely worked through**.
+**The screenshot source material is finished.** Both Instagram sets — roughly 470
+images across `pharmaroadmap` and `dr.aish_studies` — have been worked through or
+deliberately skipped, and every skip is recorded above with its reason.
+
+**The only orphan left is IMG_7567 (femur)** — a single lower-limb slide with no
+carousel around it. Not worth a batch on its own; fold it in whenever lower limb
+starts.
 
 **`sys-musculoskeletal` is now wired** and visible on the home grid. It still has
 no banner image — see the artwork recipe in CONTENT.md.

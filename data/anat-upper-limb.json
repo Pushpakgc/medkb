@@ -819,6 +819,639 @@
       ]
     },
     {
+      "title": "Joints",
+      "entries": [
+        {
+          "id": "upper-limb-joints",
+          "title": "Joints of the upper limb",
+          "subtitle": "thirteen joints, classified by shape and axes",
+          "aka": [
+            "upper limb joints",
+            "synovial joint types",
+            "plane joint",
+            "hinge joint",
+            "pivot joint",
+            "condyloid joint",
+            "ellipsoid joint",
+            "saddle joint",
+            "ball and socket",
+            "uniaxial",
+            "biaxial",
+            "multiaxial",
+            "fibrous joint",
+            "cartilaginous joint"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Shape sets the axes, and the axes set the movements available.",
+          "facts": [
+            {
+              "label": "The organising idea",
+              "value": "**The shape of a synovial joint determines how many axes it moves in, and therefore what it can do.** Uniaxial joints flex and extend or rotate. Biaxial joints add abduction and adduction, and so gain circumduction. Multiaxial joints add rotation on top. Every movement list in this section follows from the joint's shape."
+            },
+            {
+              "label": "Structural classification",
+              "value": "**Fibrous** — bone joined by fibrous tissue: sutures, syndesmoses (the interosseous membrane), gomphoses. **Cartilaginous** — primary (synchondrosis, such as a growth plate) and secondary (symphysis). **Synovial** — a joint cavity, hyaline articular cartilage, a fibrous capsule lined by synovial membrane, and reinforcing ligaments. Almost every upper limb joint is synovial."
+            },
+            {
+              "label": "The six synovial shapes",
+              "value": "**Plane** — gliding, as at the acromioclavicular and intercarpal joints. **Hinge** — flexion and extension only, as at the humeroulnar and interphalangeal joints. **Pivot** — rotation about a longitudinal axis, as at the radioulnar joints. **Condyloid (ellipsoid)** — biaxial, as at the wrist and the metacarpophalangeal joints. **Saddle** — biaxial with opposition, as at the thumb carpometacarpal joint. **Ball and socket** — multiaxial, as at the shoulder."
+            },
+            {
+              "label": "The trade-off that defines the limb",
+              "value": "**Mobility and stability are inversely related, and the upper limb is built for mobility.** The shoulder has the greatest range and dislocates most readily; the elbow is a deep hinge and is stable; the wrist compromises. Where bony stability is sacrificed, **muscles take over as dynamic stabilisers** — which is why cuff failure destabilises the shoulder in a way that no ligament injury does at the elbow."
+            },
+            {
+              "label": "The two pivots that give rotation",
+              "value": "**Pronation and supination happen at the proximal and distal radioulnar joints, not at the elbow or the wrist.** The radius rotates about the ulna at both ends simultaneously — so an injury at either end, or to the interosseous membrane between them, costs rotation. This is why a Monteggia or Galeazzi injury matters so much more than its single visible fracture suggests."
+            },
+            {
+              "label": "General features of a synovial joint",
+              "value": "Articular (hyaline) cartilage, a **fibrous capsule** lined by **synovial membrane** secreting synovial fluid, reinforcing **ligaments**, and often **bursae** to reduce friction where tendons cross. **Hilton's law** applies throughout: the nerve supplying a joint also supplies the muscles moving it and the skin over their insertions."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Joint",
+              "Type",
+              "Axes",
+              "Movements"
+            ],
+            "rows": [
+              [
+                "Sternoclavicular",
+                "**Saddle** synovial, with disc",
+                "Multiaxial in practice",
+                "Elevation, depression, protraction, retraction, rotation"
+              ],
+              [
+                "Acromioclavicular",
+                "**Plane** synovial",
+                "Gliding",
+                "Small gliding movements"
+              ],
+              [
+                "**Glenohumeral (shoulder)**",
+                "**Ball and socket**",
+                "**Multiaxial**",
+                "**Flexion, extension, abduction, adduction, rotation, circumduction**"
+              ],
+              [
+                "**Elbow (humeroulnar, humeroradial)**",
+                "**Hinge**",
+                "**Uniaxial**",
+                "**Flexion and extension**"
+              ],
+              [
+                "**Proximal radioulnar**",
+                "**Pivot**",
+                "Uniaxial",
+                "**Pronation and supination**"
+              ],
+              [
+                "**Distal radioulnar**",
+                "**Pivot**",
+                "Uniaxial",
+                "**Pronation and supination**"
+              ],
+              [
+                "**Wrist (radiocarpal)**",
+                "**Condyloid**",
+                "**Biaxial**",
+                "Flexion, extension, radial and ulnar deviation, circumduction"
+              ],
+              [
+                "Midcarpal, intercarpal",
+                "Plane",
+                "Gliding",
+                "Contribute to wrist range"
+              ],
+              [
+                "**Thumb carpometacarpal**",
+                "**Saddle**",
+                "**Biaxial plus opposition**",
+                "**Opposition — the defining human movement**"
+              ],
+              [
+                "Carpometacarpal (2–5)",
+                "Plane",
+                "Gliding",
+                "Minimal"
+              ],
+              [
+                "**Metacarpophalangeal**",
+                "**Condyloid**",
+                "**Biaxial**",
+                "Flexion, extension, abduction, adduction"
+              ],
+              [
+                "**Interphalangeal**",
+                "**Hinge**",
+                "**Uniaxial**",
+                "Flexion and extension"
+              ]
+            ]
+          },
+          "warning": "**The position a joint is immobilised in decides whether it stiffens.** For the hand this is the single most consequential piece of joint anatomy: the **metacarpophalangeal collateral ligaments are taut in flexion and slack in extension**, while the **interphalangeal collaterals are the opposite**. Splint a hand with the MCPs straight and those ligaments shorten, giving a stiff claw that no amount of physiotherapy fully recovers. The safe position — **wrist slightly extended, MCPs flexed 70–90°, IPs straight, thumb abducted** — holds every ligament at its maximum length.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield"
+          ],
+          "links": [
+            "shoulder-joint",
+            "elbow-joint",
+            "wrist-joint",
+            "mcp-joints",
+            "upper-limb-bones",
+            "clavicle"
+          ],
+          "image": {
+            "src": "./img/figures/fig-upper-limb-joints.webp",
+            "caption": "The bones and joints of the wrist and hand. **Netter, *Atlas of Human Anatomy* — “Bones of Wrist and Hand”.**"
+          }
+        },
+        {
+          "id": "shoulder-joint",
+          "title": "Shoulder (glenohumeral) joint",
+          "subtitle": "the most mobile and the least stable joint in the body",
+          "aka": [
+            "shoulder joint",
+            "glenohumeral joint",
+            "glenoid labrum",
+            "rotator cuff interval",
+            "axillary recess",
+            "subacromial bursa",
+            "coracohumeral ligament",
+            "glenohumeral ligaments",
+            "anterior dislocation",
+            "Bankart lesion",
+            "Hill-Sachs lesion",
+            "adhesive capsulitis",
+            "frozen shoulder",
+            "scapulohumeral rhythm",
+            "SAIL"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Ball and socket with a shallow socket. Muscles supply the stability.",
+          "facts": [
+            {
+              "label": "Articular surfaces",
+              "value": "The **head of the humerus**, which forms roughly **one third of a sphere**, articulating with the shallow, pear-shaped **glenoid cavity** — which accommodates only about a third of the head. The **glenoid labrum**, a fibrocartilaginous rim, deepens the socket by around half and is the structure torn in a Bankart lesion."
+            },
+            {
+              "label": "Where the stability actually comes from",
+              "value": "**Dynamic — the rotator cuff above all**, plus deltoid, the long head of biceps and the scapular stabilisers. **Static — the labrum, the glenohumeral and coracohumeral ligaments, and negative intra-articular pressure**, which produces a genuine suction effect. Bony contribution is minimal. This is a joint held together by muscle."
+            },
+            {
+              "label": "The capsule and its weak point",
+              "value": "The capsule is **lax inferiorly**, forming the **axillary recess** that permits abduction. That inferior laxity, combined with the absence of muscular support below, is exactly why the head displaces **antero-inferiorly** when it dislocates — the direction of over 95% of shoulder dislocations."
+            },
+            {
+              "label": "Scapulohumeral rhythm",
+              "value": "Full elevation to 180° is **not all glenohumeral**. Roughly the first 30° is glenohumeral alone, after which the scapula rotates in a ratio of about **2° of glenohumeral movement to 1° of scapular rotation**. So of 180°, about 120° is glenohumeral and 60° scapulothoracic — which is why a fused shoulder still elevates, and why scapular dyskinesis limits range with a normal joint."
+            },
+            {
+              "label": "Bursae",
+              "value": "**Subacromial (subdeltoid)** — the largest and the one that matters, between the acromion and supraspinatus, allowing the cuff to glide beneath the arch. It does **not** normally communicate with the joint; if it does, a full-thickness cuff tear is implied. Also **subscapular** (which does communicate with the joint) and subcoracoid."
+            },
+            {
+              "label": "Nerve supply — Hilton's law in action",
+              "value": "**Axillary, suprascapular and lateral pectoral nerves**, all carrying **C5 and C6**. That is why shoulder pathology refers pain to the **C5 dermatome over the deltoid and lateral arm**, and why diaphragmatic irritation (C3–C5, phrenic) is felt at the shoulder tip."
+            },
+            {
+              "label": "Mnemonic",
+              "value": "**SAIL** — **S**ynovial ball and socket, **A**bundant movement, **I**nstability by nature, **L**igaments, labrum and muscles provide the stability the bone does not."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Movement",
+              "Range",
+              "Prime movers"
+            ],
+            "rows": [
+              [
+                "Flexion",
+                "0–180°",
+                "Anterior deltoid, pectoralis major (clavicular), coracobrachialis"
+              ],
+              [
+                "Extension",
+                "0–60°",
+                "Posterior deltoid, latissimus dorsi, teres major"
+              ],
+              [
+                "**Abduction**",
+                "**0–180°**",
+                "**Supraspinatus 0–15°, then deltoid; scapular rotation beyond 90°**"
+              ],
+              [
+                "Adduction",
+                "0–45°",
+                "Pectoralis major, latissimus dorsi, teres major"
+              ],
+              [
+                "Medial rotation",
+                "0–70°",
+                "**Subscapularis**, pectoralis major, latissimus dorsi, teres major"
+              ],
+              [
+                "Lateral rotation",
+                "0–90°",
+                "**Infraspinatus, teres minor**, posterior deltoid"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster describes the humeral head as **two thirds of a sphere**; it is approximately **one third**, which is the whole reason the joint is unstable. Clinically, three things follow from this anatomy. **Anterior dislocation** risks the **axillary nerve** — test the regimental badge patch before and after reduction. A **Bankart lesion** (labral avulsion) and a **Hill–Sachs lesion** (impaction of the posterolateral head) predispose to recurrence, which is high in the young. And **posterior dislocation is the one that gets missed** — it is associated with seizures and electrocution, looks near-normal on an AP film, and needs an axillary or scapular-Y view.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "rotator-cuff",
+            "axillary-nerve",
+            "scapula",
+            "humerus",
+            "upper-limb-joints",
+            "clavicle"
+          ],
+          "image": {
+            "src": "./img/figures/fig-shoulder-joint.webp",
+            "caption": "The glenohumeral joint opened — the shallow glenoid, the labrum and the capsule. **Netter, *Atlas of Human Anatomy* — “Shoulder with Details of Glenohumeral Joint”.**"
+          }
+        },
+        {
+          "id": "elbow-joint",
+          "title": "Elbow joint",
+          "subtitle": "a hinge and two pivots inside one capsule",
+          "aka": [
+            "elbow joint",
+            "humeroulnar",
+            "humeroradial",
+            "proximal radioulnar",
+            "annular ligament",
+            "pulled elbow",
+            "nursemaid's elbow",
+            "tennis elbow",
+            "lateral epicondylitis",
+            "golfer's elbow",
+            "medial epicondylitis",
+            "olecranon bursitis",
+            "posterior dislocation",
+            "carrying angle",
+            "cubitus valgus"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Three articulations, one capsule. Flexion here, rotation next door.",
+          "facts": [
+            {
+              "label": "Three joints, one cavity",
+              "value": "**Humeroulnar** — trochlea of humerus with the trochlear notch of the ulna; a **hinge**, and the stable axis. **Humeroradial** — capitulum with the head of the radius. **Proximal radioulnar** — head of radius in the radial notch of the ulna, held by the annular ligament; a **pivot**. All three share a single capsule and synovial cavity, which is why an effusion from any of them fills the same space."
+            },
+            {
+              "label": "What moves where",
+              "value": "**Flexion and extension happen at the elbow proper (humeroulnar and humeroradial).** **Pronation and supination happen at the radioulnar joints** — proximal and distal together — not at the elbow itself. Testing them separately localises the problem."
+            },
+            {
+              "label": "Ligaments",
+              "value": "**Medial (ulnar) collateral** — from the medial epicondyle to the coronoid process and olecranon; its anterior band is the main restraint to valgus stress, and it is the ligament thrown athletes injure. **Lateral (radial) collateral** — from the lateral epicondyle, blending with the annular ligament. **Annular ligament** — encircles the radial head and holds it against the ulna, and is the structure that slips in a pulled elbow."
+            },
+            {
+              "label": "Stability",
+              "value": "**Bony** — the deep trochlear notch gripping the trochlea through nearly 180°, with the olecranon and coronoid processes locking into their fossae at the extremes. **Soft tissue** — the collateral ligaments, capsule and surrounding muscles. It is the opposite arrangement to the shoulder, and the elbow is correspondingly stable."
+            },
+            {
+              "label": "The carrying angle",
+              "value": "With the elbow extended and supinated the forearm deviates laterally by about **11° in men and 13° in women**. Increased angle is **cubitus valgus** — classically after a lateral condyle non-union, and a cause of **tardy ulnar nerve palsy** years later as the nerve is stretched behind the medial epicondyle. Decreased or reversed is **cubitus varus**, the 'gunstock deformity' after a malunited supracondylar fracture."
+            },
+            {
+              "label": "Pulled elbow",
+              "value": "**Radial head subluxation from the annular ligament**, caused by a sharp longitudinal pull on the arm of a child under about five. The child holds the arm pronated and refuses to use it, and radiographs are normal. Reduction by supination with flexion, or hyperpronation, is immediate and dramatic."
+            },
+            {
+              "label": "Epicondylitis",
+              "value": "**Lateral epicondylitis (tennis elbow)** — the common **extensor** origin, worse on resisted wrist extension. **Medial epicondylitis (golfer's elbow)** — the common **flexor** origin, worse on resisted wrist flexion. Both are degenerative tendinosis rather than true inflammation, which is why rest and load modification outperform anti-inflammatories."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Articulation",
+              "Surfaces",
+              "Type",
+              "Movement"
+            ],
+            "rows": [
+              [
+                "**Humeroulnar**",
+                "Trochlea — trochlear notch",
+                "**Hinge**",
+                "**Flexion and extension**"
+              ],
+              [
+                "**Humeroradial**",
+                "Capitulum — head of radius",
+                "Hinge / ball-and-socket in part",
+                "Flexion, extension, rotation"
+              ],
+              [
+                "**Proximal radioulnar**",
+                "Head of radius — radial notch of ulna",
+                "**Pivot**",
+                "**Pronation and supination**"
+              ],
+              [
+                "Movement",
+                "Range",
+                "—",
+                "Prime movers"
+              ],
+              [
+                "Flexion",
+                "0–150°",
+                "—",
+                "Brachialis, biceps brachii, brachioradialis"
+              ],
+              [
+                "Extension",
+                "0°",
+                "—",
+                "Triceps brachii, anconeus"
+              ],
+              [
+                "Pronation",
+                "0–80°",
+                "—",
+                "Pronator teres, pronator quadratus"
+              ],
+              [
+                "Supination",
+                "0–80°",
+                "—",
+                "**Supinator, biceps brachii**"
+              ]
+            ]
+          },
+          "warning": "**Source correction — two errors.** The poster states that the **quadrate ligament transmits the posterior interosseous nerve**. It does not: the quadrate ligament of Denucé simply runs from the radial notch of the ulna to the neck of the radius, and the **posterior interosseous nerve passes through supinator, at the arcade of Frohse** — which is where it is compressed. Second, it repeats the claim that **pronator teres forms the floor of the cubital fossa**; pronator teres is the **medial boundary**, and the floor is **brachialis and supinator**. Clinically: the **ulnar nerve behind the medial epicondyle** is at risk in any medial-sided elbow injury and in every elbow approach, and an **olecranon fracture abolishes active extension** because triceps loses its insertion.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "humerus",
+            "radius-bone",
+            "ulna-bone",
+            "cubital-fossa",
+            "ulnar-nerve",
+            "upper-limb-joints",
+            "brachial-artery"
+          ],
+          "image": {
+            "src": "./img/figures/fig-elbow-joint.webp",
+            "caption": "The collateral and annular ligaments holding the elbow together. **Netter, *Atlas of Human Anatomy* — “Ligaments of Elbow”.**"
+          }
+        },
+        {
+          "id": "wrist-joint",
+          "title": "Wrist (radiocarpal) joint",
+          "subtitle": "condyloid · radius and disc above, three carpals below",
+          "aka": [
+            "wrist joint",
+            "radiocarpal joint",
+            "midcarpal joint",
+            "triangular fibrocartilage complex",
+            "TFCC",
+            "articular disc",
+            "radial deviation",
+            "ulnar deviation",
+            "Colles fracture",
+            "De Quervain's tenosynovitis",
+            "ganglion",
+            "dart thrower's motion"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "The ulna takes no part. Radius and disc articulate with three carpals.",
+          "facts": [
+            {
+              "label": "Articular surfaces",
+              "value": "**Above** — the concave distal surface of the **radius** and the **articular disc (TFCC)**. **Below** — the **scaphoid, lunate and triquetrum**. The **pisiform lies in front and takes no part**, and neither does the **ulna** — it is separated from the carpus by the disc."
+            },
+            {
+              "label": "The triangular fibrocartilage complex",
+              "value": "A triangular disc whose **base attaches to the ulnar notch of the radius** and whose **apex attaches to the base of the ulnar styloid and the fovea**. It separates the distal radioulnar joint from the radiocarpal joint, transmits about 20% of axial load from the hand to the forearm, and stabilises the distal radioulnar joint. Tears cause **ulnar-sided wrist pain and clicking**."
+            },
+            {
+              "label": "Type and movements",
+              "value": "**Condyloid (ellipsoid), biaxial** — flexion and extension, radial and ulnar deviation, and circumduction as their combination. **No active rotation occurs here**; apparent rotation of the hand is pronation and supination at the radioulnar joints."
+            },
+            {
+              "label": "Why ulnar deviation exceeds radial",
+              "value": "**Ulnar deviation reaches about 30°, radial only about 20°**, because the **radial styloid projects further distally** than the ulnar styloid and blocks the movement. That same bony relationship is what is lost in a displaced Colles' fracture."
+            },
+            {
+              "label": "The midcarpal joint does much of the work",
+              "value": "Wrist movement is shared between the radiocarpal and midcarpal joints. **Extension is mostly radiocarpal; flexion is mostly midcarpal.** Functional wrist motion for daily tasks follows an oblique 'dart thrower's' path from radial extension to ulnar flexion, which is why rehabilitation increasingly trains that arc rather than pure planes."
+            },
+            {
+              "label": "Ligaments",
+              "value": "**Palmar and dorsal radiocarpal ligaments** — the palmar are stronger, which is why the carpus tends to follow the hand into extension. **Radial and ulnar collateral ligaments** at the styloids. The **scapholunate interosseous ligament** is small but critical: its rupture gives scapholunate dissociation and, untreated, progressive wrist collapse."
+            },
+            {
+              "label": "Stability and its limits",
+              "value": "Bony interlocking of the carpus, the concavity of the radius, strong ligaments, the disc, and muscle tone. There are **no tendinous or muscular attachments to the proximal carpal row itself** — it is an intercalated segment moved passively, which is precisely why ligament injury there destabilises the whole wrist."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Movement",
+              "Range",
+              "Prime movers"
+            ],
+            "rows": [
+              [
+                "Flexion",
+                "0–80°",
+                "Flexor carpi radialis, flexor carpi ulnaris, palmaris longus"
+              ],
+              [
+                "Extension",
+                "0–70°",
+                "Extensor carpi radialis longus and brevis, extensor carpi ulnaris"
+              ],
+              [
+                "Radial deviation",
+                "**0–20°**",
+                "Flexor carpi radialis, extensor carpi radialis longus and brevis"
+              ],
+              [
+                "**Ulnar deviation**",
+                "**0–30°**",
+                "Flexor carpi ulnaris, extensor carpi ulnaris"
+              ],
+              [
+                "Circumduction",
+                "Combination",
+                "All of the above in sequence"
+              ],
+              [
+                "Rotation",
+                "**None at this joint**",
+                "**Radioulnar joints — pronation and supination**"
+              ]
+            ]
+          },
+          "warning": "**Source correction.** The poster gives the articular disc as having its **apex towards the capitate**. The apex attaches to the **base of the ulnar styloid and the fovea**, with the base attached to the radius — the disc hangs between radius and ulna, not out over the carpus. Worth noting too that this slide lists the **carpal tunnel contents correctly** as median nerve, four FDS, four FDP and FPL — while the carpal tunnel syndrome slide in another carousel adds flexor carpi radialis. **The source contradicts itself between slides**, and the nine-tendons-plus-nerve version is the right one.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "carpal-bones",
+            "radius-bone",
+            "ulna-bone",
+            "carpal-tunnel-syndrome",
+            "upper-limb-joints",
+            "anatomical-snuff-box"
+          ],
+          "image": {
+            "src": "./img/figures/fig-wrist-joint.webp",
+            "caption": "The ligaments of the wrist, with the articular disc between ulna and carpus. **Netter, *Atlas of Human Anatomy* — “Ligaments of Wrist”.**"
+          }
+        },
+        {
+          "id": "mcp-joints",
+          "title": "Metacarpophalangeal joints",
+          "subtitle": "the knuckles · condyloid, and tight in flexion",
+          "aka": [
+            "metacarpophalangeal joint",
+            "MCP joint",
+            "knuckle",
+            "volar plate",
+            "palmar plate",
+            "collateral ligaments",
+            "boxer's fracture",
+            "swan neck deformity",
+            "boutonniere deformity",
+            "intrinsic plus position",
+            "safe position",
+            "Edinburgh position",
+            "deep transverse metacarpal ligament",
+            "fight bite"
+          ],
+          "status": {
+            "label": "ANATOMY",
+            "tone": "teal"
+          },
+          "summary": "Condyloid knuckles. Collaterals tight in flexion — splint them bent.",
+          "facts": [
+            {
+              "label": "Articular surfaces and type",
+              "value": "The **convex, oval head of the metacarpal** with the **concave base of the proximal phalanx**. **Condyloid (ellipsoid) and biaxial** — flexion and extension, abduction and adduction, and circumduction as their combination. There is no true active rotation."
+            },
+            {
+              "label": "The collateral ligaments, and the fact that matters most",
+              "value": "The collaterals run **obliquely from the dorsal metacarpal head to the volar base of the phalanx**. Because the metacarpal head is **cam-shaped — wider volarly than dorsally — the ligaments are stretched taut in flexion and slack in extension.** This single mechanical fact governs how a hand must be splinted."
+            },
+            {
+              "label": "The safe position",
+              "value": "**Wrist slightly extended, MCPs flexed 70–90°, interphalangeal joints straight, thumb abducted.** In that position the MCP collaterals are at maximum length and the IP volar plates are stretched, so nothing shortens. Splinting with the MCPs straight allows the collaterals to contract and produces a **stiff, extended claw that is very difficult to recover**."
+            },
+            {
+              "label": "The volar plate",
+              "value": "A thick fibrocartilaginous plate anchored to the base of the proximal phalanx and loosely to the metacarpal neck. It **prevents hyperextension** and forms part of the floor of the flexor tendon sheath. The plates of the fingers are linked by the **deep transverse metacarpal ligament**, which holds the metacarpal heads together — and is why the thumb, lacking it, is free to oppose."
+            },
+            {
+              "label": "Abduction and adduction — DAB and PAD",
+              "value": "**Dorsal interossei ABduct** the fingers away from the middle finger; **Palmar interossei ADduct** them towards it. Both are **ulnar nerve** territory, which is why loss of finger spread is an early sign of ulnar palsy, and why Froment's and Wartenberg's signs appear."
+            },
+            {
+              "label": "Boxer's fracture",
+              "value": "A **fracture of the neck of the fifth metacarpal**, from punching with a closed fist. Considerable volar angulation is tolerated at this ray — commonly up to about 40° — because the fifth carpometacarpal joint is mobile and compensates. **Rotational deformity is not tolerated at all** and is assessed with the fingers flexed, checking that all nails point towards the scaphoid."
+            },
+            {
+              "label": "Deformities at the MCP",
+              "value": "**Swan neck** — MCP flexion with **PIP hyperextension and DIP flexion**. **Boutonnière** — **PIP flexion with DIP hyperextension**, from central slip rupture. **Rheumatoid arthritis** characteristically produces MCP **volar subluxation and ulnar drift**, because the joint is condyloid, its stability is ligamentous, and synovitis destroys exactly those restraints."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Movement",
+              "Range",
+              "Muscles"
+            ],
+            "rows": [
+              [
+                "Flexion",
+                "0–90°",
+                "Flexor digitorum superficialis and profundus, **lumbricals**"
+              ],
+              [
+                "Extension",
+                "0–45°",
+                "Extensor digitorum, extensor indicis, extensor digiti minimi"
+              ],
+              [
+                "**Abduction**",
+                "0–20°",
+                "**Dorsal interossei — DAB**"
+              ],
+              [
+                "**Adduction**",
+                "0–20°",
+                "**Palmar interossei — PAD**"
+              ],
+              [
+                "Circumduction",
+                "Combination",
+                "All of the above"
+              ],
+              [
+                "Stabilisers",
+                "—",
+                "**Collateral ligaments, volar plate, capsule**; then tendons and intrinsics"
+              ]
+            ]
+          },
+          "warning": "**Any wound over the metacarpophalangeal joint of a clenched fist is a human bite until proven otherwise.** A 'fight bite' looks trivial — a few millimetres over the knuckle — but the tooth penetrates the extensor tendon and joint capsule with the finger flexed, and the breach seals as the hand opens, inoculating the joint. These need **exploration, washout and antibiotics covering *Eikenella corrodens*, not simple closure**, and they are among the commonest hand injuries to end in septic arthritis and permanent stiffness. Separately: **rotational malalignment after any metacarpal or phalangeal fracture must be corrected** — angulation is often tolerated, rotation never is, because it causes the finger to cross its neighbour on making a fist.",
+          "tags": [
+            "disc:anatomy",
+            "sys:musculoskeletal",
+            "high-yield",
+            "source-corrected"
+          ],
+          "links": [
+            "upper-limb-joints",
+            "carpal-bones",
+            "ulnar-nerve",
+            "median-nerve",
+            "claw-hand",
+            "wrist-joint"
+          ],
+          "image": {
+            "src": "./img/figures/fig-mcp-joints.webp",
+            "caption": "The collateral ligaments and volar plates of the metacarpophalangeal and interphalangeal joints. **Netter, *Atlas of Human Anatomy* — “Metacarpophalangeal and Interphalangeal Ligaments”.**"
+          }
+        }
+      ]
+    },
+    {
       "title": "Brachial plexus and nerves",
       "entries": [
         {
