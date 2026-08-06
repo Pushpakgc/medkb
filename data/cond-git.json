@@ -1,0 +1,1177 @@
+{
+  "id": "cond-git",
+  "title": "Conditions · Gastrointestinal",
+  "blurb": "The acute abdomen and the operations it leads to.",
+  "tone": "red",
+  "hidden": true,
+  "reviewed": "2026-08",
+  "sections": [
+    {
+      "title": "The acute abdomen",
+      "entries": [
+        {
+          "id": "appendicitis",
+          "title": "Appendicitis",
+          "subtitle": "the commonest surgical emergency of the abdomen",
+          "aka": [
+            "appendicitis",
+            "appendicectomy",
+            "appendectomy",
+            "McBurney's point",
+            "Rovsing's sign",
+            "psoas sign",
+            "obturator sign",
+            "Alvarado score",
+            "faecolith",
+            "retrocaecal appendix",
+            "appendix mass",
+            "appendix abscess",
+            "migratory pain"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Migratory pain, then localised peritonism. The migration is the diagnosis.",
+          "facts": [
+            {
+              "label": "Pathogenesis",
+              "value": "**Luminal obstruction** — by a faecolith in adults, lymphoid hyperplasia in children, occasionally a tumour in the elderly. Continued mucus secretion distends the appendix, venous drainage fails, the wall becomes ischaemic, and bacteria invade. **The appendicular artery is an end artery**, which is why the sequence runs to gangrene and perforation rather than resolving."
+            },
+            {
+              "label": "The pain migrates, and that is the point",
+              "value": "**Early — dull, poorly localised periumbilical pain** from distension, referred to T10 as midgut visceral pain. **Later — sharp, localised right iliac fossa pain** once the inflamed serosa reaches the parietal peritoneum. **The migration is more discriminating than any single sign**, and a patient who has had right iliac fossa pain from the outset has a different problem more often than not."
+            },
+            {
+              "label": "Signs",
+              "value": "**Tenderness and guarding at McBurney's point** — one third along from the right anterior superior iliac spine to the umbilicus. **Percussion tenderness** is kinder and more reliable than rebound. **Rovsing's sign** — palpating the left iliac fossa hurts on the right. **Psoas sign** — pain on passive hip extension, suggesting a retrocaecal appendix. **Obturator sign** — pain on internal rotation of the flexed hip, suggesting a pelvic appendix."
+            },
+            {
+              "label": "Why position changes everything",
+              "value": "**Retrocaecal (about 65%)** — the inflamed appendix never touches the anterior parietal peritoneum, so guarding is minimal and the diagnosis is late; psoas irritation dominates. **Pelvic (about 30%)** — suprapubic pain, diarrhoea and urinary frequency from bladder and rectal irritation, easily mistaken for gastroenteritis or urinary infection. **The taeniae converge on the base**, which is how it is found at operation whatever its position."
+            },
+            {
+              "label": "Investigation",
+              "value": "The diagnosis is **clinical**. Bloods show a neutrophil leucocytosis and raised CRP but are neither sensitive nor specific. **Ultrasound first in children and in women of reproductive age** — no radiation, and it looks at the pelvis. **CT** in adults where doubt remains, particularly over 50 where malignancy and diverticulitis enter the differential. **A pregnancy test is mandatory** in any woman of reproductive age."
+            },
+            {
+              "label": "Management",
+              "value": "**Laparoscopic appendicectomy** is standard, with resuscitation, analgesia and antibiotics beforehand. **Antibiotic-first management** is an accepted alternative in selected uncomplicated cases, but around a quarter to a third recur within a year, and it is not appropriate where there is a faecolith, perforation or diagnostic doubt. An established **appendix mass or abscess** is often managed with antibiotics and drainage, with interval imaging and consideration of delayed appendicectomy."
+            },
+            {
+              "label": "The differential worth carrying",
+              "value": "**Women** — ectopic pregnancy, ovarian torsion, ruptured ovarian cyst, pelvic inflammatory disease. **Children** — mesenteric adenitis, intussusception, Meckel's diverticulitis. **Adults** — terminal ileitis (Crohn's), caecal diverticulitis, ureteric colic, right-sided colonic tumour. **Elderly** — caecal carcinoma presenting as appendicitis."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Feature",
+              "Typical appendicitis",
+              "What argues against it"
+            ],
+            "rows": [
+              [
+                "Pain",
+                "**Periumbilical, migrating to RIF**",
+                "RIF from the outset; colicky throughout"
+              ],
+              [
+                "Anorexia",
+                "**Almost always present**",
+                "A hungry patient — reconsider"
+              ],
+              [
+                "Vomiting",
+                "**After** the pain begins",
+                "**Vomiting before pain** suggests gastroenteritis or obstruction"
+              ],
+              [
+                "Fever",
+                "Low grade early",
+                "High fever early suggests another source"
+              ],
+              [
+                "Diarrhoea",
+                "May occur with a pelvic appendix",
+                "Profuse — think gastroenteritis or colitis"
+              ],
+              [
+                "Urinary symptoms",
+                "Mild, with a pelvic appendix",
+                "Dysuria with pyuria and nitrites — urinary infection"
+              ]
+            ]
+          },
+          "flowLabel": "Pathophysiology — tap a step",
+          "flow": [
+            {
+              "step": "1",
+              "title": "Luminal obstruction",
+              "tone": "amber",
+              "detail": "Faecolith or lymphoid hyperplasia blocks the lumen. Mucus continues to be secreted into a closed space."
+            },
+            {
+              "step": "2",
+              "title": "Distension and visceral pain",
+              "tone": "amber",
+              "detail": "Rising intraluminal pressure stimulates **visceral afferents at T10** — dull, central, periumbilical pain with anorexia and nausea."
+            },
+            {
+              "step": "3",
+              "title": "Venous congestion and ischaemia",
+              "tone": "red",
+              "detail": "Pressure exceeds venous drainage. The wall becomes oedematous and ischaemic, and bacteria translocate through it."
+            },
+            {
+              "step": "4",
+              "title": "Serosal inflammation",
+              "tone": "red",
+              "detail": "Inflammation reaches the **parietal peritoneum**, and the pain shifts and sharpens to the right iliac fossa with guarding — the migration."
+            },
+            {
+              "step": "5",
+              "title": "Gangrene and perforation",
+              "tone": "red",
+              "detail": "The end-artery supply fails. Perforation gives either a **localised abscess or mass** if walled off by omentum, or **generalised peritonitis** if not. Perforation is commoner in children and the elderly, in whom the omentum is less effective and presentation is later."
+            }
+          ],
+          "warning": "**Appendicitis is a diagnosis with two traps at the extremes of age.** In **children** the history is unreliable and perforation is common before anyone is confident. In the **elderly** the presentation is muted — less pain, less fever, less leucocytosis — and a **caecal carcinoma can present exactly like appendicitis**, so a CT and subsequent colonic assessment are warranted over 50. In **pregnancy** the appendix is displaced upwards by the gravid uterus, so the pain is higher than expected, and delay is more dangerous than operating: perforation carries a substantial risk of fetal loss.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "large-intestine-anatomy",
+            "small-intestine-anatomy",
+            "peritoneum",
+            "abdominal-regions",
+            "small-bowel-obstruction",
+            "diverticular-disease"
+          ],
+          "image": {
+            "src": "./img/figures/fig-appendicitis.webp",
+            "caption": "The appendix and its positions, with the taeniae converging on its base. **Netter, *Atlas of Human Anatomy* — “(Vermiform) Appendix”.**"
+          }
+        },
+        {
+          "id": "small-bowel-obstruction",
+          "title": "Small bowel obstruction",
+          "subtitle": "adhesions, hernias, and the closed loop",
+          "aka": [
+            "small bowel obstruction",
+            "SBO",
+            "adhesions",
+            "adhesional obstruction",
+            "closed loop obstruction",
+            "strangulation",
+            "valvulae conniventes",
+            "drip and suck",
+            "gastrografin challenge",
+            "faeculent vomiting",
+            "absolute constipation"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Vomiting early, distension late. Strangulation is the thing to fear.",
+          "facts": [
+            {
+              "label": "The four cardinal features",
+              "value": "**Colicky central abdominal pain, vomiting, distension and absolute constipation.** Their order and prominence localise the level: **the higher the obstruction, the earlier and more profuse the vomiting and the less the distension**; the lower it is, the more distension and the later the vomiting, which becomes faeculent."
+            },
+            {
+              "label": "Causes, in order",
+              "value": "**Adhesions — around 60%**, from previous surgery, and the reason a laparotomy scar changes the whole assessment. **Hernias — around 20%**, and the reason every hernial orifice must be examined. **Malignancy**, **Crohn's strictures**, **gallstone ileus**, intussusception, and volvulus. In a patient with no previous surgery and no hernia, think harder — the cause is more likely to be sinister."
+            },
+            {
+              "label": "Radiological signs",
+              "value": "**Small bowel is central, with valvulae conniventes crossing the full width of the lumen**, and dilated beyond **3 cm**. Large bowel is peripheral, with haustra that do not cross fully, and dilated beyond 6 cm (9 cm at the caecum) — the **3/6/9 rule**. CT identifies the **transition point**, the cause, and any sign of ischaemia."
+            },
+            {
+              "label": "Strangulation — the reason this is time-critical",
+              "value": "**Simple obstruction blocks the lumen; strangulation blocks the blood supply.** The features that should provoke alarm are **constant rather than colicky pain, tenderness or peritonism, tachycardia, fever, a rising lactate, and a metabolic acidosis**. A strangulated loop becomes gangrenous and perforates, and mortality rises steeply. **Pain that stops being colicky and becomes constant is the change to act on.**"
+            },
+            {
+              "label": "Closed loop obstruction",
+              "value": "Obstruction at **two points**, so the trapped segment cannot decompress in either direction. It distends rapidly, its blood supply fails early, and it perforates — **often before the classical features of obstruction are established**. Volvulus, an internal hernia and an obstructing hernia are the usual mechanisms, and CT is what identifies it."
+            },
+            {
+              "label": "Initial management — 'drip and suck'",
+              "value": "**Nil by mouth, nasogastric tube on free drainage, intravenous fluid resuscitation, and correction of electrolytes** — these patients are profoundly depleted, and vomiting produces a **hypochloraemic, hypokalaemic metabolic alkalosis**. Analgesia, antiemetics, catheter and fluid balance. Around **70–80% of adhesional obstructions settle without operation.**"
+            },
+            {
+              "label": "When to operate",
+              "value": "**Immediately** — peritonism, strangulation, closed loop, or an irreducible obstructed hernia. **Semi-urgently** — obstruction in a virgin abdomen, a known malignancy, or failure to resolve. A **water-soluble contrast (Gastrografin) challenge** is both prognostic and mildly therapeutic: contrast reaching the colon by 24 hours predicts resolution."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Small bowel obstruction",
+              "Large bowel obstruction"
+            ],
+            "rows": [
+              [
+                "Pain",
+                "**Colicky, central, every few minutes**",
+                "Colicky, lower, less frequent"
+              ],
+              [
+                "**Vomiting**",
+                "**Early and prominent**",
+                "**Late, or absent**"
+              ],
+              [
+                "**Distension**",
+                "Moderate, central",
+                "**Marked**"
+              ],
+              [
+                "Constipation",
+                "Later",
+                "**Early**"
+              ],
+              [
+                "Radiology",
+                "**Central loops, valvulae conniventes, over 3 cm**",
+                "**Peripheral, haustra, over 6 cm**"
+              ],
+              [
+                "Commonest cause",
+                "**Adhesions**",
+                "**Colorectal cancer**"
+              ],
+              [
+                "Non-operative resolution",
+                "**Common — 70–80% of adhesional**",
+                "Uncommon"
+              ]
+            ]
+          },
+          "warning": "**Examine every hernial orifice, every time.** An obstructed femoral hernia in an elderly woman is small, easily missed under a pannus, and strangulates early because the femoral ring is narrow and unyielding — it is the classic missed cause. Note too that **the absence of a scar does not exclude adhesions** (previous peritonitis will do it), and that **a patient can be 'obstructed' by ischaemia rather than mechanics** — mesenteric ischaemia early on gives pain grossly out of proportion to a soft abdomen, with a normal film and a rising lactate.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "small-intestine-anatomy",
+            "large-bowel-obstruction",
+            "abdominal-hernias",
+            "mesenteric-ischaemia",
+            "peritoneum",
+            "electrolyte-emergencies"
+          ],
+          "image": {
+            "src": "./img/figures/fig-small-bowel-obstruction.webp",
+            "caption": "The superior mesenteric artery and the arcades supplying the small bowel. **Netter, *Atlas of Human Anatomy* — “Arteries of Small Intestine”.**"
+          }
+        },
+        {
+          "id": "large-bowel-obstruction",
+          "title": "Large bowel obstruction",
+          "subtitle": "cancer, volvulus, and the competent ileocaecal valve",
+          "aka": [
+            "large bowel obstruction",
+            "LBO",
+            "sigmoid volvulus",
+            "caecal volvulus",
+            "coffee bean sign",
+            "competent ileocaecal valve",
+            "closed loop",
+            "pseudo-obstruction",
+            "Ogilvie syndrome",
+            "Hartmann's procedure",
+            "defunctioning stoma",
+            "caecal perforation"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Distension early, vomiting late. The caecum is what perforates.",
+          "facts": [
+            {
+              "label": "Causes",
+              "value": "**Colorectal carcinoma — around 60%**, and the commonest presentation of a left-sided tumour, because the lumen is narrow and the stool solid. **Volvulus — around 15%**, sigmoid far more often than caecal. **Diverticular stricture.** Also faecal impaction, and **pseudo-obstruction**, which behaves identically without a mechanical cause."
+            },
+            {
+              "label": "Why the caecum is the danger",
+              "value": "By **Laplace's law, wall tension is proportional to radius** — and the caecum has the widest diameter in the colon. So in a distal obstruction with a **competent ileocaecal valve**, the caecum bears the highest wall tension and **perforates first, at the site furthest from the obstruction**. A caecal diameter over **9–12 cm** is the threshold for concern."
+            },
+            {
+              "label": "The competent valve makes it a closed loop",
+              "value": "If the ileocaecal valve does not allow reflux into the small bowel — in roughly a third of people — the obstructed colon becomes a **closed loop**, pressure rises rapidly and there is no decompression. Those patients present earlier, with less vomiting, more distension and a higher risk of perforation. **A grossly distended colon with a non-dilated small bowel is the radiological signature.**"
+            },
+            {
+              "label": "Sigmoid volvulus",
+              "value": "Twisting of the sigmoid on its mesentery — favoured by a long sigmoid mesocolon, chronic constipation, institutionalisation and neurological disease. Massive distension, and the classic **'coffee bean' sign** on plain film arising from the left iliac fossa and pointing to the right upper quadrant. **Treatment is endoscopic decompression with a flatus tube**, successful in most, followed by consideration of elective sigmoid colectomy because recurrence is common."
+            },
+            {
+              "label": "Caecal volvulus",
+              "value": "Requires an abnormally mobile caecum — a failure of embryological fixation. Younger patients, and **endoscopic decompression usually fails**, so it is a surgical problem from the outset, typically right hemicolectomy."
+            },
+            {
+              "label": "Pseudo-obstruction (Ogilvie's syndrome)",
+              "value": "Colonic dilatation with **no mechanical cause**, from disordered autonomic regulation. Associated with **electrolyte disturbance, opioids, recent surgery or trauma, sepsis and immobility**. Confirmed by CT or water-soluble contrast enema showing no transition point. Treat the cause, correct electrolytes, stop the opioids and anticholinergics, and consider **neostigmine** with cardiac monitoring, or colonoscopic decompression."
+            },
+            {
+              "label": "Management",
+              "value": "Resuscitate, decompress, and image. **Sigmoid volvulus → endoscopic decompression.** **Obstructing tumour → resection** — right-sided lesions usually tolerate primary anastomosis; left-sided obstruction more often ends in a **Hartmann's procedure** or a defunctioning stoma, because an unprepared, loaded, oedematous colon anastomoses badly. A **self-expanding metal stent** can serve as a bridge to elective surgery, or as palliation."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Cause",
+              "Clue",
+              "First-line treatment"
+            ],
+            "rows": [
+              [
+                "**Colorectal cancer**",
+                "Weight loss, altered bowel habit, anaemia, left-sided",
+                "**Resection**; stent as a bridge"
+              ],
+              [
+                "**Sigmoid volvulus**",
+                "**Coffee bean from the left iliac fossa**; elderly, constipated",
+                "**Endoscopic decompression**"
+              ],
+              [
+                "Caecal volvulus",
+                "Younger; small bowel dilated with it",
+                "**Surgery — right hemicolectomy**"
+              ],
+              [
+                "Diverticular stricture",
+                "Previous diverticulitis; sigmoid",
+                "Resection"
+              ],
+              [
+                "**Pseudo-obstruction**",
+                "**No transition point**; unwell, electrolytes deranged, opioids",
+                "**Correct the cause; neostigmine**"
+              ]
+            ]
+          },
+          "warning": "**Tenderness over the right iliac fossa in a patient with distal large bowel obstruction is caecal ischaemia until proven otherwise**, and it is an indication to operate rather than to keep observing — the perforation, when it comes, is faecal and the mortality is high. Two further points. **Neostigmine can cause profound bradycardia** and must be given with monitoring and atropine available. And in any patient over 50 presenting with large bowel obstruction, **the obstruction is the presentation of a cancer until the colon has been assessed** — arrange the completion colonoscopy, because the obstructing lesion is not always the only one.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "large-intestine-anatomy",
+            "small-bowel-obstruction",
+            "diverticular-disease",
+            "mesenteric-ischaemia",
+            "peritoneum",
+            "electrolyte-emergencies"
+          ]
+        },
+        {
+          "id": "perforated-peptic-ulcer",
+          "title": "Perforated peptic ulcer",
+          "subtitle": "sudden, severe, and a rigid abdomen",
+          "aka": [
+            "perforated peptic ulcer",
+            "perforated duodenal ulcer",
+            "pneumoperitoneum",
+            "free air under the diaphragm",
+            "board-like rigidity",
+            "Rigler's sign",
+            "omental patch",
+            "Graham patch",
+            "chemical peritonitis",
+            "gastroduodenal artery"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Sudden agonising epigastric pain, then a silent rigid abdomen.",
+          "facts": [
+            {
+              "label": "The presentation",
+              "value": "**Sudden, severe, generalised abdominal pain**, maximal at onset — the patient can usually name the minute. They lie **absolutely still**, because any movement hurts. The abdomen is **rigid, board-like and silent**. It is one of the few abdominal presentations where the diagnosis is made from the end of the bed."
+            },
+            {
+              "label": "The three phases",
+              "value": "**Chemical peritonitis (0–2 hours)** — acid and enzymes irritate the peritoneum; severe pain, tachycardia. **Latent phase (2–12 hours)** — the pain may **ease as the fluid dilutes and the peritoneum adapts**, which falsely reassures. **Bacterial peritonitis (after 12 hours)** — sepsis, ileus and shock. **The improvement in the middle phase is a trap, not a recovery.**"
+            },
+            {
+              "label": "Why anterior ulcers perforate and posterior ones bleed",
+              "value": "**Anterior duodenal ulcers perforate** — there is nothing behind them but peritoneal cavity. **Posterior duodenal ulcers bleed** — the **gastroduodenal artery** lies directly behind the first part of the duodenum. The same anatomy explains both, and it is the single most useful fact about peptic ulcer complications."
+            },
+            {
+              "label": "Risk factors",
+              "value": "**Helicobacter pylori**, **NSAIDs** and aspirin, smoking, steroids, and physiological stress — severe burns (Curling's ulcer) and head injury (Cushing's ulcer). NSAID-related perforation is increasingly the dominant cause in the elderly, often without preceding dyspepsia."
+            },
+            {
+              "label": "Investigation",
+              "value": "**Erect chest radiograph shows free air under the diaphragm in about 70%** — so a normal film does not exclude it. **CT is far more sensitive** and is the investigation of choice where available. **Serum amylase can be moderately raised**, which is a recognised way of mistaking this for pancreatitis; a markedly raised amylase favours pancreatitis, but a CT settles it."
+            },
+            {
+              "label": "Management",
+              "value": "**Resuscitation, nasogastric decompression, intravenous proton pump inhibitor, broad-spectrum antibiotics and antifungal cover in the unwell**, then **surgery** — usually laparoscopic, with an **omental (Graham) patch** over a duodenal perforation and thorough peritoneal lavage. Gastric perforations are **biopsied or excised**, because a proportion are malignant. Non-operative management is reserved for the sealed perforation in a stable patient, or where surgery is not survivable."
+            },
+            {
+              "label": "Afterwards",
+              "value": "**Test and treat *Helicobacter pylori*, and stop the NSAID.** Perforation is the acute event; recurrence prevention is the treatment. Confirm eradication, and arrange follow-up endoscopy for gastric ulcers to confirm healing and exclude malignancy."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Anterior duodenal ulcer",
+              "Posterior duodenal ulcer"
+            ],
+            "rows": [
+              [
+                "Behind it",
+                "**Peritoneal cavity**",
+                "**Gastroduodenal artery**"
+              ],
+              [
+                "Complication",
+                "**Perforation**",
+                "**Haemorrhage**"
+              ],
+              [
+                "Presentation",
+                "Sudden pain, rigid abdomen",
+                "Haematemesis, melaena, shock"
+              ],
+              [
+                "Investigation",
+                "Erect CXR, **CT**",
+                "**Endoscopy**"
+              ],
+              [
+                "Treatment",
+                "**Omental patch, lavage**",
+                "Endoscopic haemostasis; angioembolisation or surgery if it fails"
+              ]
+            ]
+          },
+          "warning": "**The latent phase deceives everyone.** A patient whose agonising pain has eased two to six hours after onset has not improved — the chemical insult has diluted, and bacterial peritonitis is coming. Do not let an interval of comfort defer imaging or surgery. Two more traps: **a normal erect chest film excludes nothing**, since a third have no visible free air; and **the elderly patient on NSAIDs and steroids may perforate with remarkably little pain and no rigidity**, because steroids blunt the peritoneal response — in that group, unexplained tachycardia, confusion or acidosis deserves a CT rather than reassurance.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "stomach-anatomy",
+            "small-intestine-anatomy",
+            "peptic-ulcer-drugs",
+            "ppis",
+            "h-pylori-eradication",
+            "upper-gi-bleeding",
+            "peritoneum"
+          ]
+        },
+        {
+          "id": "mesenteric-ischaemia",
+          "title": "Acute mesenteric ischaemia",
+          "subtitle": "pain out of proportion, and a normal abdomen",
+          "aka": [
+            "mesenteric ischaemia",
+            "acute mesenteric ischaemia",
+            "superior mesenteric artery embolus",
+            "SMA embolus",
+            "mesenteric venous thrombosis",
+            "non-occlusive mesenteric ischaemia",
+            "NOMI",
+            "pain out of proportion",
+            "lactate",
+            "ischaemic colitis",
+            "Griffiths point"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Severe pain, soft abdomen, rising lactate. Diagnosed late, usually fatal.",
+          "facts": [
+            {
+              "label": "The clinical signature",
+              "value": "**Severe, constant, central abdominal pain that is grossly out of proportion to the physical findings.** Early on the abdomen is **soft and non-tender** — because the ischaemia is mucosal and has not yet reached the peritoneum. By the time there is peritonism, the bowel is infarcted. **The mismatch between symptom and sign is the diagnosis.**"
+            },
+            {
+              "label": "The four causes",
+              "value": "**Arterial embolus (about 50%)** — usually from atrial fibrillation or a mural thrombus, lodging in the **superior mesenteric artery**, which leaves the aorta at a shallow angle and catches emboli preferentially. **Arterial thrombosis (about 25%)** — on established atherosclerosis, often with a history of postprandial pain and weight loss. **Non-occlusive (about 20%)** — splanchnic vasoconstriction in shock, sepsis or on vasopressors. **Venous thrombosis (about 5%)** — younger, prothrombotic, more insidious."
+            },
+            {
+              "label": "Investigation",
+              "value": "**CT angiography, arterial phase, is the test** — and it should be requested early rather than after a period of observation. A **raised lactate and a metabolic acidosis are late and non-specific**: normal values early do not exclude the diagnosis, and by the time they are markedly abnormal the bowel is often dead. Do not wait for them to declare themselves."
+            },
+            {
+              "label": "Management",
+              "value": "**Resuscitation, broad-spectrum antibiotics, anticoagulation with heparin**, and urgent **revascularisation** — embolectomy, thrombectomy, endovascular stenting or thrombolysis, according to the lesion. **Laparotomy to resect infarcted bowel**, often with a planned **second-look laparotomy at 24–48 hours**, because the demarcation between viable and dead bowel is not reliable at the first operation."
+            },
+            {
+              "label": "Chronic mesenteric ischaemia",
+              "value": "**Postprandial abdominal pain — 'intestinal angina' — with food fear and weight loss**, in a patient with widespread atherosclerosis. Requires stenosis of at least two of the three mesenteric vessels, because the collateral supply is generous. It is worth recognising, since it is the antecedent of acute-on-chronic thrombosis."
+            },
+            {
+              "label": "Ischaemic colitis is a different problem",
+              "value": "A **low-flow injury to the colon**, usually at the **watershed at the splenic flexure (Griffiths' point)** or the rectosigmoid junction. Presents with **left-sided pain and bloody diarrhoea**, in an older patient after a hypotensive episode or aortic surgery. Most cases are mucosal and **settle with supportive care** — quite unlike small bowel ischaemia, and it should not be confused with it."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Type",
+              "Onset",
+              "Typical patient",
+              "Clue"
+            ],
+            "rows": [
+              [
+                "**Arterial embolus**",
+                "**Sudden**",
+                "Atrial fibrillation, recent MI",
+                "Abrupt severe pain; often vomiting and diarrhoea"
+              ],
+              [
+                "Arterial thrombosis",
+                "Subacute on chronic",
+                "Widespread atherosclerosis",
+                "**Preceding postprandial pain and weight loss**"
+              ],
+              [
+                "**Non-occlusive**",
+                "Insidious",
+                "**Shocked, septic, on vasopressors**",
+                "Deterioration without an occlusion on CT"
+              ],
+              [
+                "Venous thrombosis",
+                "Gradual, days",
+                "Younger, thrombophilia, malignancy",
+                "Less dramatic; may respond to anticoagulation alone"
+              ],
+              [
+                "Ischaemic colitis",
+                "Hours",
+                "Elderly, post-hypotension or aortic surgery",
+                "**Left-sided pain, bloody diarrhoea; usually settles**"
+              ]
+            ]
+          },
+          "warning": "**This diagnosis is missed because the abdomen feels normal.** An elderly patient in atrial fibrillation with severe central abdominal pain and an unremarkable examination should have a **CT angiogram, not a period of observation and a repeat review**. Mortality exceeds 50% and is driven almost entirely by delay. Note also that **a normal lactate early is reassuring about nothing** — it rises when bowel dies, which is the outcome the diagnosis exists to prevent.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "small-intestine-anatomy",
+            "large-intestine-anatomy",
+            "abdominal-aorta",
+            "atrial-fibrillation",
+            "anticoagulants",
+            "small-bowel-obstruction",
+            "inotropes-vasopressors"
+          ],
+          "image": {
+            "src": "./img/figures/fig-mesenteric-ischaemia.webp",
+            "caption": "The colonic arterial supply and the SMA–IMA watershed at the splenic flexure. **Netter, *Atlas of Human Anatomy* — “Arteries of Large Intestine”.**"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hepatobiliary and pancreatic",
+      "entries": [
+        {
+          "id": "gallstone-disease",
+          "title": "Gallstone disease",
+          "subtitle": "one stone, five different diseases",
+          "aka": [
+            "gallstones",
+            "cholelithiasis",
+            "biliary colic",
+            "acute cholecystitis",
+            "Murphy's sign",
+            "ascending cholangitis",
+            "Charcot's triad",
+            "Reynolds pentad",
+            "choledocholithiasis",
+            "gallstone ileus",
+            "Mirizzi syndrome",
+            "ERCP",
+            "cholecystectomy",
+            "porcelain gallbladder",
+            "fat forty female fertile"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Where the stone lodges decides which disease the patient has.",
+          "facts": [
+            {
+              "label": "The organising principle",
+              "value": "**Gallstones cause different diseases depending on where they lodge.** In the gallbladder and silent — nothing. Transiently in the neck or cystic duct — **biliary colic**. Impacted in the cystic duct — **acute cholecystitis**. In the common bile duct — **obstructive jaundice**, and if infected, **ascending cholangitis**. At the ampulla — **gallstone pancreatitis**. Learn the map and the presentations follow."
+            },
+            {
+              "label": "Risk factors",
+              "value": "The **five Fs** — fat, forty, female, fertile, fair — capture cholesterol stones, which are the majority. Also **rapid weight loss**, the oral contraceptive pill, and ileal disease or resection (loss of bile salt reabsorption). **Pigment stones** come from haemolysis — sickle cell, hereditary spherocytosis, thalassaemia — and from biliary infection."
+            },
+            {
+              "label": "Biliary colic",
+              "value": "**Severe, constant right upper quadrant or epigastric pain** — badly named, since it is not truly colicky — lasting **30 minutes to a few hours**, often after a fatty meal, radiating to the right scapula. **No fever, no leucocytosis, and the patient is well between attacks.** Treat with analgesia and elective cholecystectomy."
+            },
+            {
+              "label": "Acute cholecystitis",
+              "value": "A stone impacted in the cystic duct causes obstruction, then inflammation and secondary infection. **Pain that persists beyond a few hours, with fever, leucocytosis and a positive Murphy's sign** — arrest of inspiration on palpating the right upper quadrant, which must be **negative on the left** to count. Ultrasound shows a thick-walled gallbladder, pericholecystic fluid and stones. **Antibiotics and early laparoscopic cholecystectomy, ideally within 7 days.**"
+            },
+            {
+              "label": "Ascending cholangitis",
+              "value": "**Infection of an obstructed biliary tree — a surgical emergency.** **Charcot's triad — fever with rigors, right upper quadrant pain, jaundice.** Add **hypotension and confusion** and it becomes **Reynolds' pentad**, which indicates suppurative cholangitis and imminent death without drainage. Treatment is resuscitation, antibiotics, and **urgent biliary decompression by ERCP** — antibiotics alone do not treat an obstructed, infected system."
+            },
+            {
+              "label": "Investigation",
+              "value": "**Ultrasound first** — sensitive for stones in the gallbladder, less so for duct stones, but it shows duct dilatation. **MRCP** for suspected duct stones. **ERCP** when intervention is intended, since it is therapeutic as well as diagnostic. **Deranged liver function with a raised ALP and bilirubin** points to obstruction; a raised ALT out of keeping suggests a passing stone."
+            },
+            {
+              "label": "The complications that catch people out",
+              "value": "**Mirizzi syndrome** — a stone in Hartmann's pouch compressing the common hepatic duct, giving jaundice without a duct stone. **Gallstone ileus** — a large stone eroding through a cholecystoenteric fistula and obstructing the terminal ileum, with **pneumobilia, obstruction and an ectopic gallstone** on imaging (Rigler's triad). **Porcelain gallbladder** — calcified wall, associated with carcinoma, and an indication for cholecystectomy."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Where the stone is",
+              "Disease",
+              "Fever",
+              "Jaundice",
+              "Treatment"
+            ],
+            "rows": [
+              [
+                "Gallbladder, silent",
+                "None",
+                "No",
+                "No",
+                "**Nothing** — do not operate on incidental stones"
+              ],
+              [
+                "**Transient at the neck**",
+                "**Biliary colic**",
+                "**No**",
+                "No",
+                "Analgesia, elective cholecystectomy"
+              ],
+              [
+                "**Impacted in cystic duct**",
+                "**Acute cholecystitis**",
+                "**Yes**",
+                "No",
+                "**Antibiotics, early cholecystectomy**"
+              ],
+              [
+                "**Common bile duct**",
+                "Obstructive jaundice",
+                "No",
+                "**Yes**",
+                "ERCP, then cholecystectomy"
+              ],
+              [
+                "**CBD, infected**",
+                "**Ascending cholangitis**",
+                "**Yes**",
+                "**Yes**",
+                "**Resuscitate, antibiotics, urgent ERCP**"
+              ],
+              [
+                "**At the ampulla**",
+                "**Gallstone pancreatitis**",
+                "Variable",
+                "Variable",
+                "Supportive; ERCP if obstructed; cholecystectomy same admission"
+              ]
+            ]
+          },
+          "warning": "**Cholangitis is the one that kills quickly, and antibiotics are not the treatment — drainage is.** An obstructed, infected biliary system is an abscess under pressure, and it will not respond until it is decompressed. Escalate for ERCP rather than waiting to see whether the antibiotics work. Note also the trap in the opposite direction: **Murphy's sign is only meaningful if it is negative on the left side**, and in the elderly or diabetic patient **acalculous cholecystitis** occurs without stones, presents insidiously, and gangrenes early.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "gallbladder-anatomy",
+            "liver-anatomy",
+            "pancreas-anatomy",
+            "acute-pancreatitis",
+            "small-bowel-obstruction",
+            "peritoneum"
+          ]
+        },
+        {
+          "id": "acute-pancreatitis",
+          "title": "Acute pancreatitis",
+          "subtitle": "gallstones and alcohol account for eight in ten",
+          "aka": [
+            "acute pancreatitis",
+            "GET SMASHED",
+            "Cullen's sign",
+            "Grey Turner's sign",
+            "modified Glasgow score",
+            "Ranson criteria",
+            "APACHE II",
+            "pancreatic pseudocyst",
+            "walled-off necrosis",
+            "amylase",
+            "lipase",
+            "necrotising pancreatitis",
+            "SIRS"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Epigastric pain boring to the back. Fluid, not antibiotics.",
+          "facts": [
+            {
+              "label": "Mnemonic — the causes",
+              "value": "**GET SMASHED** — **G**allstones, **E**thanol, **T**rauma, **S**teroids, **M**umps and other viruses, **A**utoimmune, **S**corpion sting, **H**yperlipidaemia and hypercalcaemia, **E**RCP, **D**rugs (azathioprine, thiazides, valproate, sodium). **Gallstones and alcohol account for around 80%** — everything else is a footnote by frequency, though not by importance."
+            },
+            {
+              "label": "Presentation",
+              "value": "**Severe epigastric pain boring through to the back**, eased by sitting forward, with vomiting. The relief on leaning forward is characteristic and worth asking about. **Cullen's sign** (periumbilical bruising) and **Grey Turner's sign** (flank bruising) indicate retroperitoneal haemorrhage — rare, late, and a marker of severity rather than a diagnostic test."
+            },
+            {
+              "label": "Diagnosis",
+              "value": "Two of three: **characteristic pain, amylase or lipase more than three times the upper limit of normal, or characteristic imaging**. **Lipase is more sensitive and stays raised longer.** **The height of the enzyme does not correlate with severity** — a modest rise in a very sick patient is common, and normal amylase occurs in late presentation and in chronic pancreatitis with a burnt-out gland."
+            },
+            {
+              "label": "Severity scoring",
+              "value": "**Modified Glasgow (Imrie) score**, assessed at 48 hours — a score of 3 or more indicates severe disease. **CRP over 150 at 48 hours** is a simple and useful marker. **APACHE II** in intensive care. Severity is a **48-hour judgement**, not a first-hour one, which is why every patient is treated as potentially severe at the outset."
+            },
+            {
+              "label": "Management — fluid is the treatment",
+              "value": "**Aggressive intravenous fluid resuscitation** is the single intervention that changes outcome, because third-space losses into the retroperitoneum are enormous. **Analgesia, antiemetics, oxygen, and close monitoring of urine output.** **Enteral nutrition early** — nasogastric or nasojejunal — is preferred to parenteral, and 'nil by mouth to rest the pancreas' is outdated. **Antibiotics are not given prophylactically**; they are for proven infection."
+            },
+            {
+              "label": "Treat the cause",
+              "value": "**Gallstone pancreatitis — cholecystectomy on the same admission**, or as soon as safely possible, because recurrence before a delayed operation is common. **ERCP is not routine** — it is for concurrent cholangitis or persistent biliary obstruction. **Alcohol — abstinence and withdrawal management.** **Hypertriglyceridaemia — insulin infusion and, in some centres, plasmapheresis.**"
+            },
+            {
+              "label": "Complications",
+              "value": "**Local** — acute peripancreatic fluid collection, **pseudocyst** (encapsulated, after about 4 weeks, in the lesser sac), **necrosis** and **infected necrosis**, splenic vein thrombosis with left-sided portal hypertension, and pseudoaneurysm. **Systemic** — SIRS, ARDS, acute kidney injury, hypocalcaemia from saponification, hyperglycaemia and multi-organ failure. Later, **chronic pancreatitis, exocrine insufficiency and diabetes**."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Modified Glasgow criteria — 3 or more is severe",
+              "Threshold"
+            ],
+            "rows": [
+              [
+                "**P**aO₂",
+                "under 8 kPa (60 mmHg)"
+              ],
+              [
+                "**A**ge",
+                "over 55 years"
+              ],
+              [
+                "**N**eutrophils (white cell count)",
+                "over 15 × 10⁹/L"
+              ],
+              [
+                "**C**alcium",
+                "under 2.0 mmol/L"
+              ],
+              [
+                "**R**enal — urea",
+                "over 16 mmol/L"
+              ],
+              [
+                "**E**nzymes — LDH",
+                "over 600 units/L"
+              ],
+              [
+                "**A**lbumin",
+                "under 32 g/L"
+              ],
+              [
+                "**S**ugar — glucose",
+                "over 10 mmol/L"
+              ]
+            ]
+          },
+          "warning": "**Do not give prophylactic antibiotics, and do not starve the patient.** Both were standard once and both are now known to do harm — antibiotics select resistant and fungal infection without preventing infected necrosis, and withholding enteral feeding worsens gut barrier failure. What these patients need in the first 24 hours is **fluid, analgesia and monitoring**. Two further traps: **a normal amylase does not exclude pancreatitis** in a late or chronic presentation, and **infected necrosis is the main cause of late death** — suspect it when a patient who was improving deteriorates in the second or third week, and image rather than escalate antibiotics blindly.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "pancreas-anatomy",
+            "gallstone-disease",
+            "spleen-anatomy",
+            "electrolyte-emergencies",
+            "peritoneum",
+            "liver-anatomy"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Colorectal and abdominal wall",
+      "entries": [
+        {
+          "id": "diverticular-disease",
+          "title": "Diverticular disease",
+          "subtitle": "diverticulosis, diverticulitis, and its complications",
+          "aka": [
+            "diverticular disease",
+            "diverticulosis",
+            "diverticulitis",
+            "Hinchey classification",
+            "pericolic abscess",
+            "colovesical fistula",
+            "pneumaturia",
+            "faecaluria",
+            "sigmoid colon",
+            "false diverticulum",
+            "left-sided appendicitis",
+            "Hartmann's procedure"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "Sigmoid outpouchings. Most silent, some inflamed, a few catastrophic.",
+          "facts": [
+            {
+              "label": "What they are",
+              "value": "**False (pulsion) diverticula** — mucosa and submucosa herniating through the muscular wall, so they lack a full muscle coat. They emerge at the points where the **vasa recta penetrate the circular muscle**, which is both why they occur there and why they bleed. Contrast with a **true diverticulum** such as Meckel's, which contains all layers."
+            },
+            {
+              "label": "Where and why",
+              "value": "**Over 90% are sigmoid**, because the sigmoid has the narrowest lumen and the highest intraluminal pressure by Laplace's law. Associated with a **low-fibre diet**, age, obesity and smoking. **Diverticulosis is present in the majority of people over 70**, and most never know."
+            },
+            {
+              "label": "The three states",
+              "value": "**Diverticulosis** — the presence of diverticula, asymptomatic. **Diverticular disease** — symptomatic without inflammation: intermittent left iliac fossa pain, bloating, altered bowel habit. **Diverticulitis** — inflammation, usually from obstruction of a diverticulum, giving **left iliac fossa pain, fever and leucocytosis** — 'left-sided appendicitis'."
+            },
+            {
+              "label": "Investigation",
+              "value": "**CT is the investigation of choice** in acute diverticulitis — it confirms the diagnosis, grades severity and identifies abscess or perforation. **Colonoscopy is contraindicated acutely** because of the perforation risk, but should be arranged **6–8 weeks later** to exclude a colonic carcinoma, which can present identically."
+            },
+            {
+              "label": "Hinchey classification",
+              "value": "**I — pericolic or mesenteric abscess. II — walled-off pelvic abscess. III — purulent peritonitis. IV — faeculent peritonitis.** It maps directly onto treatment: I and II are managed with antibiotics and radiological drainage; **III and IV need surgery**."
+            },
+            {
+              "label": "Management",
+              "value": "**Uncomplicated diverticulitis** in a well patient is increasingly managed **without antibiotics**, with analgesia and observation — a genuine change from previous practice. Unwell or immunosuppressed patients receive antibiotics. **Abscesses over about 4 cm are drained radiologically.** **Perforation with generalised peritonitis needs laparotomy** — usually a Hartmann's procedure, sometimes resection with primary anastomosis in the fitter patient."
+            },
+            {
+              "label": "Complications",
+              "value": "**Abscess. Perforation. Fistula** — most often **colovesical**, presenting with **pneumaturia, faecaluria and recurrent urinary infection**, and commoner in men because the uterus intervenes in women. **Stricture** causing large bowel obstruction. **Haemorrhage** — painless, brisk, and one of the commonest causes of major lower gastrointestinal bleeding, usually from a right-sided diverticulum despite the disease being left-sided."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Hinchey stage",
+              "Finding",
+              "Management"
+            ],
+            "rows": [
+              [
+                "**I**",
+                "Pericolic or mesenteric abscess",
+                "**Antibiotics**, drainage if it persists"
+              ],
+              [
+                "**II**",
+                "Walled-off pelvic abscess",
+                "**Antibiotics plus radiological drainage**"
+              ],
+              [
+                "**III**",
+                "**Purulent peritonitis**",
+                "**Surgery** — lavage and resection"
+              ],
+              [
+                "**IV**",
+                "**Faeculent peritonitis**",
+                "**Surgery — Hartmann's procedure**; high mortality"
+              ]
+            ]
+          },
+          "warning": "**Diverticulitis and colorectal cancer present identically, and the CT often cannot separate them.** Every patient treated for a first episode of diverticulitis needs **colonic assessment once the inflammation has settled** — usually colonoscopy at 6–8 weeks. Skipping it is how a cancer is treated with antibiotics and reviewed as a recurrence. Note also that **the young or immunosuppressed patient tolerates diverticulitis badly**: steroids and immunosuppression mask the signs, so a soft abdomen in that group is worth far less reassurance than it would be otherwise.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "large-intestine-anatomy",
+            "large-bowel-obstruction",
+            "appendicitis",
+            "peritoneum",
+            "abdominal-regions"
+          ]
+        },
+        {
+          "id": "abdominal-hernias",
+          "title": "Abdominal wall hernias",
+          "subtitle": "inguinal, femoral, and the ones that strangulate",
+          "aka": [
+            "hernia",
+            "inguinal hernia",
+            "direct hernia",
+            "indirect hernia",
+            "femoral hernia",
+            "Hesselbach's triangle",
+            "deep inguinal ring",
+            "incarcerated hernia",
+            "strangulated hernia",
+            "Richter's hernia",
+            "umbilical hernia",
+            "incisional hernia",
+            "epigastric hernia",
+            "Spigelian hernia",
+            "obturator hernia",
+            "Howship-Romberg"
+          ],
+          "status": {
+            "label": "CONDITION",
+            "tone": "red"
+          },
+          "summary": "A protrusion through a wall defect. The neck decides the danger.",
+          "facts": [
+            {
+              "label": "The definition and the words",
+              "value": "**Protrusion of a viscus or part of it through a defect in the wall that contains it.** **Reducible** — returns to the abdomen. **Incarcerated** — irreducible, but the blood supply is intact. **Obstructed** — the lumen is blocked. **Strangulated** — the **blood supply is compromised**, and this is the surgical emergency. The narrower the neck, the higher the risk."
+            },
+            {
+              "label": "Indirect versus direct inguinal",
+              "value": "**Indirect (about 80%)** — through the **deep inguinal ring, lateral to the inferior epigastric vessels**, following the spermatic cord and often reaching the scrotum. Congenital in origin, from a patent processus vaginalis, and commoner in the young. **Direct (about 20%)** — through **Hesselbach's triangle, medial to the inferior epigastric vessels**, a weakness of the posterior wall, older patients, rarely reaching the scrotum, and less likely to strangulate."
+            },
+            {
+              "label": "Hesselbach's triangle",
+              "value": "**Lateral — inferior epigastric vessels. Medial — lateral border of rectus abdominis. Inferior — inguinal ligament.** A direct hernia comes through it; an indirect hernia comes lateral to it. The distinction is made reliably at operation, not at the bedside — the old test of occluding the deep ring is unreliable and should not be relied on."
+            },
+            {
+              "label": "Inguinal versus femoral",
+              "value": "**The pubic tubercle is the landmark.** An **inguinal** hernia emerges **above and medial** to it; a **femoral** hernia emerges **below and lateral**. Femoral hernias are commoner in women, and although they represent a minority of groin hernias they account for a **disproportionate share of strangulations**, because the femoral ring is narrow and bounded by the rigid lacunar ligament."
+            },
+            {
+              "label": "Richter's hernia",
+              "value": "Only **part of the circumference of the bowel wall** is caught in the defect. The bowel can therefore **strangulate and perforate without ever obstructing** — so the patient has no vomiting, no distension and is still passing flatus while the trapped knuckle of bowel dies. Commonest in femoral hernias, and a classic reason a strangulation is missed."
+            },
+            {
+              "label": "Other hernias worth naming",
+              "value": "**Umbilical and paraumbilical** — common; infantile umbilical hernias usually close by 4–5 years. **Incisional** — through a previous wound, in perhaps 10–15% of laparotomies. **Epigastric** — through the linea alba. **Spigelian** — through the semilunar line, interparietal and easily missed. **Obturator** — elderly thin women, with the **Howship–Romberg sign**, medial thigh pain on internal rotation of the hip."
+            },
+            {
+              "label": "Management",
+              "value": "**Surgical repair** — open (Lichtenstein mesh) or laparoscopic (TEP or TAPP). **Symptomatic hernias are repaired**; watchful waiting is reasonable for a minimally symptomatic direct inguinal hernia in an older man. **Femoral hernias are repaired regardless of symptoms**, because of the strangulation risk. An **irreducible, tender hernia is an emergency**."
+            }
+          ],
+          "table": {
+            "cols": [
+              "",
+              "Indirect inguinal",
+              "Direct inguinal",
+              "Femoral"
+            ],
+            "rows": [
+              [
+                "Relation to inferior epigastric vessels",
+                "**Lateral**",
+                "**Medial**",
+                "Below the inguinal ligament"
+              ],
+              [
+                "Relation to pubic tubercle",
+                "**Above and medial**",
+                "**Above and medial**",
+                "**Below and lateral**"
+              ],
+              [
+                "Route",
+                "Deep ring, inguinal canal",
+                "**Hesselbach's triangle**",
+                "Femoral canal"
+              ],
+              [
+                "Typical patient",
+                "Younger; congenital sac",
+                "Older; wall weakness",
+                "**Older women**"
+              ],
+              [
+                "Into the scrotum?",
+                "**Often**",
+                "Rarely",
+                "No"
+              ],
+              [
+                "**Strangulation risk**",
+                "Moderate",
+                "**Low**",
+                "**High**"
+              ]
+            ]
+          },
+          "warning": "**A tender, irreducible hernia with overlying erythema is strangulated until proven otherwise, and it needs theatre rather than another attempt at reduction.** Forced reduction risks **reduction en masse** — returning the hernia and its constricting neck to the abdomen together, so the strangulated bowel is now out of sight and still dying. Two things to hold onto: **a femoral hernia in an elderly woman is easily missed** under a pannus and is the classic cause of an unexplained small bowel obstruction; and a **Richter's hernia strangulates without obstructing**, so normal bowel function is no reassurance at all.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "high-yield"
+          ],
+          "links": [
+            "small-bowel-obstruction",
+            "peritoneum",
+            "abdominal-regions",
+            "large-intestine-anatomy",
+            "small-intestine-anatomy"
+          ],
+          "image": {
+            "src": "./img/figures/fig-abdominal-hernias.webp",
+            "caption": "The inguinal and femoral regions — the landmarks that separate the two hernias. **Netter, *Atlas of Human Anatomy* — “Inguinal and Femoral Regions”.**"
+          }
+        },
+        {
+          "id": "upper-gi-bleeding",
+          "title": "Upper gastrointestinal bleeding",
+          "subtitle": "proximal to the ligament of Treitz",
+          "aka": [
+            "upper GI bleed",
+            "haematemesis",
+            "melaena",
+            "coffee ground vomit",
+            "Glasgow-Blatchford score",
+            "Rockall score",
+            "oesophageal varices",
+            "Mallory-Weiss tear",
+            "Forrest classification",
+            "terlipressin",
+            "Sengstaken-Blakemore",
+            "band ligation",
+            "gastroduodenal artery",
+            "ligament of Treitz"
+          ],
+          "status": {
+            "label": "EMERGENCY",
+            "tone": "red"
+          },
+          "summary": "Haematemesis or melaena. Resuscitate first, scope second.",
+          "facts": [
+            {
+              "label": "The dividing line",
+              "value": "**Upper gastrointestinal bleeding arises proximal to the ligament of Treitz** — the suspensory muscle at the duodenojejunal flexure. Proximal to it, blood is digested and presents as **haematemesis, coffee-ground vomit or melaena**. Distal to it, it presents as **haematochezia**. A brisk upper bleed can still present as fresh red blood per rectum, and that patient is usually shocked."
+            },
+            {
+              "label": "Causes",
+              "value": "**Peptic ulcer disease — about 40%**, the single commonest. **Oesophagitis and gastritis.** **Oesophageal or gastric varices — 10–15%**, but a disproportionate share of the mortality. **Mallory–Weiss tear** — a mucosal tear at the gastro-oesophageal junction after retching, typically self-limiting. **Malignancy.** **Angiodysplasia**, and rarely an **aorto-enteric fistula** in a patient with a previous aortic graft."
+            },
+            {
+              "label": "Why posterior duodenal ulcers are the dangerous ones",
+              "value": "The **gastroduodenal artery** lies immediately behind the first part of the duodenum. A posterior ulcer erodes into it and produces **torrential arterial haemorrhage** that is difficult to control endoscopically. Anterior ulcers perforate instead. The anatomy predicts the complication."
+            },
+            {
+              "label": "Immediate management",
+              "value": "**Resuscitation comes before endoscopy.** Two large-bore cannulas, cross-match, correct coagulopathy, and transfuse — but **restrictively, to a haemoglobin target of around 70–80 g/L**, because liberal transfusion worsens outcomes, particularly in variceal bleeding. **Proton pump inhibitor.** **Endoscopy within 24 hours**, or immediately if the patient is unstable."
+            },
+            {
+              "label": "Variceal bleeding is a different disease",
+              "value": "Add **terlipressin** and **prophylactic antibiotics** — both reduce mortality independently of endoscopy. **Band ligation** is the endoscopic treatment of choice. **Balloon tamponade (Sengstaken–Blakemore)** is a temporising measure only, for exsanguinating haemorrhage while definitive treatment is arranged. **TIPS** for failure to control. Antibiotics matter as much as the haemostasis: bacterial infection is both a trigger and a consequence."
+            },
+            {
+              "label": "Risk scores",
+              "value": "**Glasgow–Blatchford** is calculated **before endoscopy** and identifies patients who can be managed as outpatients — a score of 0 or 1 is genuinely low risk. **Rockall** is calculated after endoscopy and predicts rebleeding and mortality. The Blatchford score is the more useful of the two in the emergency department."
+            },
+            {
+              "label": "The Forrest classification",
+              "value": "Describes the **endoscopic appearance of an ulcer and its rebleeding risk**: **Ia spurting, Ib oozing, IIa visible vessel, IIb adherent clot, IIc flat pigmented spot, III clean base.** Ia to IIb warrant endoscopic therapy; IIc and III do not, and those patients can be fed and often discharged early."
+            }
+          ],
+          "table": {
+            "cols": [
+              "Cause",
+              "Proportion",
+              "Distinguishing feature",
+              "Specific treatment"
+            ],
+            "rows": [
+              [
+                "**Peptic ulcer**",
+                "~40%",
+                "Epigastric pain, NSAIDs, *H. pylori*",
+                "**Endoscopic haemostasis, PPI, eradication**"
+              ],
+              [
+                "Oesophagitis / gastritis",
+                "~20%",
+                "Reflux, alcohol, NSAIDs",
+                "PPI"
+              ],
+              [
+                "**Varices**",
+                "**10–15%**",
+                "**Stigmata of chronic liver disease**",
+                "**Terlipressin, antibiotics, band ligation**"
+              ],
+              [
+                "Mallory–Weiss tear",
+                "~5%",
+                "**Retching then haematemesis**",
+                "Usually self-limiting"
+              ],
+              [
+                "Malignancy",
+                "~3%",
+                "Weight loss, dysphagia, anaemia",
+                "Staging and oncological management"
+              ],
+              [
+                "Aorto-enteric fistula",
+                "Rare",
+                "**Previous aortic graft; herald bleed**",
+                "Emergency surgery"
+              ]
+            ]
+          },
+          "warning": "**Resuscitate before you scope, and transfuse restrictively.** Aiming for a normal haemoglobin increases mortality — in variceal bleeding it raises portal pressure and provokes rebleeding. **Melaena is not a soft sign**: it means at least 50 mL of blood and an upper source, and a patient with melaena and a normal blood pressure may simply not have decompensated yet, particularly if young or beta-blocked. Finally, in anyone with a **previous aortic graft**, a small self-limiting 'herald' bleed precedes catastrophic aorto-enteric haemorrhage — that history changes the urgency entirely.",
+          "tags": [
+            "disc:condition",
+            "sys:gastrointestinal",
+            "emergency",
+            "high-yield"
+          ],
+          "links": [
+            "stomach-anatomy",
+            "perforated-peptic-ulcer",
+            "liver-anatomy",
+            "peptic-ulcer-drugs",
+            "ppis",
+            "h-pylori-eradication",
+            "anticoagulants",
+            "antiplatelets",
+            "small-intestine-anatomy"
+          ],
+          "image": {
+            "src": "./img/figures/fig-upper-gi-bleeding.webp",
+            "caption": "Portal vein tributaries and the portacaval anastomoses — the origin of oesophageal varices. **Netter, *Atlas of Human Anatomy* — “Hepatic Portal Vein Tributaries: Portacaval Anastomoses”.**"
+          }
+        }
+      ]
+    }
+  ]
+}

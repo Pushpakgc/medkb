@@ -4,7 +4,7 @@ Read this first in a new session, then run `./tools/brief.sh`. Open `CONTENT.md`
 (the standard) and `MEDKB-SPEC.md` (the build spec) only when you need them — see
 **Working cheaply** below for why that matters.
 
-Last updated: August 2026 · **155 entries**
+Last updated: August 2026 · **165 entries**
 
 ---
 
@@ -33,6 +33,7 @@ then a backup, then the books.
 |---|---|---|
 | Pharmacology — general, ANS, CVS, resp, GI, CNS, endocrine | 90 | `pharm-*.json` |
 | Conditions — cardiovascular | 16 | `cond-cvs.json` |
+| Conditions — gastrointestinal | 10 | `cond-git.json` + 5 Netter figures |
 | Anatomy — abdomen | 13 | `anat-abdo.json` + 13 Netter figures |
 | Physiology — cardiovascular | 2 | `physio-cvs.json` |
 | Clinical — cardiovascular | 5 | `clin-cvs.json` |
@@ -106,6 +107,37 @@ starts.
 no banner image — see the artwork recipe in CONTENT.md.
 
 Pushpak will drop future uploads into a **subfolder** so new material is unambiguous.
+
+---
+
+## Beyond the screenshots — where the gaps are
+
+With the source material finished, the base is lopsided. Coverage by system:
+
+| System | Anatomy | Physiology | Pharmacology | Conditions |
+|---|---|---|---|---|
+| Cardiovascular | 2 | 2 | 19 | 16 |
+| **Gastrointestinal** | 9 | **0** | 13 | **10 — batch 12** |
+| Musculoskeletal | 25 | 0 | 0 | 4 |
+| **Respiratory** | **0** | **0** | 10 | **0** |
+
+**Batch 12 built the GI condition chapters** — appendicitis, small and large bowel
+obstruction, perforated peptic ulcer, mesenteric ischaemia, gallstone disease,
+acute pancreatitis, diverticular disease, abdominal hernias, upper GI bleeding.
+Written from established practice rather than from a source poster, so **no
+`source-corrected` tags** — there was no source to correct.
+
+**Still missing, in order of value:**
+
+1. **GI conditions not yet built** — colorectal cancer, inflammatory bowel disease,
+   lower GI bleeding, anorectal conditions (haemorrhoids, fissure, abscess, fistula),
+   oesophageal disease. Perhaps 6–8 more chapters.
+2. **Physiology — 2 entries in the whole base.** GSSE leans on it heavily.
+   Acid–base, fluid and electrolytes, shock, haemostasis, wound healing, nutrition,
+   thermoregulation. The `Physiology.pdf` in `Books/` is the source.
+3. **Pathology — completely empty**, view reserved. `Pathoma.pdf` is the source.
+   Inflammation, neoplasia, healing, haemodynamics.
+4. **Respiratory** — has drugs and nothing else.
 
 ---
 

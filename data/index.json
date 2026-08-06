@@ -15,7 +15,8 @@
     "clin-cvs.json",
     "anat-abdo.json",
     "anat-upper-limb.json",
-    "cond-msk.json"
+    "cond-msk.json",
+    "cond-git.json"
   ],
   "pages": [
     {
